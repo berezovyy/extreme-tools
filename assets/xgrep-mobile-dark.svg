@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 960" width="510" height="960" role="img" aria-labelledby="title desc" font-family="SFMono-Regular,Menlo,Consolas,monospace">
+<title id="title">xgrep search benchmarks in milliseconds</title>
+<desc id="desc">Brackets mark the fastest time for each search. Slower times progress from green to amber to red on a logarithmic scale per search.</desc>
+<rect x="0" y="0" width="510" height="960" fill="#101318"/>
+<text x="20" y="40" fill="#939ab1" font-weight="700" text-anchor="start" font-size="18">&gt;</text>
+<text x="43" y="40" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">search benchmarks</text>
+<text x="486" y="40" fill="#939ab1" font-weight="400" text-anchor="end" font-size="17">ms · lower is better</text>
+<rect x="20" y="60" width="470" height="1" fill="#586079"/>
+<text x="20" y="98" fill="#939ab1" font-weight="500" text-anchor="start" font-size="18"># Linux kernel · 97k files</text>
+<path d="M320 92H486" stroke="#586079" stroke-dasharray="10 4"/>
+<text x="20" y="130" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">TODO</text>
+<text x="20" y="160" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">xgrep</text>
+<rect x="20" y="166" width="54" height="2" fill="#e3e5ee"/>
+<text x="203" y="160" fill="#c2d887" font-weight="500" text-anchor="middle" font-size="18">118</text>
+<text x="20" y="190" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">xgrep --fast</text>
+<rect x="20" y="196" width="130" height="2" fill="#e3e5ee"/>
+<text x="203" y="190" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="18">[30.8]</text>
+<text x="20" y="220" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">bgrep</text>
+<text x="203" y="220" fill="#ffb06f" font-weight="500" text-anchor="middle" font-size="18">1,232</text>
+<text x="268" y="160" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">rg</text>
+<text x="451" y="160" fill="#ffb270" font-weight="500" text-anchor="middle" font-size="18">1,174</text>
+<text x="268" y="190" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">ugrep</text>
+<text x="451" y="190" fill="#ffb671" font-weight="500" text-anchor="middle" font-size="18">1,041</text>
+<text x="268" y="220" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">macOS grep</text>
+<text x="451" y="220" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="18">8,605</text>
+<text x="20" y="256" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">[A-Z]+_SUSPEND</text>
+<text x="20" y="286" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">xgrep</text>
+<rect x="20" y="292" width="54" height="2" fill="#e3e5ee"/>
+<text x="203" y="286" fill="#bfd889" font-weight="500" text-anchor="middle" font-size="18">118</text>
+<text x="20" y="316" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">xgrep --fast</text>
+<rect x="20" y="322" width="130" height="2" fill="#e3e5ee"/>
+<text x="203" y="316" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="18">[25.5]</text>
+<text x="20" y="346" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">bgrep</text>
+<text x="203" y="346" fill="#ffc274" font-weight="500" text-anchor="middle" font-size="18">1,235</text>
+<text x="268" y="286" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">rg</text>
+<text x="451" y="286" fill="#ffc475" font-weight="500" text-anchor="middle" font-size="18">1,170</text>
+<text x="268" y="316" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">ugrep</text>
+<text x="451" y="316" fill="#ffc876" font-weight="500" text-anchor="middle" font-size="18">1,050</text>
+<text x="268" y="346" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">macOS grep</text>
+<text x="451" y="346" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="18">22,000</text>
+<text x="20" y="382" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">-i pm_resume</text>
+<text x="20" y="412" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">xgrep</text>
+<rect x="20" y="418" width="54" height="2" fill="#e3e5ee"/>
+<text x="203" y="412" fill="#d1d683" font-weight="500" text-anchor="middle" font-size="18">120</text>
+<text x="20" y="442" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">xgrep --fast</text>
+<rect x="20" y="448" width="130" height="2" fill="#e3e5ee"/>
+<text x="203" y="442" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="18">[11.9]</text>
+<text x="20" y="472" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">bgrep</text>
+<text x="203" y="472" fill="#ffba72" font-weight="500" text-anchor="middle" font-size="18">1,236</text>
+<text x="268" y="412" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">rg</text>
+<text x="451" y="412" fill="#ffbc72" font-weight="500" text-anchor="middle" font-size="18">1,179</text>
+<text x="268" y="442" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">ugrep</text>
+<text x="451" y="442" fill="#ffbf73" font-weight="500" text-anchor="middle" font-size="18">1,040</text>
+<text x="268" y="472" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">macOS grep</text>
+<text x="451" y="472" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="18">24,400</text>
+<text x="20" y="514" fill="#939ab1" font-weight="500" text-anchor="start" font-size="18"># Single file · 1.5 GB</text>
+<path d="M320 508H486" stroke="#586079" stroke-dasharray="10 4"/>
+<text x="20" y="546" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">-c "Sherlock Holmes"</text>
+<text x="20" y="576" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">xgrep</text>
+<rect x="20" y="582" width="54" height="2" fill="#e3e5ee"/>
+<text x="203" y="576" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="18">[14.2]</text>
+<text x="20" y="606" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">xgrep --fast</text>
+<rect x="20" y="612" width="130" height="2" fill="#e3e5ee"/>
+<text x="203" y="606" fill="#85e5a1" font-weight="500" text-anchor="middle" font-size="18">14.4</text>
+<text x="20" y="636" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">bgrep</text>
+<text x="203" y="636" fill="#afdc8f" font-weight="500" text-anchor="middle" font-size="18">38.2</text>
+<text x="268" y="576" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">rg</text>
+<text x="451" y="576" fill="#dbd581" font-weight="500" text-anchor="middle" font-size="18">111</text>
+<text x="268" y="606" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">ugrep</text>
+<text x="451" y="606" fill="#d7d682" font-weight="500" text-anchor="middle" font-size="18">99.4</text>
+<text x="268" y="636" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">macOS grep</text>
+<text x="451" y="636" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="18">5,408</text>
+<text x="20" y="672" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">-c 5-way alternation</text>
+<text x="20" y="702" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">xgrep</text>
+<rect x="20" y="708" width="54" height="2" fill="#e3e5ee"/>
+<text x="203" y="702" fill="#84e5a1" font-weight="500" text-anchor="middle" font-size="18">18.7</text>
+<text x="20" y="732" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">xgrep --fast</text>
+<rect x="20" y="738" width="130" height="2" fill="#e3e5ee"/>
+<text x="203" y="732" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="18">[18.6]</text>
+<text x="20" y="762" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">bgrep</text>
+<text x="203" y="762" fill="#a8dd92" font-weight="500" text-anchor="middle" font-size="18">55.3</text>
+<text x="268" y="702" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">rg</text>
+<text x="451" y="702" fill="#d4d683" font-weight="500" text-anchor="middle" font-size="18">213</text>
+<text x="268" y="732" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">ugrep</text>
+<text x="451" y="732" fill="#d1d683" font-weight="500" text-anchor="middle" font-size="18">192</text>
+<text x="268" y="762" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">macOS grep</text>
+<text x="451" y="762" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="18">44,000</text>
+<text x="20" y="804" fill="#939ab1" font-weight="500" text-anchor="start" font-size="18"># Ukrainian text · 650 MB</text>
+<path d="M320 798H486" stroke="#586079" stroke-dasharray="10 4"/>
+<text x="20" y="836" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">-ci "шерлок холмс"</text>
+<text x="20" y="866" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">xgrep</text>
+<rect x="20" y="872" width="54" height="2" fill="#e3e5ee"/>
+<text x="203" y="866" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="18">[11.2]</text>
+<text x="20" y="896" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">xgrep --fast</text>
+<rect x="20" y="902" width="130" height="2" fill="#e3e5ee"/>
+<text x="203" y="896" fill="#85e5a1" font-weight="500" text-anchor="middle" font-size="18">11.5</text>
+<text x="20" y="926" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">bgrep</text>
+<text x="203" y="926" fill="#dad681" font-weight="500" text-anchor="middle" font-size="18">97.3</text>
+<text x="268" y="866" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">rg</text>
+<text x="451" y="866" fill="#dad681" font-weight="500" text-anchor="middle" font-size="18">95.6</text>
+<text x="268" y="896" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">ugrep</text>
+<text x="451" y="896" fill="#ffac6e" font-weight="500" text-anchor="middle" font-size="18">788</text>
+<text x="268" y="926" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">macOS grep</text>
+<text x="451" y="926" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="18">6,234</text>
+</svg>

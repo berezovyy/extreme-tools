@@ -1,0 +1,8 @@
+/bin/
+/dist/
+/bench/corpora
+/bench/rivals/
+__pycache__/
+.DS_Store
+
+/.bench/

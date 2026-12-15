@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 367" width="1120" height="367" role="img" aria-labelledby="title desc" font-family="SFMono-Regular,Menlo,Consolas,monospace">
+<title id="title">xcsv CSV processing in milliseconds</title>
+<desc id="desc">Brackets mark the fastest time for each task. Slower times progress from green to amber to red on a logarithmic scale per task.</desc>
+<rect x="0" y="0" width="1120" height="367" fill="#f7f8fa"/>
+<text x="27" y="40" fill="#626778" font-weight="700" text-anchor="start" font-size="21">&gt;</text>
+<text x="54" y="40" fill="#232839" font-weight="700" text-anchor="start" font-size="21">CSV processing</text>
+<text x="1096" y="40" fill="#626778" font-weight="400" text-anchor="end" font-size="19">milliseconds · lower is better</text>
+<rect x="20" y="60" width="1080" height="1" fill="#989dac"/>
+<text x="28" y="98" fill="#232839" font-weight="700" text-anchor="start" font-size="21">Task</text>
+<text x="439" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">xcsv</text>
+<rect x="415" y="104" width="48" height="2" fill="#232839"/>
+<text x="587" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">qsv</text>
+<text x="735" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">xan</text>
+<text x="883" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">mlr</text>
+<text x="1031" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">csvtk</text>
+<text x="28" y="147" fill="#232839" font-weight="400" text-anchor="start" font-size="19">Column statistics</text>
+<text x="358" y="147" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="439" y="147" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[4.72]</text>
+<text x="587" y="147" fill="#b04117" font-weight="500" text-anchor="middle" font-size="21">67.81</text>
+<text x="735" y="147" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">125</text>
+<text x="883" y="147" fill="#626778" font-weight="400" text-anchor="middle" font-size="21">—</text>
+<text x="1031" y="147" fill="#626778" font-weight="400" text-anchor="middle" font-size="21">—</text>
+<text x="28" y="184" fill="#232839" font-weight="400" text-anchor="start" font-size="19">Count 700k plain rows</text>
+<text x="358" y="184" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="439" y="184" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[1.98]</text>
+<text x="587" y="184" fill="#915b02" font-weight="500" text-anchor="middle" font-size="21">23.55</text>
+<text x="735" y="184" fill="#7a6706" font-weight="500" text-anchor="middle" font-size="21">13.11</text>
+<text x="883" y="184" fill="#b43d20" font-weight="500" text-anchor="middle" font-size="21">93.51</text>
+<text x="1031" y="184" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">181</text>
+<text x="28" y="221" fill="#232839" font-weight="400" text-anchor="start" font-size="19">Count 380k quoted rows</text>
+<text x="358" y="221" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="439" y="221" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[1.99]</text>
+<text x="587" y="221" fill="#965704" font-weight="500" text-anchor="middle" font-size="21">23.25</text>
+<text x="735" y="221" fill="#925a02" font-weight="500" text-anchor="middle" font-size="21">19.67</text>
+<text x="883" y="221" fill="#b43d20" font-weight="500" text-anchor="middle" font-size="21">65.92</text>
+<text x="1031" y="221" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">121</text>
+<text x="28" y="258" fill="#232839" font-weight="400" text-anchor="start" font-size="19">Select four columns</text>
+<text x="358" y="258" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="439" y="258" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[5.96]</text>
+<text x="587" y="258" fill="#a34c08" font-weight="500" text-anchor="middle" font-size="21">48.96</text>
+<text x="735" y="258" fill="#965703" font-weight="500" text-anchor="middle" font-size="21">34.46</text>
+<text x="883" y="258" fill="#bc372e" font-weight="500" text-anchor="middle" font-size="21">90.17</text>
+<text x="1031" y="258" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">116</text>
+<text x="28" y="295" fill="#232839" font-weight="400" text-anchor="start" font-size="19">Regex search</text>
+<text x="358" y="295" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="439" y="295" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[3.97]</text>
+<text x="587" y="295" fill="#935a02" font-weight="500" text-anchor="middle" font-size="21">39.68</text>
+<text x="735" y="295" fill="#905c02" font-weight="500" text-anchor="middle" font-size="21">36.17</text>
+<text x="883" y="295" fill="#c23239" font-weight="500" text-anchor="middle" font-size="21">201</text>
+<text x="1031" y="295" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">232</text>
+<text x="28" y="332" fill="#232839" font-weight="400" text-anchor="start" font-size="19">City frequencies</text>
+<text x="358" y="332" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="439" y="332" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[3.15]</text>
+<text x="587" y="332" fill="#9f5006" font-weight="500" text-anchor="middle" font-size="21">35.05</text>
+<text x="735" y="332" fill="#9c5205" font-weight="500" text-anchor="middle" font-size="21">32.69</text>
+<text x="883" y="332" fill="#b43e1f" font-weight="500" text-anchor="middle" font-size="21">66.52</text>
+<text x="1031" y="332" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">115</text>
+</svg>

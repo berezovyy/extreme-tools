@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 583" width="510" height="583" role="img" aria-labelledby="title desc" font-family="SFMono-Regular,Menlo,Consolas,monospace">
+<title id="title">xsed text · 59 MB log in milliseconds</title>
+<desc id="desc">Brackets mark the fastest time for each task. Slower times progress from green to amber to red on a logarithmic scale per task.</desc>
+<rect x="0" y="0" width="510" height="583" fill="#f7f8fa"/>
+<text x="20" y="40" fill="#626778" font-weight="700" text-anchor="start" font-size="18">&gt;</text>
+<text x="43" y="40" fill="#232839" font-weight="700" text-anchor="start" font-size="18">text · 59 MB log</text>
+<text x="486" y="40" fill="#626778" font-weight="400" text-anchor="end" font-size="17">ms · lower is better</text>
+<rect x="20" y="60" width="470" height="1" fill="#989dac"/>
+<text x="20" y="92" fill="#232839" font-weight="700" text-anchor="start" font-size="18">Replace numbers</text>
+<text x="20" y="122" fill="#232839" font-weight="700" text-anchor="start" font-size="18">xsed</text>
+<rect x="20" y="128" width="43" height="2" fill="#232839"/>
+<text x="203" y="122" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[11.77]</text>
+<text x="20" y="152" fill="#232839" font-weight="700" text-anchor="start" font-size="18">sed</text>
+<text x="203" y="152" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">2,020</text>
+<text x="268" y="122" fill="#232839" font-weight="700" text-anchor="start" font-size="18">gsed</text>
+<text x="451" y="122" fill="#9e5006" font-weight="500" text-anchor="middle" font-size="18">356</text>
+<text x="268" y="152" fill="#232839" font-weight="700" text-anchor="start" font-size="18">sd</text>
+<text x="451" y="152" fill="#a74909" font-weight="500" text-anchor="middle" font-size="18">527</text>
+<rect x="20" y="166" width="470" height="1" fill="#989dac"/>
+<text x="20" y="195" fill="#232839" font-weight="700" text-anchor="start" font-size="18">Replace HTTP with HTTPS</text>
+<text x="20" y="225" fill="#232839" font-weight="700" text-anchor="start" font-size="18">xsed</text>
+<rect x="20" y="231" width="43" height="2" fill="#232839"/>
+<text x="203" y="225" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[10.37]</text>
+<text x="20" y="255" fill="#232839" font-weight="700" text-anchor="start" font-size="18">sed</text>
+<text x="203" y="255" fill="#b73b25" font-weight="500" text-anchor="middle" font-size="18">257</text>
+<text x="268" y="225" fill="#232839" font-weight="700" text-anchor="start" font-size="18">gsed</text>
+<text x="451" y="225" fill="#ae4314" font-weight="500" text-anchor="middle" font-size="18">195</text>
+<text x="268" y="255" fill="#232839" font-weight="700" text-anchor="start" font-size="18">sd</text>
+<text x="451" y="255" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">408</text>
+<rect x="20" y="269" width="470" height="1" fill="#989dac"/>
+<text x="20" y="298" fill="#232839" font-weight="700" text-anchor="start" font-size="18">First match per line</text>
+<text x="20" y="328" fill="#232839" font-weight="700" text-anchor="start" font-size="18">xsed</text>
+<rect x="20" y="334" width="43" height="2" fill="#232839"/>
+<text x="203" y="328" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[10.13]</text>
+<text x="20" y="358" fill="#232839" font-weight="700" text-anchor="start" font-size="18">sed</text>
+<text x="203" y="358" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">181</text>
+<text x="268" y="328" fill="#232839" font-weight="700" text-anchor="start" font-size="18">gsed</text>
+<text x="451" y="328" fill="#b73b24" font-weight="500" text-anchor="middle" font-size="18">125</text>
+<text x="268" y="358" fill="#232839" font-weight="700" text-anchor="start" font-size="18">sd</text>
+<text x="451" y="358" fill="#626778" font-weight="400" text-anchor="middle" font-size="18">—</text>
+<rect x="20" y="372" width="470" height="1" fill="#989dac"/>
+<text x="20" y="401" fill="#232839" font-weight="700" text-anchor="start" font-size="18">Print matching lines</text>
+<text x="20" y="431" fill="#232839" font-weight="700" text-anchor="start" font-size="18">xsed</text>
+<rect x="20" y="437" width="43" height="2" fill="#232839"/>
+<text x="203" y="431" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[5.02]</text>
+<text x="20" y="461" fill="#232839" font-weight="700" text-anchor="start" font-size="18">sed</text>
+<text x="203" y="461" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">286</text>
+<text x="268" y="431" fill="#232839" font-weight="700" text-anchor="start" font-size="18">gsed</text>
+<text x="451" y="431" fill="#a74909" font-weight="500" text-anchor="middle" font-size="18">98.88</text>
+<text x="268" y="461" fill="#232839" font-weight="700" text-anchor="start" font-size="18">sd</text>
+<text x="451" y="461" fill="#626778" font-weight="400" text-anchor="middle" font-size="18">—</text>
+<rect x="20" y="475" width="470" height="1" fill="#989dac"/>
+<text x="20" y="504" fill="#232839" font-weight="700" text-anchor="start" font-size="18">Backreference replacement</text>
+<text x="20" y="534" fill="#232839" font-weight="700" text-anchor="start" font-size="18">xsed</text>
+<rect x="20" y="540" width="43" height="2" fill="#232839"/>
+<text x="203" y="534" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[10.51]</text>
+<text x="20" y="564" fill="#232839" font-weight="700" text-anchor="start" font-size="18">sed</text>
+<text x="203" y="564" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">1,040</text>
+<text x="268" y="534" fill="#232839" font-weight="700" text-anchor="start" font-size="18">gsed</text>
+<text x="451" y="534" fill="#8e5d01" font-weight="500" text-anchor="middle" font-size="18">118</text>
+<text x="268" y="564" fill="#232839" font-weight="700" text-anchor="start" font-size="18">sd</text>
+<text x="451" y="564" fill="#626778" font-weight="400" text-anchor="middle" font-size="18">—</text>
+</svg>

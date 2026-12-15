@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 1770" width="510" height="1770" role="img" aria-labelledby="title desc" font-family="SFMono-Regular,Menlo,Consolas,monospace">
+<title id="title">Blood comparisons in milliseconds</title>
+<desc id="desc">Brackets mark the fastest time for each task. Slower times progress from green to amber to red on a logarithmic scale per task.</desc>
+<rect x="0" y="0" width="510" height="1770" fill="#f7f8fa"/>
+<text x="20" y="40" fill="#626778" font-weight="700" text-anchor="start" font-size="18">&gt;</text>
+<text x="43" y="40" fill="#232839" font-weight="700" text-anchor="start" font-size="18">Blood comparisons</text>
+<text x="486" y="40" fill="#626778" font-weight="400" text-anchor="end" font-size="17">ms · lower is better</text>
+<rect x="20" y="60" width="470" height="1" fill="#989dac"/>
+<text x="100" y="115" fill="#232839" font-weight="700" text-anchor="middle" font-size="18">xgrep</text>
+<text x="275" y="115" fill="#232839" font-weight="700" text-anchor="middle" font-size="18">bgrep</text>
+<text x="425" y="115" fill="#232839" font-weight="700" text-anchor="middle" font-size="18">rg</text>
+<rect x="73" y="121" width="54" height="2" fill="#232839"/>
+<text x="20" y="147" fill="#232839" font-weight="400" text-anchor="start" font-size="18">Literal 'fn '</text>
+<text x="100" y="177" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[11.07]</text>
+<text x="275" y="177" fill="#b53d22" font-weight="500" text-anchor="middle" font-size="18">25.05</text>
+<text x="425" y="177" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">28.62</text>
+<text x="20" y="209" fill="#232839" font-weight="400" text-anchor="start" font-size="18">Files with fn</text>
+<text x="100" y="239" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[10.75]</text>
+<text x="275" y="239" fill="#985604" font-weight="500" text-anchor="middle" font-size="18">24.37</text>
+<text x="425" y="239" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">41.24</text>
+<text x="20" y="271" fill="#232839" font-weight="400" text-anchor="start" font-size="18">Count fn per file</text>
+<text x="100" y="301" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[10.39]</text>
+<text x="275" y="301" fill="#995404" font-weight="500" text-anchor="middle" font-size="18">24.38</text>
+<text x="425" y="301" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">40.80</text>
+<text x="20" y="333" fill="#232839" font-weight="400" text-anchor="start" font-size="18">List files · Rust repo †</text>
+<text x="100" y="363" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[2.80]</text>
+<text x="275" y="363" fill="#866202" font-weight="500" text-anchor="middle" font-size="18">4.72</text>
+<text x="425" y="363" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">8.41</text>
+<rect x="20" y="381" width="470" height="1" fill="#989dac"/>
+<text x="100" y="418" fill="#232839" font-weight="700" text-anchor="middle" font-size="18">xfd --no-cache</text>
+<text x="275" y="418" fill="#232839" font-weight="700" text-anchor="middle" font-size="18">bfd</text>
+<text x="425" y="418" fill="#232839" font-weight="700" text-anchor="middle" font-size="18">fd</text>
+<rect x="25" y="424" width="151" height="2" fill="#232839"/>
+<text x="20" y="450" fill="#232839" font-weight="400" text-anchor="start" font-size="18">List entries · Linux †</text>
+<text x="100" y="480" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[40.21]</text>
+<text x="275" y="480" fill="#bc372f" font-weight="500" text-anchor="middle" font-size="18">69.00</text>
+<text x="425" y="480" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">72.42</text>
+<text x="20" y="512" fill="#232839" font-weight="400" text-anchor="start" font-size="18">Symlinks</text>
+<text x="100" y="542" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[49.78]</text>
+<text x="275" y="542" fill="#bf3433" font-weight="500" text-anchor="middle" font-size="18">67.12</text>
+<text x="425" y="542" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">68.46</text>
+<text x="20" y="574" fill="#232839" font-weight="400" text-anchor="start" font-size="18">Empty files · Linux †</text>
+<text x="100" y="604" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[39.29]</text>
+<text x="275" y="604" fill="#905c02" font-weight="500" text-anchor="middle" font-size="18">68.25</text>
+<text x="425" y="604" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">107.88</text>
+<rect x="20" y="622" width="470" height="1" fill="#989dac"/>
+<text x="100" y="659" fill="#232839" font-weight="700" text-anchor="middle" font-size="18">xdu --no-cache</text>
+<text x="275" y="659" fill="#232839" font-weight="700" text-anchor="middle" font-size="18">bdu</text>
+<text x="425" y="659" fill="#232839" font-weight="700" text-anchor="middle" font-size="18">du</text>
+<rect x="25" y="665" width="151" height="2" fill="#232839"/>
+<text x="20" y="691" fill="#232839" font-weight="400" text-anchor="start" font-size="18">Disk usage · Rust repo</text>
+<text x="100" y="721" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[3.93]</text>
+<text x="275" y="721" fill="#9a5405" font-weight="500" text-anchor="middle" font-size="18">6.00</text>
+<text x="425" y="721" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">7.72</text>
+<text x="20" y="753" fill="#232839" font-weight="400" text-anchor="start" font-size="18">Disk usage · Linux</text>
+<text x="100" y="783" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[50.59]</text>
+<text x="275" y="783" fill="#4b741c" font-weight="500" text-anchor="middle" font-size="18">66.40</text>
+<text x="425" y="783" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">194.80</text>
+<rect x="20" y="801" width="470" height="1" fill="#989dac"/>
+<text x="100" y="838" fill="#232839" font-weight="700" text-anchor="middle" font-size="18">xjq</text>
+<text x="275" y="838" fill="#232839" font-weight="700" text-anchor="middle" font-size="18">bjq</text>
+<text x="425" y="838" fill="#232839" font-weight="700" text-anchor="middle" font-size="18">jq</text>
+<rect x="84" y="844" width="32" height="2" fill="#232839"/>
+<text x="20" y="870" fill="#232839" font-weight="400" text-anchor="start" font-size="18">Extract names</text>
+<text x="100" y="900" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[4.77]</text>
+<text x="275" y="900" fill="#686e0c" font-weight="500" text-anchor="middle" font-size="18">17.12</text>
+<text x="425" y="900" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">229.04</text>
+<text x="20" y="932" fill="#232839" font-weight="400" text-anchor="start" font-size="18">Filter and project</text>
+<text x="100" y="962" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[6.19]</text>
+<text x="275" y="962" fill="#686e0c" font-weight="500" text-anchor="middle" font-size="18">22.69</text>
+<text x="425" y="962" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">328.41</text>
+<text x="20" y="994" fill="#232839" font-weight="400" text-anchor="start" font-size="18">Compact JSON</text>
+<text x="100" y="1024" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[14.60]</text>
+<text x="275" y="1024" fill="#48741e" font-weight="500" text-anchor="middle" font-size="18">29.27</text>
+<text x="425" y="1024" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">532.79</text>
+<rect x="20" y="1042" width="470" height="1" fill="#989dac"/>
+<text x="100" y="1079" fill="#232839" font-weight="700" text-anchor="middle" font-size="18">xawk</text>
+<text x="275" y="1079" fill="#232839" font-weight="700" text-anchor="middle" font-size="18">bawk</text>
+<text x="425" y="1079" fill="#232839" font-weight="700" text-anchor="middle" font-size="18">awk</text>
+<rect x="79" y="1085" width="43" height="2" fill="#232839"/>
+<text x="20" y="1111" fill="#232839" font-weight="400" text-anchor="start" font-size="18">Sum column 3</text>
+<text x="100" y="1141" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[5.82]</text>
+<text x="275" y="1141" fill="#5b7311" font-weight="500" text-anchor="middle" font-size="18">17.62</text>
+<text x="425" y="1141" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">383.07</text>
+<text x="20" y="1173" fill="#232839" font-weight="400" text-anchor="start" font-size="18">Print first field</text>
+<text x="100" y="1203" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[11.13]</text>
+<text x="275" y="1203" fill="#317330" font-weight="500" text-anchor="middle" font-size="18">17.35</text>
+<text x="425" y="1203" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">678.03</text>
+<text x="20" y="1235" fill="#232839" font-weight="400" text-anchor="start" font-size="18">Filter errors and warnings</text>
+<text x="100" y="1265" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[13.91]</text>
+<text x="275" y="1265" fill="#517417" font-weight="500" text-anchor="middle" font-size="18">34.75</text>
+<text x="425" y="1265" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">827.47</text>
+<rect x="20" y="1283" width="470" height="1" fill="#989dac"/>
+<text x="100" y="1320" fill="#232839" font-weight="700" text-anchor="middle" font-size="18">xsed</text>
+<text x="275" y="1320" fill="#232839" font-weight="700" text-anchor="middle" font-size="18">bawk</text>
+<text x="425" y="1320" fill="#232839" font-weight="700" text-anchor="middle" font-size="18">gsed</text>
+<rect x="79" y="1326" width="43" height="2" fill="#232839"/>
+<text x="20" y="1352" fill="#232839" font-weight="400" text-anchor="start" font-size="18">Replace HTTP with HTTPS</text>
+<text x="100" y="1382" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[28.52]</text>
+<text x="275" y="1382" fill="#537416" font-weight="500" text-anchor="middle" font-size="18">44.25</text>
+<text x="425" y="1382" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">192.16</text>
+<text x="20" y="1414" fill="#232839" font-weight="400" text-anchor="start" font-size="18">Replace first GET</text>
+<text x="100" y="1444" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[31.97]</text>
+<text x="275" y="1444" fill="#6d6c0b" font-weight="500" text-anchor="middle" font-size="18">52.26</text>
+<text x="425" y="1444" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">129.40</text>
+<rect x="20" y="1462" width="470" height="1" fill="#989dac"/>
+<text x="100" y="1499" fill="#232839" font-weight="700" text-anchor="middle" font-size="18">xsed</text>
+<text x="275" y="1499" fill="#232839" font-weight="700" text-anchor="middle" font-size="18">bgrep</text>
+<text x="425" y="1499" fill="#232839" font-weight="700" text-anchor="middle" font-size="18">gsed</text>
+<rect x="79" y="1505" width="43" height="2" fill="#232839"/>
+<text x="20" y="1531" fill="#232839" font-weight="400" text-anchor="start" font-size="18">Print API v2 lines</text>
+<text x="100" y="1561" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[11.15]</text>
+<text x="275" y="1561" fill="#36742c" font-weight="500" text-anchor="middle" font-size="18">14.80</text>
+<text x="425" y="1561" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">101.91</text>
+<rect x="20" y="1579" width="470" height="1" fill="#989dac"/>
+<text x="100" y="1616" fill="#232839" font-weight="700" text-anchor="middle" font-size="18">xcsv</text>
+<text x="275" y="1616" fill="#232839" font-weight="700" text-anchor="middle" font-size="18">bawk</text>
+<text x="425" y="1616" fill="#232839" font-weight="700" text-anchor="middle" font-size="18">qsv</text>
+<rect x="79" y="1622" width="43" height="2" fill="#232839"/>
+<text x="20" y="1648" fill="#232839" font-weight="400" text-anchor="start" font-size="18">Count plain rows</text>
+<text x="100" y="1678" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[5.18]</text>
+<text x="275" y="1678" fill="#8c5f00" font-weight="500" text-anchor="middle" font-size="18">11.86</text>
+<text x="425" y="1678" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">26.57</text>
+<text x="20" y="1710" fill="#232839" font-weight="400" text-anchor="start" font-size="18">Select columns 1, 3, 4</text>
+<text x="100" y="1740" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[10.92]</text>
+<text x="275" y="1740" fill="#aa470c" font-weight="500" text-anchor="middle" font-size="18">36.53</text>
+<text x="425" y="1740" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">53.08</text>
+</svg>

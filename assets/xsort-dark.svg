@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 367" width="1120" height="367" role="img" aria-labelledby="title desc" font-family="SFMono-Regular,Menlo,Consolas,monospace">
+<title id="title">xsort sorting in milliseconds</title>
+<desc id="desc">Brackets mark the fastest time for each task. Slower times progress from green to amber to red on a logarithmic scale per task.</desc>
+<rect x="0" y="0" width="1120" height="367" fill="#101318"/>
+<text x="27" y="40" fill="#939ab1" font-weight="700" text-anchor="start" font-size="21">&gt;</text>
+<text x="54" y="40" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="21">sorting</text>
+<text x="1096" y="40" fill="#939ab1" font-weight="400" text-anchor="end" font-size="19">milliseconds · lower is better</text>
+<rect x="20" y="60" width="1080" height="1" fill="#586079"/>
+<text x="28" y="98" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="21">Task</text>
+<text x="458" y="98" fill="#e3e5ee" font-weight="700" text-anchor="middle" font-size="20">xsort</text>
+<rect x="428" y="104" width="60" height="2" fill="#e3e5ee"/>
+<text x="642" y="98" fill="#e3e5ee" font-weight="700" text-anchor="middle" font-size="20">sort</text>
+<text x="828" y="98" fill="#e3e5ee" font-weight="700" text-anchor="middle" font-size="20">gsort</text>
+<text x="1012" y="98" fill="#e3e5ee" font-weight="700" text-anchor="middle" font-size="20">uu-sort</text>
+<text x="28" y="147" fill="#e3e5ee" font-weight="400" text-anchor="start" font-size="19">Ignore case · 16 MB</text>
+<text x="358" y="147" fill="#586079" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="458" y="147" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="21">[8.02]</text>
+<text x="642" y="147" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="21">197</text>
+<text x="828" y="147" fill="#ffb06f" font-weight="500" text-anchor="middle" font-size="21">65.39</text>
+<text x="1012" y="147" fill="#f8d47b" font-weight="500" text-anchor="middle" font-size="21">35.89</text>
+<text x="28" y="184" fill="#e3e5ee" font-weight="400" text-anchor="start" font-size="19">Alphabetical · 16 MB</text>
+<text x="358" y="184" fill="#586079" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="458" y="184" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="21">[7.52]</text>
+<text x="642" y="184" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="21">152</text>
+<text x="828" y="184" fill="#ffab6e" font-weight="500" text-anchor="middle" font-size="21">57.34</text>
+<text x="1012" y="184" fill="#e7d57e" font-weight="500" text-anchor="middle" font-size="21">24.66</text>
+<text x="28" y="221" fill="#e3e5ee" font-weight="400" text-anchor="start" font-size="19">Reverse · 16 MB</text>
+<text x="358" y="221" fill="#586079" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="458" y="221" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="21">[7.45]</text>
+<text x="642" y="221" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="21">153</text>
+<text x="828" y="221" fill="#ffad6e" font-weight="500" text-anchor="middle" font-size="21">56.09</text>
+<text x="1012" y="221" fill="#e8d57e" font-weight="500" text-anchor="middle" font-size="21">25.16</text>
+<text x="28" y="258" fill="#e3e5ee" font-weight="400" text-anchor="start" font-size="19">Unique · 16 MB</text>
+<text x="358" y="258" fill="#586079" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="458" y="258" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="21">[8.92]</text>
+<text x="642" y="258" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="21">161</text>
+<text x="828" y="258" fill="#ffb270" font-weight="500" text-anchor="middle" font-size="21">57.72</text>
+<text x="1012" y="258" fill="#f3d47c" font-weight="500" text-anchor="middle" font-size="21">32.71</text>
+<text x="28" y="295" fill="#e3e5ee" font-weight="400" text-anchor="start" font-size="19">Numeric key · 29 MB CSV</text>
+<text x="358" y="295" fill="#586079" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="458" y="295" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="21">[10.10]</text>
+<text x="642" y="295" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="21">185</text>
+<text x="828" y="295" fill="#ffae6f" font-weight="500" text-anchor="middle" font-size="21">68.94</text>
+<text x="1012" y="295" fill="#ffab6e" font-weight="500" text-anchor="middle" font-size="21">72.24</text>
+<text x="28" y="332" fill="#e3e5ee" font-weight="400" text-anchor="start" font-size="19">Sort log · 59 MB</text>
+<text x="358" y="332" fill="#586079" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="458" y="332" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="21">[15.13]</text>
+<text x="642" y="332" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="21">298</text>
+<text x="828" y="332" fill="#ffcb77" font-weight="500" text-anchor="middle" font-size="21">74.52</text>
+<text x="1012" y="332" fill="#ebd47d" font-weight="500" text-anchor="middle" font-size="21">51.89</text>
+</svg>

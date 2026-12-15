@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 686" width="510" height="686" role="img" aria-labelledby="title desc" font-family="SFMono-Regular,Menlo,Consolas,monospace">
+<title id="title">xyq YAML queries in milliseconds</title>
+<desc id="desc">Brackets mark the fastest time for each task. Slower times progress from green to amber to red on a logarithmic scale per task.</desc>
+<rect x="0" y="0" width="510" height="686" fill="#f7f8fa"/>
+<text x="20" y="40" fill="#626778" font-weight="700" text-anchor="start" font-size="18">&gt;</text>
+<text x="43" y="40" fill="#232839" font-weight="700" text-anchor="start" font-size="18">YAML queries</text>
+<text x="486" y="40" fill="#626778" font-weight="400" text-anchor="end" font-size="17">ms · lower is better</text>
+<rect x="20" y="60" width="470" height="1" fill="#989dac"/>
+<text x="20" y="92" fill="#232839" font-weight="700" text-anchor="start" font-size="18">Deployment names · 8.4 MB</text>
+<text x="20" y="122" fill="#232839" font-weight="700" text-anchor="start" font-size="18">xyq</text>
+<rect x="20" y="128" width="32" height="2" fill="#232839"/>
+<text x="203" y="122" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[2.70]</text>
+<text x="20" y="152" fill="#232839" font-weight="700" text-anchor="start" font-size="18">yq</text>
+<text x="203" y="152" fill="#c2313a" font-weight="500" text-anchor="middle" font-size="18">514</text>
+<text x="268" y="122" fill="#232839" font-weight="700" text-anchor="start" font-size="18">dasel</text>
+<text x="451" y="122" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">610</text>
+<rect x="20" y="166" width="470" height="1" fill="#989dac"/>
+<text x="20" y="195" fill="#232839" font-weight="700" text-anchor="start" font-size="18">Resource kinds · 844 KB</text>
+<text x="20" y="225" fill="#232839" font-weight="700" text-anchor="start" font-size="18">xyq</text>
+<rect x="20" y="231" width="32" height="2" fill="#232839"/>
+<text x="203" y="225" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[1.69]</text>
+<text x="20" y="255" fill="#232839" font-weight="700" text-anchor="start" font-size="18">yq</text>
+<text x="203" y="255" fill="#c4303d" font-weight="500" text-anchor="middle" font-size="18">58.97</text>
+<text x="268" y="225" fill="#232839" font-weight="700" text-anchor="start" font-size="18">dasel</text>
+<text x="451" y="225" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">62.98</text>
+<rect x="20" y="269" width="470" height="1" fill="#989dac"/>
+<text x="20" y="298" fill="#232839" font-weight="700" text-anchor="start" font-size="18">YAML to JSON · 844 KB</text>
+<text x="20" y="328" fill="#232839" font-weight="700" text-anchor="start" font-size="18">xyq</text>
+<rect x="20" y="334" width="32" height="2" fill="#232839"/>
+<text x="203" y="328" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[1.98]</text>
+<text x="20" y="358" fill="#232839" font-weight="700" text-anchor="start" font-size="18">yq</text>
+<text x="203" y="358" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">84.61</text>
+<text x="268" y="328" fill="#232839" font-weight="700" text-anchor="start" font-size="18">dasel</text>
+<text x="451" y="328" fill="#c2313a" font-weight="500" text-anchor="middle" font-size="18">75.02</text>
+<rect x="20" y="372" width="470" height="1" fill="#989dac"/>
+<text x="20" y="401" fill="#232839" font-weight="700" text-anchor="start" font-size="18">Nested ports · 3.7 MB</text>
+<text x="20" y="431" fill="#232839" font-weight="700" text-anchor="start" font-size="18">xyq</text>
+<rect x="20" y="437" width="32" height="2" fill="#232839"/>
+<text x="203" y="431" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[2.04]</text>
+<text x="20" y="461" fill="#232839" font-weight="700" text-anchor="start" font-size="18">yq</text>
+<text x="203" y="461" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">352</text>
+<text x="268" y="431" fill="#232839" font-weight="700" text-anchor="start" font-size="18">dasel</text>
+<text x="451" y="431" fill="#bd3631" font-weight="500" text-anchor="middle" font-size="18">242</text>
+<rect x="20" y="475" width="470" height="1" fill="#989dac"/>
+<text x="20" y="504" fill="#232839" font-weight="700" text-anchor="start" font-size="18">TOML to JSON · 57 KB</text>
+<text x="20" y="534" fill="#232839" font-weight="700" text-anchor="start" font-size="18">xyq</text>
+<rect x="20" y="540" width="32" height="2" fill="#232839"/>
+<text x="203" y="534" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[1.27]</text>
+<text x="20" y="564" fill="#232839" font-weight="700" text-anchor="start" font-size="18">yq</text>
+<text x="203" y="564" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">502</text>
+<text x="268" y="534" fill="#232839" font-weight="700" text-anchor="start" font-size="18">dasel</text>
+<text x="451" y="534" fill="#557415" font-weight="500" text-anchor="middle" font-size="18">5.25</text>
+<rect x="20" y="578" width="470" height="1" fill="#989dac"/>
+<text x="20" y="607" fill="#232839" font-weight="700" text-anchor="start" font-size="18">JSON to YAML · 176 KB</text>
+<text x="20" y="637" fill="#232839" font-weight="700" text-anchor="start" font-size="18">xyq</text>
+<rect x="20" y="643" width="32" height="2" fill="#232839"/>
+<text x="203" y="637" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[1.50]</text>
+<text x="20" y="667" fill="#232839" font-weight="700" text-anchor="start" font-size="18">yq</text>
+<text x="203" y="667" fill="#c2313a" font-weight="500" text-anchor="middle" font-size="18">18.68</text>
+<text x="268" y="637" fill="#232839" font-weight="700" text-anchor="start" font-size="18">dasel</text>
+<text x="451" y="637" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">20.16</text>
+</svg>

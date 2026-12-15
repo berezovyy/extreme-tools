@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 330" width="1120" height="330" role="img" aria-labelledby="title desc" font-family="SFMono-Regular,Menlo,Consolas,monospace">
+<title id="title">xsed text · 59 MB log in milliseconds</title>
+<desc id="desc">Brackets mark the fastest time for each task. Slower times progress from green to amber to red on a logarithmic scale per task.</desc>
+<rect x="0" y="0" width="1120" height="330" fill="#f7f8fa"/>
+<text x="27" y="40" fill="#626778" font-weight="700" text-anchor="start" font-size="21">&gt;</text>
+<text x="54" y="40" fill="#232839" font-weight="700" text-anchor="start" font-size="21">text · 59 MB log</text>
+<text x="1096" y="40" fill="#626778" font-weight="400" text-anchor="end" font-size="19">milliseconds · lower is better</text>
+<rect x="20" y="60" width="1080" height="1" fill="#989dac"/>
+<text x="28" y="98" fill="#232839" font-weight="700" text-anchor="start" font-size="21">Task</text>
+<text x="458" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">xsed</text>
+<rect x="434" y="104" width="48" height="2" fill="#232839"/>
+<text x="642" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">sed</text>
+<text x="828" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">gsed</text>
+<text x="1012" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">sd</text>
+<text x="28" y="147" fill="#232839" font-weight="400" text-anchor="start" font-size="19">Replace numbers</text>
+<text x="358" y="147" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="458" y="147" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[11.77]</text>
+<text x="642" y="147" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">2,020</text>
+<text x="828" y="147" fill="#9e5006" font-weight="500" text-anchor="middle" font-size="21">356</text>
+<text x="1012" y="147" fill="#a74909" font-weight="500" text-anchor="middle" font-size="21">527</text>
+<text x="28" y="184" fill="#232839" font-weight="400" text-anchor="start" font-size="19">Replace HTTP with HTTPS</text>
+<text x="358" y="184" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="458" y="184" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[10.37]</text>
+<text x="642" y="184" fill="#b73b25" font-weight="500" text-anchor="middle" font-size="21">257</text>
+<text x="828" y="184" fill="#ae4314" font-weight="500" text-anchor="middle" font-size="21">195</text>
+<text x="1012" y="184" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">408</text>
+<text x="28" y="221" fill="#232839" font-weight="400" text-anchor="start" font-size="19">First match per line</text>
+<text x="358" y="221" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="458" y="221" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[10.13]</text>
+<text x="642" y="221" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">181</text>
+<text x="828" y="221" fill="#b73b24" font-weight="500" text-anchor="middle" font-size="21">125</text>
+<text x="1012" y="221" fill="#626778" font-weight="400" text-anchor="middle" font-size="21">—</text>
+<text x="28" y="258" fill="#232839" font-weight="400" text-anchor="start" font-size="19">Print matching lines</text>
+<text x="358" y="258" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="458" y="258" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[5.02]</text>
+<text x="642" y="258" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">286</text>
+<text x="828" y="258" fill="#a74909" font-weight="500" text-anchor="middle" font-size="21">98.88</text>
+<text x="1012" y="258" fill="#626778" font-weight="400" text-anchor="middle" font-size="21">—</text>
+<text x="28" y="295" fill="#232839" font-weight="400" text-anchor="start" font-size="19">Backreference replacement</text>
+<text x="358" y="295" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="458" y="295" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[10.51]</text>
+<text x="642" y="295" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">1,040</text>
+<text x="828" y="295" fill="#8e5d01" font-weight="500" text-anchor="middle" font-size="21">118</text>
+<text x="1012" y="295" fill="#626778" font-weight="400" text-anchor="middle" font-size="21">—</text>
+</svg>

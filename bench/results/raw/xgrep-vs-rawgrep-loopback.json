@@ -1,0 +1,167 @@
+{
+ "date": "2026-12-15T13:56:49",
+ "env": "Apple M5 Pro (OrbStack Linux x86_64, ext4 loopback)",
+ "arch": "x86_64",
+ "ncpu": 15,
+ "xgrep_commit": "b231fa6",
+ "rawgrep_version": "0.3.1",
+ "rg_version": "14.1.1",
+ "rows": [
+  {
+   "scenario": "1.5 GB file — `-c \"Sherlock Holmes\"`",
+   "cells": {
+    "xgrep": {
+     "argv": [
+      "xgrep",
+      "-c",
+      "Sherlock Holmes",
+      "en.sample.txt"
+     ],
+     "result": 830,
+     "median": 0.072444641,
+     "mean": 0.0727711354,
+     "stddev": 0.005851544477101832,
+     "min": 0.061299792000000006,
+     "max": 0.08034021100000001,
+     "n": 15,
+     "matches_rg": true
+    },
+    "rawgrep --no-cache": {
+     "argv": [
+      "rawgrep",
+      "--no-cache",
+      "--no-binary-cache",
+      "--color",
+      "never",
+      "--large",
+      "-c",
+      "Sherlock Holmes",
+      "en.sample.txt"
+     ],
+     "result": 830,
+     "median": 1.337731417,
+     "mean": 1.34238085,
+     "stddev": 0.011226451921079907,
+     "min": 1.336578532,
+     "max": 1.362431678,
+     "n": 5,
+     "matches_rg": true
+    },
+    "xgrep --fast": {
+     "argv": [
+      "xgrep",
+      "--fast",
+      "-c",
+      "Sherlock Holmes",
+      "en.sample.txt"
+     ],
+     "result": 830,
+     "median": 0.069089778,
+     "mean": 0.070003997,
+     "stddev": 0.004794998069066736,
+     "min": 0.063729231,
+     "max": 0.081556971,
+     "n": 15,
+     "matches_rg": true
+    },
+    "rawgrep": {
+     "argv": [
+      "rawgrep",
+      "--color",
+      "never",
+      "--large",
+      "-c",
+      "Sherlock Holmes",
+      "en.sample.txt"
+     ],
+     "result": 830,
+     "median": 1.453686652,
+     "mean": 1.4571088401999999,
+     "stddev": 0.0058095802863537445,
+     "min": 1.452390223,
+     "max": 1.46404291,
+     "n": 5,
+     "matches_rg": true
+    }
+   }
+  },
+  {
+   "scenario": "1.5 GB file — 5-way alternation `-c`",
+   "cells": {
+    "xgrep": {
+     "argv": [
+      "xgrep",
+      "-c",
+      "Sherlock Holmes|John Watson|Irene Adler|Inspector Lestrade|Professor Moriarty",
+      "en.sample.txt"
+     ],
+     "result": 1094,
+     "median": 0.105758352,
+     "mean": 0.1078648154,
+     "stddev": 0.012294533346785158,
+     "min": 0.08863320100000001,
+     "max": 0.13187995900000002,
+     "n": 15,
+     "matches_rg": true
+    },
+    "rawgrep --no-cache": {
+     "argv": [
+      "rawgrep",
+      "--no-cache",
+      "--no-binary-cache",
+      "--color",
+      "never",
+      "--large",
+      "-c",
+      "Sherlock Holmes|John Watson|Irene Adler|Inspector Lestrade|Professor Moriarty",
+      "en.sample.txt"
+     ],
+     "result": 1094,
+     "median": 0.42321095200000003,
+     "mean": 0.423733456909091,
+     "stddev": 0.0015460471730440414,
+     "min": 0.42181048200000004,
+     "max": 0.42608781100000004,
+     "n": 11,
+     "matches_rg": true
+    },
+    "xgrep --fast": {
+     "argv": [
+      "xgrep",
+      "--fast",
+      "-c",
+      "Sherlock Holmes|John Watson|Irene Adler|Inspector Lestrade|Professor Moriarty",
+      "en.sample.txt"
+     ],
+     "result": 1094,
+     "median": 0.10015605300000001,
+     "mean": 0.10164079646666666,
+     "stddev": 0.008881660314602203,
+     "min": 0.09095068,
+     "max": 0.120184313,
+     "n": 15,
+     "matches_rg": true
+    },
+    "rawgrep": {
+     "argv": [
+      "rawgrep",
+      "--color",
+      "never",
+      "--large",
+      "-c",
+      "Sherlock Holmes|John Watson|Irene Adler|Inspector Lestrade|Professor Moriarty",
+      "en.sample.txt"
+     ],
+     "result": 1094,
+     "median": 0.42296424200000005,
+     "mean": 0.4253603654545454,
+     "stddev": 0.007945126347185947,
+     "min": 0.42233927800000004,
+     "max": 0.44926270500000004,
+     "n": 11,
+     "matches_rg": true
+    }
+   }
+  }
+ ]
+}

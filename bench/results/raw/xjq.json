@@ -1,0 +1,836 @@
+{
+  "suite": "xjq",
+  "date": "2026-12-15T14:55:01",
+  "machine": "Apple M5 Pro",
+  "os": "macOS 26.6.2 (APFS)",
+  "versions": {
+    "xjq": "xjq 0.1.0",
+    "jaq": "jaq 3.2.0",
+    "gojq": "gojq 0.12.20 (rev: e7c14ec/go1.27.3)",
+    "jq": "jq-1.8.2",
+    "bjq": "bjq 0.1.1"
+  },
+  "rows": [
+    {
+      "scenario": "21 MB NDJSON (150k) \u2014 `-r .user.name`",
+      "cwd": "bench/corpora/jq",
+      "parity_mode": "exact",
+      "cells": {
+        "xjq": {
+          "argv": [
+            "xjq",
+            "-r",
+            ".user.name",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.002725791,
+          "mean": 0.0027661443999999996,
+          "stddev": 0.00011910875364604517,
+          "min": 0.002603625,
+          "max": 0.002992916,
+          "n": 15,
+          "peak_rss_bytes": 3227648.0,
+          "rc": 0,
+          "out_bytes": 1214700,
+          "matches_ref": true
+        },
+        "jaq": {
+          "argv": [
+            "jaq",
+            "-r",
+            ".user.name",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.225596667,
+          "mean": 0.2255191972,
+          "stddev": 0.0018243071858237898,
+          "min": 0.2218565,
+          "max": 0.22785458300000003,
+          "n": 15,
+          "peak_rss_bytes": 25100288.0,
+          "rc": 0,
+          "out_bytes": 1214700,
+          "matches_ref": true
+        },
+        "gojq": {
+          "argv": [
+            "gojq",
+            "-r",
+            ".user.name",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.44073454200000006,
+          "mean": 0.44060519300000006,
+          "stddev": 0.0009220072362286551,
+          "min": 0.43926766700000003,
+          "max": 0.44217875,
+          "n": 8,
+          "peak_rss_bytes": 14819328.0,
+          "rc": 0,
+          "out_bytes": 1214700,
+          "matches_ref": true
+        },
+        "jq": {
+          "argv": [
+            "jq",
+            "-r",
+            ".user.name",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.24404,
+          "mean": 0.2440664055333334,
+          "stddev": 0.0037403487062077486,
+          "min": 0.23932025,
+          "max": 0.252788875,
+          "n": 15,
+          "peak_rss_bytes": 2736128.0,
+          "rc": 0,
+          "out_bytes": 1214700,
+          "matches_ref": true
+        },
+        "bjq": {
+          "argv": [
+            "bjq",
+            "-r",
+            ".user.name",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.016219875,
+          "mean": 0.01620935826666667,
+          "stddev": 8.327819428060396e-05,
+          "min": 0.016046209000000002,
+          "max": 0.016366292,
+          "n": 15,
+          "peak_rss_bytes": 2850816.0,
+          "rc": 0,
+          "out_bytes": 1214700,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "21 MB NDJSON \u2014 filter + project `select(.status>=400)`",
+      "cwd": "bench/corpora/jq",
+      "parity_mode": "json_stream",
+      "cells": {
+        "xjq": {
+          "argv": [
+            "xjq",
+            "-c",
+            "select(.status >= 400) | {id: .user.id, path, ms}",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.0034821250000000004,
+          "mean": 0.0035028028,
+          "stddev": 0.00020299098988491376,
+          "min": 0.003144083,
+          "max": 0.0038752500000000002,
+          "n": 15,
+          "peak_rss_bytes": 3948544.0,
+          "rc": 0,
+          "out_bytes": 3607985,
+          "matches_ref": true
+        },
+        "jaq": {
+          "argv": [
+            "jaq",
+            "-c",
+            "select(.status >= 400) | {id: .user.id, path, ms}",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.296474583,
+          "mean": 0.29665486458333334,
+          "stddev": 0.001376491304913233,
+          "min": 0.295285083,
+          "max": 0.29959504200000003,
+          "n": 12,
+          "peak_rss_bytes": 25149440.0,
+          "rc": 0,
+          "out_bytes": 3607985,
+          "matches_ref": true
+        },
+        "gojq": {
+          "argv": [
+            "gojq",
+            "-c",
+            "select(.status >= 400) | {id: .user.id, path, ms}",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.44468304200000003,
+          "mean": 0.444710948,
+          "stddev": 0.002558286232533921,
+          "min": 0.440931666,
+          "max": 0.44901191700000004,
+          "n": 8,
+          "peak_rss_bytes": 15458304.0,
+          "rc": 0,
+          "out_bytes": 3607985,
+          "matches_ref": true
+        },
+        "jq": {
+          "argv": [
+            "jq",
+            "-c",
+            "select(.status >= 400) | {id: .user.id, path, ms}",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.34849825,
+          "mean": 0.3500362950833334,
+          "stddev": 0.0053152261956190385,
+          "min": 0.34250458300000003,
+          "max": 0.357294416,
+          "n": 12,
+          "peak_rss_bytes": 2768896.0,
+          "rc": 0,
+          "out_bytes": 3607985,
+          "matches_ref": true
+        },
+        "bjq": {
+          "argv": [
+            "bjq",
+            "-c",
+            "select(.status >= 400) | {id: .user.id, path, ms}",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.020938083,
+          "mean": 0.020972685933333336,
+          "stddev": 0.0002433144291953074,
+          "min": 0.020487583,
+          "max": 0.021363041000000003,
+          "n": 15,
+          "peak_rss_bytes": 2949120.0,
+          "rc": 0,
+          "out_bytes": 3607985,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "21 MB NDJSON \u2014 compact reformat `-c .`",
+      "cwd": "bench/corpora/jq",
+      "parity_mode": "json_stream",
+      "cells": {
+        "xjq": {
+          "argv": [
+            "xjq",
+            "-c",
+            ".",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.005678750000000001,
+          "mean": 0.0056876694666666665,
+          "stddev": 0.00026192266280031874,
+          "min": 0.0053565,
+          "max": 0.006264291,
+          "n": 15,
+          "peak_rss_bytes": 3653632.0,
+          "rc": 0,
+          "out_bytes": 21151373,
+          "matches_ref": true
+        },
+        "jaq": {
+          "argv": [
+            "jaq",
+            "-c",
+            ".",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.3080160205,
+          "mean": 0.31294504841666676,
+          "stddev": 0.013659905599519856,
+          "min": 0.30375708300000004,
+          "max": 0.342003333,
+          "n": 12,
+          "peak_rss_bytes": 25083904.0,
+          "rc": 0,
+          "out_bytes": 21151373,
+          "matches_ref": true
+        },
+        "gojq": {
+          "argv": [
+            "gojq",
+            "-c",
+            ".",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.511831875,
+          "mean": 0.5105734704285715,
+          "stddev": 0.003183643013706616,
+          "min": 0.50636075,
+          "max": 0.5149670000000001,
+          "n": 7,
+          "peak_rss_bytes": 14925824.0,
+          "rc": 0,
+          "out_bytes": 21151373,
+          "matches_ref": true
+        },
+        "jq": {
+          "argv": [
+            "jq",
+            "-c",
+            ".",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.59185175,
+          "mean": 0.5845841371428572,
+          "stddev": 0.016959101179261103,
+          "min": 0.5547945000000001,
+          "max": 0.604243584,
+          "n": 7,
+          "peak_rss_bytes": 2752512.0,
+          "rc": 0,
+          "out_bytes": 21151373,
+          "matches_ref": true
+        },
+        "bjq": {
+          "argv": [
+            "bjq",
+            "-c",
+            ".",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.022233791000000003,
+          "mean": 0.0222367582,
+          "stddev": 0.00032610934643442183,
+          "min": 0.021805,
+          "max": 0.022981667,
+          "n": 15,
+          "peak_rss_bytes": 2834432.0,
+          "rc": 0,
+          "out_bytes": 21151373,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "21 MB NDJSON \u2014 slurp `group_by(.status)`",
+      "cwd": "bench/corpora/jq",
+      "parity_mode": "json_stream",
+      "cells": {
+        "xjq": {
+          "argv": [
+            "xjq",
+            "-s",
+            "-c",
+            "group_by(.status) | map({k: .[0].status, n: length})",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.002487875,
+          "mean": 0.0024966749333333333,
+          "stddev": 8.402903010309399e-05,
+          "min": 0.002397083,
+          "max": 0.0026616250000000004,
+          "n": 15,
+          "peak_rss_bytes": 2883584.0,
+          "rc": 0,
+          "out_bytes": 222,
+          "matches_ref": true
+        },
+        "jaq": {
+          "argv": [
+            "jaq",
+            "-s",
+            "-c",
+            "group_by(.status) | map({k: .[0].status, n: length})",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.21324320800000002,
+          "mean": 0.21328851386666672,
+          "stddev": 0.0009684766237803491,
+          "min": 0.21210979200000002,
+          "max": 0.215921667,
+          "n": 15,
+          "peak_rss_bytes": 347537408.0,
+          "rc": 0,
+          "out_bytes": 222,
+          "matches_ref": true
+        },
+        "gojq": {
+          "argv": [
+            "gojq",
+            "-s",
+            "-c",
+            "group_by(.status) | map({k: .[0].status, n: length})",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.38616614550000006,
+          "mean": 0.3873349246000001,
+          "stddev": 0.004827206756249576,
+          "min": 0.380665291,
+          "max": 0.395207666,
+          "n": 10,
+          "peak_rss_bytes": 226869248.0,
+          "rc": 0,
+          "out_bytes": 222,
+          "matches_ref": true
+        },
+        "jq": {
+          "argv": [
+            "jq",
+            "-s",
+            "-c",
+            "group_by(.status) | map({k: .[0].status, n: length})",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.45378320850000003,
+          "mean": 0.4553146666250001,
+          "stddev": 0.006361527992820946,
+          "min": 0.44941391700000005,
+          "max": 0.470099666,
+          "n": 8,
+          "peak_rss_bytes": 319717376.0,
+          "rc": 0,
+          "out_bytes": 222,
+          "matches_ref": true
+        },
+        "bjq": {
+          "argv": [
+            "bjq",
+            "-s",
+            "-c",
+            "group_by(.status) | map({k: .[0].status, n: length})",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.3721349165,
+          "mean": 0.37148386240000003,
+          "stddev": 0.0041471488498653645,
+          "min": 0.365403959,
+          "max": 0.377430292,
+          "n": 10,
+          "peak_rss_bytes": 1125285888.0,
+          "rc": 0,
+          "out_bytes": 222,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "21 MB NDJSON \u2014 regex `test(\"^/api/v2/\")`",
+      "cwd": "bench/corpora/jq",
+      "parity_mode": "exact",
+      "cells": {
+        "xjq": {
+          "argv": [
+            "xjq",
+            "-c",
+            "select(.path | test(\"^/api/v2/\")) | .id",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.0031585830000000004,
+          "mean": 0.003159050066666667,
+          "stddev": 0.00019824973231272384,
+          "min": 0.002755458,
+          "max": 0.003469334,
+          "n": 15,
+          "peak_rss_bytes": 3178496.0,
+          "rc": 0,
+          "out_bytes": 234723,
+          "matches_ref": true
+        },
+        "jaq": {
+          "argv": [
+            "jaq",
+            "-c",
+            "select(.path | test(\"^/api/v2/\")) | .id",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.46514077100000006,
+          "mean": 0.4648744740000001,
+          "stddev": 0.0013247530231798017,
+          "min": 0.46234025,
+          "max": 0.46665625000000005,
+          "n": 8,
+          "peak_rss_bytes": 25657344.0,
+          "rc": 0,
+          "out_bytes": 234723,
+          "matches_ref": true
+        },
+        "gojq": {
+          "argv": [
+            "gojq",
+            "-c",
+            "select(.path | test(\"^/api/v2/\")) | .id",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.48826939550000004,
+          "mean": 0.48850069787500006,
+          "stddev": 0.0014464476355029571,
+          "min": 0.48708208300000005,
+          "max": 0.491690917,
+          "n": 8,
+          "peak_rss_bytes": 15376384.0,
+          "rc": 0,
+          "out_bytes": 234723,
+          "matches_ref": true
+        },
+        "jq": {
+          "argv": [
+            "jq",
+            "-c",
+            "select(.path | test(\"^/api/v2/\")) | .id",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.384415563,
+          "mean": 0.38719019169999996,
+          "stddev": 0.009779117738297408,
+          "min": 0.377104417,
+          "max": 0.41292216600000003,
+          "n": 10,
+          "peak_rss_bytes": 3276800.0,
+          "rc": 0,
+          "out_bytes": 234723,
+          "matches_ref": true
+        },
+        "bjq": {
+          "argv": [
+            "bjq",
+            "-c",
+            "select(.path | test(\"^/api/v2/\")) | .id",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 1.424331375,
+          "mean": 1.449234375,
+          "stddev": 0.0643485892407621,
+          "min": 1.40641275,
+          "max": 1.5632069579999999,
+          "n": 5,
+          "peak_rss_bytes": 3489792.0,
+          "rc": 0,
+          "out_bytes": 234723,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "21 MB NDJSON \u2014 update `.ms |= . * 2`",
+      "cwd": "bench/corpora/jq",
+      "parity_mode": "json_stream",
+      "cells": {
+        "xjq": {
+          "argv": [
+            "xjq",
+            "-c",
+            ".ms |= . * 2",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.0055286250000000006,
+          "mean": 0.005593750066666666,
+          "stddev": 0.00029584449785787956,
+          "min": 0.005162792,
+          "max": 0.00604675,
+          "n": 15,
+          "peak_rss_bytes": 3653632.0,
+          "rc": 0,
+          "out_bytes": 21148418,
+          "matches_ref": true
+        },
+        "jaq": {
+          "argv": [
+            "jaq",
+            "-c",
+            ".ms |= . * 2",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.335546146,
+          "mean": 0.3358851626,
+          "stddev": 0.0027206506037747353,
+          "min": 0.332544416,
+          "max": 0.342201917,
+          "n": 10,
+          "peak_rss_bytes": 25116672.0,
+          "rc": 0,
+          "out_bytes": 21154602,
+          "matches_ref": true
+        },
+        "gojq": {
+          "argv": [
+            "gojq",
+            "-c",
+            ".ms |= . * 2",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.7256025420000001,
+          "mean": 0.7271222416,
+          "stddev": 0.0043272373719338625,
+          "min": 0.7227905830000001,
+          "max": 0.732865416,
+          "n": 5,
+          "peak_rss_bytes": 15515648.0,
+          "rc": 0,
+          "out_bytes": 21148418,
+          "matches_ref": true
+        },
+        "jq": {
+          "argv": [
+            "jq",
+            "-c",
+            ".ms |= . * 2",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.836261209,
+          "mean": 0.8327392584,
+          "stddev": 0.016700235166488307,
+          "min": 0.8133739170000001,
+          "max": 0.854489291,
+          "n": 5,
+          "peak_rss_bytes": 2834432.0,
+          "rc": 0,
+          "out_bytes": 21148418,
+          "matches_ref": true
+        },
+        "bjq": {
+          "argv": [
+            "bjq",
+            "-c",
+            ".ms |= . * 2",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.111371625,
+          "mean": 0.11191019180000002,
+          "stddev": 0.0023046634146638174,
+          "min": 0.11047345900000001,
+          "max": 0.120072959,
+          "n": 15,
+          "peak_rss_bytes": 3145728.0,
+          "rc": 0,
+          "out_bytes": 21148418,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "21 MB NDJSON \u2014 format `@csv`",
+      "cwd": "bench/corpora/jq",
+      "parity_mode": "exact",
+      "cells": {
+        "xjq": {
+          "argv": [
+            "xjq",
+            "-r",
+            "[.id, .user.name, .status, .path] | @csv",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.003931375,
+          "mean": 0.0038884750000000006,
+          "stddev": 0.00019345737714028898,
+          "min": 0.003446541,
+          "max": 0.0040967090000000005,
+          "n": 15,
+          "peak_rss_bytes": 3506176.0,
+          "rc": 0,
+          "out_bytes": 5678590,
+          "matches_ref": true
+        },
+        "jaq": {
+          "argv": [
+            "jaq",
+            "-r",
+            "[.id, .user.name, .status, .path] | @csv",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.350254375,
+          "mean": 0.3531229394545455,
+          "stddev": 0.005629369190760585,
+          "min": 0.349228917,
+          "max": 0.368113375,
+          "n": 11,
+          "peak_rss_bytes": 25280512.0,
+          "rc": 0,
+          "out_bytes": 5678590,
+          "matches_ref": true
+        },
+        "gojq": {
+          "argv": [
+            "gojq",
+            "-r",
+            "[.id, .user.name, .status, .path] | @csv",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.513055958,
+          "mean": 0.5129516667142858,
+          "stddev": 0.0008679426604445462,
+          "min": 0.511819875,
+          "max": 0.514398875,
+          "n": 7,
+          "peak_rss_bytes": 15482880.0,
+          "rc": 0,
+          "out_bytes": 5678590,
+          "matches_ref": true
+        },
+        "jq": {
+          "argv": [
+            "jq",
+            "-r",
+            "[.id, .user.name, .status, .path] | @csv",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.387673292,
+          "mean": 0.38820775420000003,
+          "stddev": 0.003206148282548039,
+          "min": 0.384348083,
+          "max": 0.394529583,
+          "n": 10,
+          "peak_rss_bytes": 2932736.0,
+          "rc": 0,
+          "out_bytes": 5678590,
+          "matches_ref": true
+        },
+        "bjq": {
+          "argv": [
+            "bjq",
+            "-r",
+            "[.id, .user.name, .status, .path] | @csv",
+            "bench/corpora/jq/access_23mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.097325834,
+          "mean": 0.09741754460000002,
+          "stddev": 0.0005935578585247978,
+          "min": 0.09672445900000001,
+          "max": 0.09886241600000001,
+          "n": 15,
+          "peak_rss_bytes": 3031040.0,
+          "rc": 0,
+          "out_bytes": 5678590,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "106 MB NDJSON (750k) \u2014 filter + project",
+      "cwd": "bench/corpora/jq",
+      "parity_mode": "json_stream",
+      "cells": {
+        "xjq": {
+          "argv": [
+            "xjq",
+            "-c",
+            "select(.status >= 400) | {id: .user.id, path, ms}",
+            "bench/corpora/jq/access_115mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.008768167,
+          "mean": 0.008770655666666665,
+          "stddev": 9.772275474573582e-05,
+          "min": 0.008634250000000001,
+          "max": 0.009022375000000001,
+          "n": 15,
+          "peak_rss_bytes": 4358144.0,
+          "rc": 0,
+          "out_bytes": 18039925,
+          "matches_ref": true
+        },
+        "jaq": {
+          "argv": [
+            "jaq",
+            "-c",
+            "select(.status >= 400) | {id: .user.id, path, ms}",
+            "bench/corpora/jq/access_115mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 1.4796935,
+          "mean": 1.4795436004,
+          "stddev": 0.00396747205947909,
+          "min": 1.475079209,
+          "max": 1.483500292,
+          "n": 5,
+          "peak_rss_bytes": 109772800.0,
+          "rc": 0,
+          "out_bytes": 18039925,
+          "matches_ref": true
+        },
+        "gojq": {
+          "argv": [
+            "gojq",
+            "-c",
+            "select(.status >= 400) | {id: .user.id, path, ms}",
+            "bench/corpora/jq/access_115mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 2.242405833,
+          "mean": 2.2408917,
+          "stddev": 0.01401400597469475,
+          "min": 2.219685834,
+          "max": 2.257426583,
+          "n": 5,
+          "peak_rss_bytes": 15630336.0,
+          "rc": 0,
+          "out_bytes": 18039925,
+          "matches_ref": true
+        },
+        "jq": {
+          "argv": [
+            "jq",
+            "-c",
+            "select(.status >= 400) | {id: .user.id, path, ms}",
+            "bench/corpora/jq/access_115mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 1.653691709,
+          "mean": 1.6945265916,
+          "stddev": 0.0932330755012115,
+          "min": 1.646607041,
+          "max": 1.860871833,
+          "n": 5,
+          "peak_rss_bytes": 2785280.0,
+          "rc": 0,
+          "out_bytes": 18039925,
+          "matches_ref": true
+        },
+        "bjq": {
+          "argv": [
+            "bjq",
+            "-c",
+            "select(.status >= 400) | {id: .user.id, path, ms}",
+            "bench/corpora/jq/access_115mb.ndjson"
+          ],
+          "stdin": null,
+          "median": 0.09703325,
+          "mean": 0.09675003906666667,
+          "stddev": 0.0008014986288976296,
+          "min": 0.09478304200000001,
+          "max": 0.097602667,
+          "n": 15,
+          "peak_rss_bytes": 2949120.0,
+          "rc": 0,
+          "out_bytes": 18039925,
+          "matches_ref": true
+        }
+      }
+    }
+  ]
+}

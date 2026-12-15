@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 330" width="1120" height="330" role="img" aria-labelledby="title desc" font-family="SFMono-Regular,Menlo,Consolas,monospace">
+<title id="title">xdu disk usage in milliseconds</title>
+<desc id="desc">Brackets mark the fastest time for each task. Slower times progress from green to amber to red on a logarithmic scale per task.</desc>
+<rect x="0" y="0" width="1120" height="330" fill="#f7f8fa"/>
+<text x="27" y="40" fill="#626778" font-weight="700" text-anchor="start" font-size="21">&gt;</text>
+<text x="54" y="40" fill="#232839" font-weight="700" text-anchor="start" font-size="21">disk usage</text>
+<text x="1096" y="40" fill="#626778" font-weight="400" text-anchor="end" font-size="19">milliseconds · lower is better</text>
+<rect x="20" y="60" width="1080" height="1" fill="#989dac"/>
+<text x="28" y="98" fill="#232839" font-weight="700" text-anchor="start" font-size="21">Task</text>
+<text x="465" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">xdu --no-cache</text>
+<rect x="381" y="104" width="168" height="2" fill="#232839"/>
+<text x="610" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">xdu</text>
+<rect x="592" y="104" width="36" height="2" fill="#232839"/>
+<text x="698" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">bdu</text>
+<text x="786" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">du</text>
+<text x="874" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">dust</text>
+<text x="962" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">dua</text>
+<text x="1050" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">gdu</text>
+<text x="28" y="147" fill="#232839" font-weight="400" text-anchor="start" font-size="19">Kernel · disk usage</text>
+<text x="358" y="147" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="465" y="147" fill="#886101" font-weight="500" text-anchor="middle" font-size="21">40.36</text>
+<text x="610" y="147" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[9.97]</text>
+<text x="698" y="147" fill="#9d5106" font-weight="500" text-anchor="middle" font-size="21">66.11</text>
+<text x="786" y="147" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">178</text>
+<text x="874" y="147" fill="#b1401a" font-weight="500" text-anchor="middle" font-size="21">108</text>
+<text x="962" y="147" fill="#9f4f06" font-weight="500" text-anchor="middle" font-size="21">69.79</text>
+<text x="1050" y="147" fill="#a34c08" font-weight="500" text-anchor="middle" font-size="21">76.86</text>
+<text x="28" y="184" fill="#232839" font-weight="400" text-anchor="start" font-size="19">Kernel · apparent size</text>
+<text x="358" y="184" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="465" y="184" fill="#955803" font-weight="500" text-anchor="middle" font-size="21">40.41</text>
+<text x="610" y="184" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[10.07]</text>
+<text x="698" y="184" fill="#ae4313" font-weight="500" text-anchor="middle" font-size="21">66.13</text>
+<text x="786" y="184" fill="#626778" font-weight="400" text-anchor="middle" font-size="21">—</text>
+<text x="874" y="184" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">107</text>
+<text x="962" y="184" fill="#b04118" font-weight="500" text-anchor="middle" font-size="21">69.51</text>
+<text x="1050" y="184" fill="#b53d21" font-weight="500" text-anchor="middle" font-size="21">76.52</text>
+<text x="28" y="221" fill="#232839" font-weight="400" text-anchor="start" font-size="19">Kernel · depth 2</text>
+<text x="358" y="221" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="465" y="221" fill="#856202" font-weight="500" text-anchor="middle" font-size="21">41.16</text>
+<text x="610" y="221" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[11.02]</text>
+<text x="698" y="221" fill="#9d5105" font-weight="500" text-anchor="middle" font-size="21">68.24</text>
+<text x="786" y="221" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">180</text>
+<text x="874" y="221" fill="#b33f1d" font-weight="500" text-anchor="middle" font-size="21">115</text>
+<text x="962" y="221" fill="#626778" font-weight="400" text-anchor="middle" font-size="21">—</text>
+<text x="1050" y="221" fill="#a24d07" font-weight="500" text-anchor="middle" font-size="21">77.43</text>
+<text x="28" y="258" fill="#232839" font-weight="400" text-anchor="start" font-size="19">Kernel · one thread</text>
+<text x="358" y="258" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="465" y="258" fill="#c03435" font-weight="500" text-anchor="middle" font-size="21">153</text>
+<text x="610" y="258" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[10.25]</text>
+<text x="698" y="258" fill="#c03435" font-weight="500" text-anchor="middle" font-size="21">153</text>
+<text x="786" y="258" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">178</text>
+<text x="874" y="258" fill="#626778" font-weight="400" text-anchor="middle" font-size="21">—</text>
+<text x="962" y="258" fill="#626778" font-weight="400" text-anchor="middle" font-size="21">—</text>
+<text x="1050" y="258" fill="#626778" font-weight="400" text-anchor="middle" font-size="21">—</text>
+<text x="28" y="295" fill="#232839" font-weight="400" text-anchor="start" font-size="19">Rust repo · disk usage</text>
+<text x="358" y="295" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="465" y="295" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[2.47]</text>
+<text x="610" y="295" fill="#137347" font-weight="500" text-anchor="middle" font-size="21">2.47</text>
+<text x="698" y="295" fill="#8d5e01" font-weight="500" text-anchor="middle" font-size="21">4.91</text>
+<text x="786" y="295" fill="#995504" font-weight="500" text-anchor="middle" font-size="21">5.61</text>
+<text x="874" y="295" fill="#a54a08" font-weight="500" text-anchor="middle" font-size="21">6.47</text>
+<text x="962" y="295" fill="#9a5305" font-weight="500" text-anchor="middle" font-size="21">5.69</text>
+<text x="1050" y="295" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">9.28</text>
+</svg>

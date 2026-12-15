@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 441" width="1120" height="441" role="img" aria-labelledby="title desc" font-family="SFMono-Regular,Menlo,Consolas,monospace">
+<title id="title">xjq JSON queries in milliseconds</title>
+<desc id="desc">Brackets mark the fastest time for each task. Slower times progress from green to amber to red on a logarithmic scale per task.</desc>
+<rect x="0" y="0" width="1120" height="441" fill="#f7f8fa"/>
+<text x="27" y="40" fill="#626778" font-weight="700" text-anchor="start" font-size="21">&gt;</text>
+<text x="54" y="40" fill="#232839" font-weight="700" text-anchor="start" font-size="21">JSON queries</text>
+<text x="1096" y="40" fill="#626778" font-weight="400" text-anchor="end" font-size="19">milliseconds · lower is better</text>
+<rect x="20" y="60" width="1080" height="1" fill="#989dac"/>
+<text x="28" y="98" fill="#232839" font-weight="700" text-anchor="start" font-size="21">Task</text>
+<text x="439" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">xjq</text>
+<rect x="421" y="104" width="36" height="2" fill="#232839"/>
+<text x="587" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">bjq</text>
+<text x="735" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">jq</text>
+<text x="883" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">jaq</text>
+<text x="1031" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">gojq</text>
+<text x="28" y="147" fill="#232839" font-weight="400" text-anchor="start" font-size="19">Filter and project · 750k</text>
+<text x="358" y="147" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="439" y="147" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[8.77]</text>
+<text x="587" y="147" fill="#7d6505" font-weight="500" text-anchor="middle" font-size="21">97.03</text>
+<text x="735" y="147" fill="#bf3435" font-weight="500" text-anchor="middle" font-size="21">1,650</text>
+<text x="883" y="147" fill="#bd3630" font-weight="500" text-anchor="middle" font-size="21">1,480</text>
+<text x="1031" y="147" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">2,240</text>
+<text x="28" y="184" fill="#232839" font-weight="400" text-anchor="start" font-size="19">Extract .user.name</text>
+<text x="358" y="184" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="439" y="184" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[2.73]</text>
+<text x="587" y="184" fill="#6c6c0b" font-weight="500" text-anchor="middle" font-size="21">16.22</text>
+<text x="735" y="184" fill="#b83a27" font-weight="500" text-anchor="middle" font-size="21">244</text>
+<text x="883" y="184" fill="#b63c24" font-weight="500" text-anchor="middle" font-size="21">226</text>
+<text x="1031" y="184" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">441</text>
+<text x="28" y="221" fill="#232839" font-weight="400" text-anchor="start" font-size="19">Filter and project · 150k</text>
+<text x="358" y="221" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="439" y="221" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[3.48]</text>
+<text x="587" y="221" fill="#706a09" font-weight="500" text-anchor="middle" font-size="21">20.94</text>
+<text x="735" y="221" fill="#c03336" font-weight="500" text-anchor="middle" font-size="21">348</text>
+<text x="883" y="221" fill="#bc372e" font-weight="500" text-anchor="middle" font-size="21">296</text>
+<text x="1031" y="221" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">445</text>
+<text x="28" y="258" fill="#232839" font-weight="400" text-anchor="start" font-size="19">Compact JSON</text>
+<text x="358" y="258" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="439" y="258" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[5.68]</text>
+<text x="587" y="258" fill="#61710f" font-weight="500" text-anchor="middle" font-size="21">22.23</text>
+<text x="735" y="258" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">592</text>
+<text x="883" y="258" fill="#b53d22" font-weight="500" text-anchor="middle" font-size="21">308</text>
+<text x="1031" y="258" fill="#c2313a" font-weight="500" text-anchor="middle" font-size="21">512</text>
+<text x="28" y="295" fill="#232839" font-weight="400" text-anchor="start" font-size="19">Regex filter</text>
+<text x="358" y="295" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="439" y="295" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[3.16]</text>
+<text x="587" y="295" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">1,420</text>
+<text x="735" y="295" fill="#ac4411" font-weight="500" text-anchor="middle" font-size="21">384</text>
+<text x="883" y="295" fill="#b04118" font-weight="500" text-anchor="middle" font-size="21">465</text>
+<text x="1031" y="295" fill="#b1401a" font-weight="500" text-anchor="middle" font-size="21">488</text>
+<text x="28" y="332" fill="#232839" font-weight="400" text-anchor="start" font-size="19">Group by status</text>
+<text x="358" y="332" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="439" y="332" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[2.49]</text>
+<text x="587" y="332" fill="#c13238" font-weight="500" text-anchor="middle" font-size="21">372</text>
+<text x="735" y="332" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">454</text>
+<text x="883" y="332" fill="#b53d20" font-weight="500" text-anchor="middle" font-size="21">213</text>
+<text x="1031" y="332" fill="#c2313a" font-weight="500" text-anchor="middle" font-size="21">386</text>
+<text x="28" y="369" fill="#232839" font-weight="400" text-anchor="start" font-size="19">Extract name · -S -r</text>
+<text x="358" y="369" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="439" y="369" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[5.24]</text>
+<text x="587" y="369" fill="#656f0d" font-weight="500" text-anchor="middle" font-size="21">17.79</text>
+<text x="735" y="369" fill="#c4303d" font-weight="500" text-anchor="middle" font-size="21">236</text>
+<text x="883" y="369" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">252</text>
+<text x="1031" y="369" fill="#626778" font-weight="400" text-anchor="middle" font-size="21">—</text>
+<text x="28" y="406" fill="#232839" font-weight="400" text-anchor="start" font-size="19">from_entries · 5k</text>
+<text x="358" y="406" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="439" y="406" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[2.66]</text>
+<text x="587" y="406" fill="#4a741d" font-weight="500" text-anchor="middle" font-size="21">3.40</text>
+<text x="735" y="406" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">9.09</text>
+<text x="883" y="406" fill="#a24d07" font-weight="500" text-anchor="middle" font-size="21">6.27</text>
+<text x="1031" y="406" fill="#626778" font-weight="400" text-anchor="middle" font-size="21">—</text>
+</svg>

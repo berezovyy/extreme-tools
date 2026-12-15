@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 866" width="510" height="866" role="img" aria-labelledby="title desc" font-family="SFMono-Regular,Menlo,Consolas,monospace">
+<title id="title">xcsv CSV processing in milliseconds</title>
+<desc id="desc">Brackets mark the fastest time for each task. Slower times progress from green to amber to red on a logarithmic scale per task.</desc>
+<rect x="0" y="0" width="510" height="866" fill="#101318"/>
+<text x="20" y="40" fill="#939ab1" font-weight="700" text-anchor="start" font-size="18">&gt;</text>
+<text x="43" y="40" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">CSV processing</text>
+<text x="486" y="40" fill="#939ab1" font-weight="400" text-anchor="end" font-size="17">ms · lower is better</text>
+<rect x="20" y="60" width="470" height="1" fill="#586079"/>
+<text x="20" y="92" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">Column statistics</text>
+<text x="20" y="122" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">xcsv</text>
+<rect x="20" y="128" width="43" height="2" fill="#e3e5ee"/>
+<text x="203" y="122" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="18">[4.72]</text>
+<text x="20" y="152" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">qsv</text>
+<text x="203" y="152" fill="#ff906e" font-weight="500" text-anchor="middle" font-size="18">67.81</text>
+<text x="20" y="182" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">xan</text>
+<text x="203" y="182" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="18">125</text>
+<text x="268" y="122" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">mlr</text>
+<text x="451" y="122" fill="#939ab1" font-weight="400" text-anchor="middle" font-size="18">—</text>
+<text x="268" y="152" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">csvtk</text>
+<text x="451" y="152" fill="#939ab1" font-weight="400" text-anchor="middle" font-size="18">—</text>
+<rect x="20" y="196" width="470" height="1" fill="#586079"/>
+<text x="20" y="225" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">Count 700k plain rows</text>
+<text x="20" y="255" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">xcsv</text>
+<rect x="20" y="261" width="43" height="2" fill="#e3e5ee"/>
+<text x="203" y="255" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="18">[1.98]</text>
+<text x="20" y="285" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">qsv</text>
+<text x="203" y="285" fill="#ffc876" font-weight="500" text-anchor="middle" font-size="18">23.55</text>
+<text x="20" y="315" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">xan</text>
+<text x="203" y="315" fill="#ecd47d" font-weight="500" text-anchor="middle" font-size="18">13.11</text>
+<text x="268" y="255" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">mlr</text>
+<text x="451" y="255" fill="#ff8a72" font-weight="500" text-anchor="middle" font-size="18">93.51</text>
+<text x="268" y="285" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">csvtk</text>
+<text x="451" y="285" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="18">181</text>
+<rect x="20" y="329" width="470" height="1" fill="#586079"/>
+<text x="20" y="358" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">Count 380k quoted rows</text>
+<text x="20" y="388" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">xcsv</text>
+<rect x="20" y="394" width="43" height="2" fill="#e3e5ee"/>
+<text x="203" y="388" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="18">[1.99]</text>
+<text x="20" y="418" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">qsv</text>
+<text x="203" y="418" fill="#ffbd73" font-weight="500" text-anchor="middle" font-size="18">23.25</text>
+<text x="20" y="448" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">xan</text>
+<text x="203" y="448" fill="#ffc675" font-weight="500" text-anchor="middle" font-size="18">19.67</text>
+<text x="268" y="388" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">mlr</text>
+<text x="451" y="388" fill="#ff8a72" font-weight="500" text-anchor="middle" font-size="18">65.92</text>
+<text x="268" y="418" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">csvtk</text>
+<text x="451" y="418" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="18">121</text>
+<rect x="20" y="462" width="470" height="1" fill="#586079"/>
+<text x="20" y="491" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">Select four columns</text>
+<text x="20" y="521" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">xcsv</text>
+<rect x="20" y="527" width="43" height="2" fill="#e3e5ee"/>
+<text x="203" y="521" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="18">[5.96]</text>
+<text x="20" y="551" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">qsv</text>
+<text x="203" y="551" fill="#ffa36c" font-weight="500" text-anchor="middle" font-size="18">48.96</text>
+<text x="20" y="581" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">xan</text>
+<text x="203" y="581" fill="#ffbe73" font-weight="500" text-anchor="middle" font-size="18">34.46</text>
+<text x="268" y="521" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">mlr</text>
+<text x="451" y="521" fill="#ff8077" font-weight="500" text-anchor="middle" font-size="18">90.17</text>
+<text x="268" y="551" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">csvtk</text>
+<text x="451" y="551" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="18">116</text>
+<rect x="20" y="595" width="470" height="1" fill="#586079"/>
+<text x="20" y="624" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">Regex search</text>
+<text x="20" y="654" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">xcsv</text>
+<rect x="20" y="660" width="43" height="2" fill="#e3e5ee"/>
+<text x="203" y="654" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="18">[3.97]</text>
+<text x="20" y="684" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">qsv</text>
+<text x="203" y="684" fill="#ffc475" font-weight="500" text-anchor="middle" font-size="18">39.68</text>
+<text x="20" y="714" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">xan</text>
+<text x="203" y="714" fill="#ffc976" font-weight="500" text-anchor="middle" font-size="18">36.17</text>
+<text x="268" y="654" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">mlr</text>
+<text x="451" y="654" fill="#ff797b" font-weight="500" text-anchor="middle" font-size="18">201</text>
+<text x="268" y="684" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">csvtk</text>
+<text x="451" y="684" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="18">232</text>
+<rect x="20" y="728" width="470" height="1" fill="#586079"/>
+<text x="20" y="757" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">City frequencies</text>
+<text x="20" y="787" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">xcsv</text>
+<rect x="20" y="793" width="43" height="2" fill="#e3e5ee"/>
+<text x="203" y="787" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="18">[3.15]</text>
+<text x="20" y="817" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">qsv</text>
+<text x="203" y="817" fill="#ffac6e" font-weight="500" text-anchor="middle" font-size="18">35.05</text>
+<text x="20" y="847" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">xan</text>
+<text x="203" y="847" fill="#ffb16f" font-weight="500" text-anchor="middle" font-size="18">32.69</text>
+<text x="268" y="787" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">mlr</text>
+<text x="451" y="787" fill="#ff8b71" font-weight="500" text-anchor="middle" font-size="18">66.52</text>
+<text x="268" y="817" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">csvtk</text>
+<text x="451" y="817" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="18">115</text>
+</svg>

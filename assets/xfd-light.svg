@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 441" width="1120" height="441" role="img" aria-labelledby="title desc" font-family="SFMono-Regular,Menlo,Consolas,monospace">
+<title id="title">xfd file search in milliseconds</title>
+<desc id="desc">Brackets mark the fastest time for each task. Slower times progress from green to amber to red on a logarithmic scale per task.</desc>
+<rect x="0" y="0" width="1120" height="441" fill="#f7f8fa"/>
+<text x="27" y="40" fill="#626778" font-weight="700" text-anchor="start" font-size="21">&gt;</text>
+<text x="54" y="40" fill="#232839" font-weight="700" text-anchor="start" font-size="21">file search</text>
+<text x="1096" y="40" fill="#626778" font-weight="400" text-anchor="end" font-size="19">milliseconds · lower is better</text>
+<rect x="20" y="60" width="1080" height="1" fill="#989dac"/>
+<text x="28" y="98" fill="#232839" font-weight="700" text-anchor="start" font-size="21">Task</text>
+<text x="465" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">xfd --no-cache</text>
+<rect x="381" y="104" width="168" height="2" fill="#232839"/>
+<text x="610" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">xfd</text>
+<rect x="592" y="104" width="36" height="2" fill="#232839"/>
+<text x="720" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">bfd</text>
+<text x="830" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">fd</text>
+<text x="940" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">bfs</text>
+<text x="1050" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">find</text>
+<text x="28" y="147" fill="#232839" font-weight="400" text-anchor="start" font-size="19">Empty files †</text>
+<text x="358" y="147" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="465" y="147" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[39.29]</text>
+<text x="610" y="147" fill="#626778" font-weight="400" text-anchor="middle" font-size="21">—</text>
+<text x="720" y="147" fill="#905c02" font-weight="500" text-anchor="middle" font-size="21">68.25</text>
+<text x="830" y="147" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">107.88</text>
+<text x="940" y="147" fill="#626778" font-weight="400" text-anchor="middle" font-size="21">—</text>
+<text x="1050" y="147" fill="#626778" font-weight="400" text-anchor="middle" font-size="21">—</text>
+<text x="28" y="184" fill="#232839" font-weight="400" text-anchor="start" font-size="19">Empty files + dirs †</text>
+<text x="358" y="184" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="465" y="184" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[39.27]</text>
+<text x="610" y="184" fill="#626778" font-weight="400" text-anchor="middle" font-size="21">—</text>
+<text x="720" y="184" fill="#b43e1f" font-weight="500" text-anchor="middle" font-size="21">125.06</text>
+<text x="830" y="184" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">153.60</text>
+<text x="940" y="184" fill="#626778" font-weight="400" text-anchor="middle" font-size="21">—</text>
+<text x="1050" y="184" fill="#626778" font-weight="400" text-anchor="middle" font-size="21">—</text>
+<text x="28" y="221" fill="#232839" font-weight="400" text-anchor="start" font-size="19">-S +1m †</text>
+<text x="358" y="221" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="465" y="221" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[39.39]</text>
+<text x="610" y="221" fill="#626778" font-weight="400" text-anchor="middle" font-size="21">—</text>
+<text x="720" y="221" fill="#776807" font-weight="500" text-anchor="middle" font-size="21">68.08</text>
+<text x="830" y="221" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">153.98</text>
+<text x="940" y="221" fill="#626778" font-weight="400" text-anchor="middle" font-size="21">—</text>
+<text x="1050" y="221" fill="#626778" font-weight="400" text-anchor="middle" font-size="21">—</text>
+<text x="28" y="258" fill="#232839" font-weight="400" text-anchor="start" font-size="19">Default †</text>
+<text x="358" y="258" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="465" y="258" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[40.21]</text>
+<text x="610" y="258" fill="#626778" font-weight="400" text-anchor="middle" font-size="21">—</text>
+<text x="720" y="258" fill="#bc372f" font-weight="500" text-anchor="middle" font-size="21">69.00</text>
+<text x="830" y="258" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">72.42</text>
+<text x="940" y="258" fill="#626778" font-weight="400" text-anchor="middle" font-size="21">—</text>
+<text x="1050" y="258" fill="#626778" font-weight="400" text-anchor="middle" font-size="21">—</text>
+<text x="28" y="295" fill="#232839" font-weight="400" text-anchor="start" font-size="19">Symlinks</text>
+<text x="358" y="295" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="465" y="295" fill="#8e5e01" font-weight="500" text-anchor="middle" font-size="21">39.31</text>
+<text x="610" y="295" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[4.05]</text>
+<text x="720" y="295" fill="#9b5205" font-weight="500" text-anchor="middle" font-size="21">65.42</text>
+<text x="830" y="295" fill="#9b5205" font-weight="500" text-anchor="middle" font-size="21">65.39</text>
+<text x="940" y="295" fill="#9c5205" font-weight="500" text-anchor="middle" font-size="21">66.34</text>
+<text x="1050" y="295" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">310</text>
+<text x="28" y="332" fill="#232839" font-weight="400" text-anchor="start" font-size="19">C files</text>
+<text x="358" y="332" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="465" y="332" fill="#8d5e01" font-weight="500" text-anchor="middle" font-size="21">39.43</text>
+<text x="610" y="332" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[4.32]</text>
+<text x="720" y="332" fill="#9b5305" font-weight="500" text-anchor="middle" font-size="21">65.36</text>
+<text x="830" y="332" fill="#9b5305" font-weight="500" text-anchor="middle" font-size="21">65.41</text>
+<text x="940" y="332" fill="#9c5205" font-weight="500" text-anchor="middle" font-size="21">68.32</text>
+<text x="1050" y="332" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">310</text>
+<text x="28" y="369" fill="#232839" font-weight="400" text-anchor="start" font-size="19">Unrestricted · -u</text>
+<text x="358" y="369" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="465" y="369" fill="#b33e1e" font-weight="500" text-anchor="middle" font-size="21">50.51</text>
+<text x="610" y="369" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[9.36]</text>
+<text x="720" y="369" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">68.79</text>
+<text x="830" y="369" fill="#c52f3f" font-weight="500" text-anchor="middle" font-size="21">67.36</text>
+<text x="940" y="369" fill="#626778" font-weight="400" text-anchor="middle" font-size="21">—</text>
+<text x="1050" y="369" fill="#626778" font-weight="400" text-anchor="middle" font-size="21">—</text>
+<text x="28" y="406" fill="#232839" font-weight="400" text-anchor="start" font-size="19">JPEG files · no hits</text>
+<text x="358" y="406" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="465" y="406" fill="#b53d22" font-weight="500" text-anchor="middle" font-size="21">50.11</text>
+<text x="610" y="406" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[7.61]</text>
+<text x="720" y="406" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">68.19</text>
+<text x="830" y="406" fill="#c52f3f" font-weight="500" text-anchor="middle" font-size="21">66.75</text>
+<text x="940" y="406" fill="#626778" font-weight="400" text-anchor="middle" font-size="21">—</text>
+<text x="1050" y="406" fill="#626778" font-weight="400" text-anchor="middle" font-size="21">—</text>
+</svg>

@@ -1,0 +1,866 @@
+{
+  "suite": "xfd",
+  "date": "2026-12-15T14:53:04",
+  "machine": "Apple M5 Pro",
+  "os": "macOS 26.6.2 (APFS)",
+  "versions": {
+    "xfd (zero-cache)": "xfd 0.1.0",
+    "xfd (snap)": "xfd 0.1.0",
+    "fd": "fd 10.5.2",
+    "bfs": "bfs 4.1.7",
+    "bfd": "bfd 0.1.2",
+    "find": "macOS BSD"
+  },
+  "rows": [
+    {
+      "scenario": "Linux (97k files) \u2014 all entries (`-H -I`)",
+      "cwd": "bench/corpora/linux",
+      "parity_mode": "fd_paths",
+      "cells": {
+        "xfd (zero-cache)": {
+          "argv": [
+            "xfd",
+            "--no-cache",
+            "-H",
+            "-I",
+            "",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.039460167000000004,
+          "mean": 0.03950923606666667,
+          "stddev": 0.00030331576682759114,
+          "min": 0.039181042,
+          "max": 0.040248875,
+          "n": 15,
+          "peak_rss_bytes": 8290304.0,
+          "rc": 0,
+          "out_bytes": 4338171,
+          "matches_ref": true
+        },
+        "xfd (snap)": {
+          "argv": [
+            "xfd",
+            "-H",
+            "-I",
+            "",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.004832334000000001,
+          "mean": 0.004823541666666667,
+          "stddev": 0.0001192302598472305,
+          "min": 0.004666792,
+          "max": 0.005103750000000001,
+          "n": 15,
+          "peak_rss_bytes": 5046272.0,
+          "rc": 0,
+          "out_bytes": 4338171,
+          "matches_ref": true
+        },
+        "fd": {
+          "argv": [
+            "fd",
+            "-H",
+            "-I",
+            "",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.06548029200000001,
+          "mean": 0.06577544453333334,
+          "stddev": 0.0007985290936840294,
+          "min": 0.064854375,
+          "max": 0.067510416,
+          "n": 15,
+          "peak_rss_bytes": 12828672.0,
+          "rc": 0,
+          "out_bytes": 4338171,
+          "matches_ref": true
+        },
+        "bfs": {
+          "argv": [
+            "bfs",
+            ".",
+            "-mindepth",
+            "1"
+          ],
+          "stdin": null,
+          "median": 0.06667675,
+          "mean": 0.06663844993333333,
+          "stddev": 0.0005296669195443868,
+          "min": 0.065415083,
+          "max": 0.06772908400000001,
+          "n": 15,
+          "peak_rss_bytes": 5341184.0,
+          "rc": 0,
+          "out_bytes": 4331819,
+          "matches_ref": true
+        },
+        "bfd": {
+          "argv": [
+            "bfd",
+            "-H",
+            "-I",
+            "",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.065563333,
+          "mean": 0.06555849446666667,
+          "stddev": 0.00019317724409976617,
+          "min": 0.06512275000000001,
+          "max": 0.065866333,
+          "n": 15,
+          "peak_rss_bytes": 7847936.0,
+          "rc": 0,
+          "out_bytes": 4338171,
+          "matches_ref": true
+        },
+        "find": {
+          "argv": [
+            "find",
+            ".",
+            "-mindepth",
+            "1"
+          ],
+          "stdin": null,
+          "median": 0.297259854,
+          "mean": 0.297455432125,
+          "stddev": 0.0016796480099438792,
+          "min": 0.29559475,
+          "max": 0.30097154200000004,
+          "n": 8,
+          "peak_rss_bytes": 1687552.0,
+          "rc": 0,
+          "out_bytes": 4331819,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "Linux (97k files) \u2014 `*.c` extension (`-H -I -e c`)",
+      "cwd": "bench/corpora/linux",
+      "parity_mode": "fd_paths",
+      "cells": {
+        "xfd (zero-cache)": {
+          "argv": [
+            "xfd",
+            "--no-cache",
+            "-H",
+            "-I",
+            "-e",
+            "c",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.039430666,
+          "mean": 0.039455816666666664,
+          "stddev": 0.00020769034520227091,
+          "min": 0.039070042,
+          "max": 0.039850750000000004,
+          "n": 15,
+          "peak_rss_bytes": 7946240.0,
+          "rc": 0,
+          "out_bytes": 1352704,
+          "matches_ref": true
+        },
+        "xfd (snap)": {
+          "argv": [
+            "xfd",
+            "-H",
+            "-I",
+            "-e",
+            "c",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.004319959,
+          "mean": 0.0043455973333333345,
+          "stddev": 0.00015629932630129313,
+          "min": 0.004115292,
+          "max": 0.004802584,
+          "n": 15,
+          "peak_rss_bytes": 4980736.0,
+          "rc": 0,
+          "out_bytes": 1352704,
+          "matches_ref": true
+        },
+        "fd": {
+          "argv": [
+            "fd",
+            "-H",
+            "-I",
+            "-e",
+            "c",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.06540633300000001,
+          "mean": 0.0653587778,
+          "stddev": 0.0008208528334784495,
+          "min": 0.063910042,
+          "max": 0.067139083,
+          "n": 15,
+          "peak_rss_bytes": 13041664.0,
+          "rc": 0,
+          "out_bytes": 1352704,
+          "matches_ref": true
+        },
+        "bfs": {
+          "argv": [
+            "bfs",
+            ".",
+            "-mindepth",
+            "1",
+            "-name",
+            "*.c"
+          ],
+          "stdin": null,
+          "median": 0.068320958,
+          "mean": 0.06802376366666667,
+          "stddev": 0.0008005635888455319,
+          "min": 0.066775917,
+          "max": 0.069440333,
+          "n": 15,
+          "peak_rss_bytes": 5373952.0,
+          "rc": 0,
+          "out_bytes": 1428302,
+          "matches_ref": true
+        },
+        "bfd": {
+          "argv": [
+            "bfd",
+            "-H",
+            "-I",
+            "-e",
+            "c",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.065357,
+          "mean": 0.06542541366666667,
+          "stddev": 0.0003012419399755578,
+          "min": 0.065072458,
+          "max": 0.066166875,
+          "n": 15,
+          "peak_rss_bytes": 8011776.0,
+          "rc": 0,
+          "out_bytes": 1352704,
+          "matches_ref": true
+        },
+        "find": {
+          "argv": [
+            "find",
+            ".",
+            "-mindepth",
+            "1",
+            "-name",
+            "*.c"
+          ],
+          "stdin": null,
+          "median": 0.309792375,
+          "mean": 0.31177166984615384,
+          "stddev": 0.005248516132795306,
+          "min": 0.30710975,
+          "max": 0.32615787500000004,
+          "n": 13,
+          "peak_rss_bytes": 1687552.0,
+          "rc": 0,
+          "out_bytes": 1428302,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "Linux (97k files) \u2014 symlinks (`-H -I -t l`)",
+      "cwd": "bench/corpora/linux",
+      "parity_mode": "fd_paths",
+      "cells": {
+        "xfd (zero-cache)": {
+          "argv": [
+            "xfd",
+            "--no-cache",
+            "-H",
+            "-I",
+            "-t",
+            "l",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.039313084000000005,
+          "mean": 0.039513925,
+          "stddev": 0.0011056453525445148,
+          "min": 0.038814125000000005,
+          "max": 0.043429333,
+          "n": 15,
+          "peak_rss_bytes": 7143424.0,
+          "rc": 0,
+          "out_bytes": 5568,
+          "matches_ref": true
+        },
+        "xfd (snap)": {
+          "argv": [
+            "xfd",
+            "-H",
+            "-I",
+            "-t",
+            "l",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.004053500000000001,
+          "mean": 0.004065938933333334,
+          "stddev": 0.00011593418344688173,
+          "min": 0.0038432500000000003,
+          "max": 0.004325667,
+          "n": 15,
+          "peak_rss_bytes": 4800512.0,
+          "rc": 0,
+          "out_bytes": 5568,
+          "matches_ref": true
+        },
+        "fd": {
+          "argv": [
+            "fd",
+            "-H",
+            "-I",
+            "-t",
+            "l",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.065387625,
+          "mean": 0.06539485813333333,
+          "stddev": 0.0009682337986950313,
+          "min": 0.06364975,
+          "max": 0.06727712500000001,
+          "n": 15,
+          "peak_rss_bytes": 12795904.0,
+          "rc": 0,
+          "out_bytes": 5568,
+          "matches_ref": true
+        },
+        "bfs": {
+          "argv": [
+            "bfs",
+            ".",
+            "-mindepth",
+            "1",
+            "-type",
+            "l"
+          ],
+          "stdin": null,
+          "median": 0.06633641700000001,
+          "mean": 0.06629978633333335,
+          "stddev": 0.00031104244334648705,
+          "min": 0.0658555,
+          "max": 0.066756416,
+          "n": 15,
+          "peak_rss_bytes": 5275648.0,
+          "rc": 0,
+          "out_bytes": 5780,
+          "matches_ref": true
+        },
+        "bfd": {
+          "argv": [
+            "bfd",
+            "-H",
+            "-I",
+            "-t",
+            "l",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.06541912500000001,
+          "mean": 0.06538533866666668,
+          "stddev": 0.0001733746579671839,
+          "min": 0.06506925000000001,
+          "max": 0.06569075,
+          "n": 15,
+          "peak_rss_bytes": 6307840.0,
+          "rc": 0,
+          "out_bytes": 5568,
+          "matches_ref": true
+        },
+        "find": {
+          "argv": [
+            "find",
+            ".",
+            "-mindepth",
+            "1",
+            "-type",
+            "l"
+          ],
+          "stdin": null,
+          "median": 0.30977935450000005,
+          "mean": 0.309786,
+          "stddev": 0.0007000001337338888,
+          "min": 0.308565291,
+          "max": 0.31086983300000004,
+          "n": 12,
+          "peak_rss_bytes": 1916928.0,
+          "rc": 0,
+          "out_bytes": 5780,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "Linux (97k files) \u2014 max depth 3 (`-H -I -d 3`)",
+      "cwd": "bench/corpora/linux",
+      "parity_mode": "fd_paths",
+      "cells": {
+        "xfd (zero-cache)": {
+          "argv": [
+            "xfd",
+            "--no-cache",
+            "-H",
+            "-I",
+            "-d",
+            "3",
+            "",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.008333042,
+          "mean": 0.008363341666666666,
+          "stddev": 0.00012132900374993767,
+          "min": 0.008152542,
+          "max": 0.008578750000000001,
+          "n": 15,
+          "peak_rss_bytes": 3883008.0,
+          "rc": 0,
+          "out_bytes": 511104,
+          "matches_ref": true
+        },
+        "xfd (snap)": {
+          "argv": [
+            "xfd",
+            "-H",
+            "-I",
+            "-d",
+            "3",
+            "",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.004026292,
+          "mean": 0.004042564000000001,
+          "stddev": 9.451394489325754e-05,
+          "min": 0.003892916,
+          "max": 0.004246625,
+          "n": 15,
+          "peak_rss_bytes": 3260416.0,
+          "rc": 0,
+          "out_bytes": 511104,
+          "matches_ref": true
+        },
+        "fd": {
+          "argv": [
+            "fd",
+            "-H",
+            "-I",
+            "-d",
+            "3",
+            "",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.013986292,
+          "mean": 0.014198719466666669,
+          "stddev": 0.0006001681529552326,
+          "min": 0.013701834000000001,
+          "max": 0.015952083000000002,
+          "n": 15,
+          "peak_rss_bytes": 11141120.0,
+          "rc": 0,
+          "out_bytes": 511104,
+          "matches_ref": true
+        },
+        "bfs": {
+          "argv": [
+            "bfs",
+            ".",
+            "-mindepth",
+            "1",
+            "-maxdepth",
+            "3"
+          ],
+          "stdin": null,
+          "median": 0.011566166000000001,
+          "mean": 0.011631986133333333,
+          "stddev": 0.0002998305065768387,
+          "min": 0.011324792,
+          "max": 0.01248375,
+          "n": 15,
+          "peak_rss_bytes": 4227072.0,
+          "rc": 0,
+          "out_bytes": 508677,
+          "matches_ref": true
+        },
+        "bfd": {
+          "argv": [
+            "bfd",
+            "-H",
+            "-I",
+            "-d",
+            "3",
+            "",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.009655500000000001,
+          "mean": 0.009812919533333334,
+          "stddev": 0.00034911168392565936,
+          "min": 0.009508333,
+          "max": 0.010847583000000001,
+          "n": 15,
+          "peak_rss_bytes": 5865472.0,
+          "rc": 0,
+          "out_bytes": 511104,
+          "matches_ref": true
+        },
+        "find": {
+          "argv": [
+            "find",
+            ".",
+            "-mindepth",
+            "1",
+            "-maxdepth",
+            "3"
+          ],
+          "stdin": null,
+          "median": 0.042508833,
+          "mean": 0.04252950266666666,
+          "stddev": 0.00014429250289041596,
+          "min": 0.042334167000000006,
+          "max": 0.04281625,
+          "n": 15,
+          "peak_rss_bytes": 1572864.0,
+          "rc": 0,
+          "out_bytes": 508677,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "Linux (97k files) \u2014 default traversal",
+      "cwd": "bench/corpora/linux",
+      "parity_mode": "fd_paths",
+      "cells": {
+        "bfs": {
+          "skipped": true
+        },
+        "find": {
+          "skipped": true
+        },
+        "xfd (zero-cache)": {
+          "argv": [
+            "xfd",
+            "--no-cache",
+            "",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.041922334000000006,
+          "mean": 0.042268005466666675,
+          "stddev": 0.0010855590082189306,
+          "min": 0.041234666,
+          "max": 0.045519208000000005,
+          "n": 15,
+          "peak_rss_bytes": 12271616.0,
+          "rc": 0,
+          "out_bytes": 4336898,
+          "matches_ref": true
+        },
+        "xfd (snap)": {
+          "argv": [
+            "xfd",
+            "",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.006771542,
+          "mean": 0.006787905466666668,
+          "stddev": 0.00015374827687344135,
+          "min": 0.0065953750000000005,
+          "max": 0.007078416000000001,
+          "n": 15,
+          "peak_rss_bytes": 6389760.0,
+          "rc": 0,
+          "out_bytes": 4336898,
+          "matches_ref": true
+        },
+        "fd": {
+          "argv": [
+            "fd",
+            "",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.072398208,
+          "mean": 0.07371038613333332,
+          "stddev": 0.00459580923410729,
+          "min": 0.071335917,
+          "max": 0.090073708,
+          "n": 15,
+          "peak_rss_bytes": 16515072.0,
+          "rc": 0,
+          "out_bytes": 4336898,
+          "matches_ref": true
+        },
+        "bfd": {
+          "argv": [
+            "bfd",
+            "",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.06860904200000001,
+          "mean": 0.06865189160000001,
+          "stddev": 0.0001815107567614499,
+          "min": 0.068277791,
+          "max": 0.06899991700000001,
+          "n": 15,
+          "peak_rss_bytes": 10502144.0,
+          "rc": 0,
+          "out_bytes": 4336898,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "Linux (97k files) \u2014 regex `[0-9]\\.c$` (default exclusions)",
+      "cwd": "bench/corpora/linux",
+      "parity_mode": "fd_paths",
+      "cells": {
+        "bfs": {
+          "skipped": true
+        },
+        "find": {
+          "skipped": true
+        },
+        "xfd (zero-cache)": {
+          "argv": [
+            "xfd",
+            "--no-cache",
+            "[0-9]\\.c$",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.0402345,
+          "mean": 0.04033003333333334,
+          "stddev": 0.0007637585977577954,
+          "min": 0.039345417,
+          "max": 0.042854167000000006,
+          "n": 15,
+          "peak_rss_bytes": 9420800.0,
+          "rc": 0,
+          "out_bytes": 207508,
+          "matches_ref": true
+        },
+        "xfd (snap)": {
+          "argv": [
+            "xfd",
+            "[0-9]\\.c$",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.005145625,
+          "mean": 0.0051634584,
+          "stddev": 0.00010367002262660112,
+          "min": 0.005018042,
+          "max": 0.005398875,
+          "n": 15,
+          "peak_rss_bytes": 6291456.0,
+          "rc": 0,
+          "out_bytes": 207508,
+          "matches_ref": true
+        },
+        "fd": {
+          "argv": [
+            "fd",
+            "[0-9]\\.c$",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.07236258300000001,
+          "mean": 0.07232696940000001,
+          "stddev": 0.0008821357972104493,
+          "min": 0.070145583,
+          "max": 0.074019084,
+          "n": 15,
+          "peak_rss_bytes": 15843328.0,
+          "rc": 0,
+          "out_bytes": 207508,
+          "matches_ref": true
+        },
+        "bfd": {
+          "argv": [
+            "bfd",
+            "[0-9]\\.c$",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.06885100000000001,
+          "mean": 0.06875872226666667,
+          "stddev": 0.00030449174229278404,
+          "min": 0.0682165,
+          "max": 0.0692285,
+          "n": 15,
+          "peak_rss_bytes": 9273344.0,
+          "rc": 0,
+          "out_bytes": 207508,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "Repo (3k files) \u2014 files `>10k` (`-H -I`)",
+      "cwd": "bench/corpora/repo",
+      "parity_mode": "fd_paths",
+      "cells": {
+        "xfd (zero-cache)": {
+          "argv": [
+            "xfd",
+            "--no-cache",
+            "-H",
+            "-I",
+            "-t",
+            "f",
+            "-S",
+            "+10k",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.003571709,
+          "mean": 0.003595855666666667,
+          "stddev": 0.00010233904092327246,
+          "min": 0.003472708,
+          "max": 0.0038879170000000003,
+          "n": 15,
+          "peak_rss_bytes": 2850816.0,
+          "rc": 0,
+          "out_bytes": 21668,
+          "matches_ref": true
+        },
+        "xfd (snap)": {
+          "argv": [
+            "xfd",
+            "-H",
+            "-I",
+            "-t",
+            "f",
+            "-S",
+            "+10k",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.003611542,
+          "mean": 0.0036315889999999993,
+          "stddev": 9.407633184661423e-05,
+          "min": 0.003520959,
+          "max": 0.00385425,
+          "n": 15,
+          "peak_rss_bytes": 2899968.0,
+          "rc": 0,
+          "out_bytes": 21668,
+          "matches_ref": true
+        },
+        "fd": {
+          "argv": [
+            "fd",
+            "-H",
+            "-I",
+            "-t",
+            "f",
+            "-S",
+            "+10k",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.011065542000000001,
+          "mean": 0.011223961000000001,
+          "stddev": 0.00127989452500213,
+          "min": 0.008968958,
+          "max": 0.013612041,
+          "n": 15,
+          "peak_rss_bytes": 10256384.0,
+          "rc": 0,
+          "out_bytes": 21668,
+          "matches_ref": true
+        },
+        "bfs": {
+          "argv": [
+            "bfs",
+            ".",
+            "-mindepth",
+            "1",
+            "-type",
+            "f",
+            "-size",
+            "+10000c"
+          ],
+          "stdin": null,
+          "median": 0.006308459000000001,
+          "mean": 0.006348983400000002,
+          "stddev": 0.0001415473902796214,
+          "min": 0.0061655,
+          "max": 0.006749000000000001,
+          "n": 15,
+          "peak_rss_bytes": 3112960.0,
+          "rc": 0,
+          "out_bytes": 22710,
+          "matches_ref": true
+        },
+        "bfd": {
+          "argv": [
+            "bfd",
+            "-H",
+            "-I",
+            "-t",
+            "f",
+            "-S",
+            "+10k",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.005519167,
+          "mean": 0.005544608533333334,
+          "stddev": 9.773173728913441e-05,
+          "min": 0.0054288340000000004,
+          "max": 0.005746625,
+          "n": 15,
+          "peak_rss_bytes": 5554176.0,
+          "rc": 0,
+          "out_bytes": 21668,
+          "matches_ref": true
+        },
+        "find": {
+          "argv": [
+            "find",
+            ".",
+            "-mindepth",
+            "1",
+            "-type",
+            "f",
+            "-size",
+            "+10000c"
+          ],
+          "stdin": null,
+          "median": 0.010352666,
+          "mean": 0.010530041600000003,
+          "stddev": 0.0005318397518453948,
+          "min": 0.009794208,
+          "max": 0.011521583,
+          "n": 15,
+          "peak_rss_bytes": 1507328.0,
+          "rc": 0,
+          "out_bytes": 22710,
+          "matches_ref": true
+        }
+      }
+    }
+  ]
+}

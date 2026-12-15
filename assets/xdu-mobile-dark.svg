@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 883" width="510" height="883" role="img" aria-labelledby="title desc" font-family="SFMono-Regular,Menlo,Consolas,monospace">
+<title id="title">xdu disk usage in milliseconds</title>
+<desc id="desc">Brackets mark the fastest time for each task. Slower times progress from green to amber to red on a logarithmic scale per task.</desc>
+<rect x="0" y="0" width="510" height="883" fill="#101318"/>
+<text x="20" y="40" fill="#939ab1" font-weight="700" text-anchor="start" font-size="18">&gt;</text>
+<text x="43" y="40" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">disk usage</text>
+<text x="486" y="40" fill="#939ab1" font-weight="400" text-anchor="end" font-size="17">ms · lower is better</text>
+<rect x="20" y="60" width="470" height="1" fill="#586079"/>
+<text x="20" y="92" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">Kernel · disk usage</text>
+<text x="20" y="122" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="16">xdu --no-cache</text>
+<rect x="20" y="128" width="134" height="2" fill="#e3e5ee"/>
+<text x="203" y="122" fill="#fcd37a" font-weight="500" text-anchor="middle" font-size="18">40.36</text>
+<text x="20" y="152" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">xdu</text>
+<rect x="20" y="158" width="32" height="2" fill="#e3e5ee"/>
+<text x="203" y="152" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="18">[9.97]</text>
+<text x="20" y="182" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">bdu</text>
+<text x="203" y="182" fill="#ffaf6f" font-weight="500" text-anchor="middle" font-size="18">66.11</text>
+<text x="20" y="212" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">du</text>
+<text x="203" y="212" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="18">178</text>
+<text x="268" y="122" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">dust</text>
+<text x="451" y="122" fill="#ff8e6f" font-weight="500" text-anchor="middle" font-size="18">108</text>
+<text x="268" y="152" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">dua</text>
+<text x="451" y="152" fill="#ffab6e" font-weight="500" text-anchor="middle" font-size="18">69.79</text>
+<text x="268" y="182" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">gdu</text>
+<text x="451" y="182" fill="#ffa36c" font-weight="500" text-anchor="middle" font-size="18">76.86</text>
+<rect x="20" y="226" width="470" height="1" fill="#586079"/>
+<text x="20" y="255" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">Kernel · apparent size</text>
+<text x="20" y="285" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="16">xdu --no-cache</text>
+<rect x="20" y="291" width="134" height="2" fill="#e3e5ee"/>
+<text x="203" y="285" fill="#ffbf73" font-weight="500" text-anchor="middle" font-size="18">40.41</text>
+<text x="20" y="315" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">xdu</text>
+<rect x="20" y="321" width="32" height="2" fill="#e3e5ee"/>
+<text x="203" y="315" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="18">[10.07]</text>
+<text x="20" y="345" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">bdu</text>
+<text x="203" y="345" fill="#ff936d" font-weight="500" text-anchor="middle" font-size="18">66.13</text>
+<text x="20" y="375" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">du</text>
+<text x="203" y="375" fill="#939ab1" font-weight="400" text-anchor="middle" font-size="18">—</text>
+<text x="268" y="285" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">dust</text>
+<text x="451" y="285" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="18">107</text>
+<text x="268" y="315" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">dua</text>
+<text x="451" y="315" fill="#ff8f6f" font-weight="500" text-anchor="middle" font-size="18">69.51</text>
+<text x="268" y="345" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">gdu</text>
+<text x="451" y="345" fill="#ff8972" font-weight="500" text-anchor="middle" font-size="18">76.52</text>
+<rect x="20" y="389" width="470" height="1" fill="#586079"/>
+<text x="20" y="418" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">Kernel · depth 2</text>
+<text x="20" y="448" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="16">xdu --no-cache</text>
+<rect x="20" y="454" width="134" height="2" fill="#e3e5ee"/>
+<text x="203" y="448" fill="#f8d37a" font-weight="500" text-anchor="middle" font-size="18">41.16</text>
+<text x="20" y="478" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">xdu</text>
+<rect x="20" y="484" width="32" height="2" fill="#e3e5ee"/>
+<text x="203" y="478" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="18">[11.02]</text>
+<text x="20" y="508" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">bdu</text>
+<text x="203" y="508" fill="#ffb06f" font-weight="500" text-anchor="middle" font-size="18">68.24</text>
+<text x="20" y="538" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">du</text>
+<text x="203" y="538" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="18">180</text>
+<text x="268" y="448" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">dust</text>
+<text x="451" y="448" fill="#ff8c71" font-weight="500" text-anchor="middle" font-size="18">115</text>
+<text x="268" y="478" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">dua</text>
+<text x="451" y="478" fill="#939ab1" font-weight="400" text-anchor="middle" font-size="18">—</text>
+<text x="268" y="508" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">gdu</text>
+<text x="451" y="508" fill="#ffa66c" font-weight="500" text-anchor="middle" font-size="18">77.43</text>
+<rect x="20" y="552" width="470" height="1" fill="#586079"/>
+<text x="20" y="581" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">Kernel · one thread</text>
+<text x="20" y="611" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="16">xdu --no-cache</text>
+<rect x="20" y="617" width="134" height="2" fill="#e3e5ee"/>
+<text x="203" y="611" fill="#ff7b7a" font-weight="500" text-anchor="middle" font-size="18">153</text>
+<text x="20" y="641" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">xdu</text>
+<rect x="20" y="647" width="32" height="2" fill="#e3e5ee"/>
+<text x="203" y="641" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="18">[10.25]</text>
+<text x="20" y="671" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">bdu</text>
+<text x="203" y="671" fill="#ff7b7a" font-weight="500" text-anchor="middle" font-size="18">153</text>
+<text x="20" y="701" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">du</text>
+<text x="203" y="701" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="18">178</text>
+<text x="268" y="611" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">dust</text>
+<text x="451" y="611" fill="#939ab1" font-weight="400" text-anchor="middle" font-size="18">—</text>
+<text x="268" y="641" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">dua</text>
+<text x="451" y="641" fill="#939ab1" font-weight="400" text-anchor="middle" font-size="18">—</text>
+<text x="268" y="671" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">gdu</text>
+<text x="451" y="671" fill="#939ab1" font-weight="400" text-anchor="middle" font-size="18">—</text>
+<rect x="20" y="715" width="470" height="1" fill="#586079"/>
+<text x="20" y="744" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">Rust repo · disk usage</text>
+<text x="20" y="774" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="16">xdu --no-cache</text>
+<rect x="20" y="780" width="134" height="2" fill="#e3e5ee"/>
+<text x="203" y="774" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="18">[2.47]</text>
+<text x="20" y="804" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">xdu</text>
+<rect x="20" y="810" width="32" height="2" fill="#e3e5ee"/>
+<text x="203" y="804" fill="#84e5a1" font-weight="500" text-anchor="middle" font-size="18">2.47</text>
+<text x="20" y="834" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">bdu</text>
+<text x="203" y="834" fill="#ffcf78" font-weight="500" text-anchor="middle" font-size="18">4.91</text>
+<text x="20" y="864" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">du</text>
+<text x="203" y="864" fill="#ffb871" font-weight="500" text-anchor="middle" font-size="18">5.61</text>
+<text x="268" y="774" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">dust</text>
+<text x="451" y="774" fill="#ff9f6a" font-weight="500" text-anchor="middle" font-size="18">6.47</text>
+<text x="268" y="804" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">dua</text>
+<text x="451" y="804" fill="#ffb571" font-weight="500" text-anchor="middle" font-size="18">5.69</text>
+<text x="268" y="834" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="18">gdu</text>
+<text x="451" y="834" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="18">9.28</text>
+</svg>

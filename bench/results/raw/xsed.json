@@ -1,0 +1,579 @@
+{
+  "suite": "xsed",
+  "date": "2026-12-15T15:06:23",
+  "machine": "Apple M5 Pro",
+  "os": "macOS 26.6.2 (APFS)",
+  "versions": {
+    "xsed": "xsed 0.1.0",
+    "sd": "sd 1.0.0",
+    "gsed": "gsed (GNU sed) 4.10",
+    "sed": "macOS BSD"
+  },
+  "rows": [
+    {
+      "scenario": "59 MB log \u2014 literal global `s/http/https/g`",
+      "cwd": "bench/corpora/awk",
+      "parity_mode": "exact",
+      "cells": {
+        "xsed": {
+          "argv": [
+            "xsed",
+            "s/http/https/g",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.010365542,
+          "mean": 0.010321244533333334,
+          "stddev": 0.00025798663048274065,
+          "min": 0.009861833,
+          "max": 0.010757708000000001,
+          "n": 15,
+          "peak_rss_bytes": 7389184.0,
+          "rc": 0,
+          "out_bytes": 59989024,
+          "matches_ref": true
+        },
+        "sd": {
+          "argv": [
+            "sd",
+            "-p",
+            "-F",
+            "http",
+            "https",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.40780862500000004,
+          "mean": 0.41103068330000003,
+          "stddev": 0.011318437410315105,
+          "min": 0.40475354100000005,
+          "max": 0.44285762500000003,
+          "n": 10,
+          "peak_rss_bytes": 2818048.0,
+          "rc": 0,
+          "out_bytes": 59989024,
+          "matches_ref": true
+        },
+        "gsed": {
+          "argv": [
+            "gsed",
+            "s/http/https/g",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.19473004100000002,
+          "mean": 0.1951050526666667,
+          "stddev": 0.0034332885783388855,
+          "min": 0.18908325,
+          "max": 0.200221416,
+          "n": 15,
+          "peak_rss_bytes": 1703936.0,
+          "rc": 0,
+          "out_bytes": 59989024,
+          "matches_ref": true
+        },
+        "sed": {
+          "argv": [
+            "sed",
+            "s/http/https/g",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.25713825,
+          "mean": 0.2548079361333333,
+          "stddev": 0.020540589847695613,
+          "min": 0.2031435,
+          "max": 0.284674792,
+          "n": 15,
+          "peak_rss_bytes": 1409024.0,
+          "rc": 0,
+          "out_bytes": 59989024,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "59 MB log \u2014 regex global `s/[0-9]{3,5}/NUM/g`",
+      "cwd": "bench/corpora/awk",
+      "parity_mode": "exact",
+      "cells": {
+        "xsed": {
+          "argv": [
+            "xsed",
+            "-E",
+            "s/[0-9]{3,5}/NUM/g",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.01176625,
+          "mean": 0.011715347066666664,
+          "stddev": 0.00017685497114563605,
+          "min": 0.011394958,
+          "max": 0.012040416,
+          "n": 15,
+          "peak_rss_bytes": 9928704.0,
+          "rc": 0,
+          "out_bytes": 56207464,
+          "matches_ref": true
+        },
+        "sd": {
+          "argv": [
+            "sd",
+            "-p",
+            "[0-9]{3,5}",
+            "NUM",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.5272194585000001,
+          "mean": 0.5268892985,
+          "stddev": 0.00231368556888673,
+          "min": 0.523436083,
+          "max": 0.529712292,
+          "n": 6,
+          "peak_rss_bytes": 3080192.0,
+          "rc": 0,
+          "out_bytes": 56207464,
+          "matches_ref": true
+        },
+        "gsed": {
+          "argv": [
+            "gsed",
+            "-E",
+            "s/[0-9]{3,5}/NUM/g",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.356108959,
+          "mean": 0.36166506445454544,
+          "stddev": 0.0228624386618429,
+          "min": 0.348775375,
+          "max": 0.429751625,
+          "n": 11,
+          "peak_rss_bytes": 1720320.0,
+          "rc": 0,
+          "out_bytes": 56207464,
+          "matches_ref": true
+        },
+        "sed": {
+          "argv": [
+            "sed",
+            "-E",
+            "s/[0-9]{3,5}/NUM/g",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 2.01834775,
+          "mean": 2.0637663585999997,
+          "stddev": 0.1107327824013256,
+          "min": 1.932768334,
+          "max": 2.210398542,
+          "n": 5,
+          "peak_rss_bytes": 1425408.0,
+          "rc": 0,
+          "out_bytes": 56207464,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "59 MB log \u2014 first per line `s/GET/POST/`",
+      "cwd": "bench/corpora/awk",
+      "parity_mode": "exact",
+      "cells": {
+        "sd": {
+          "skipped": true
+        },
+        "xsed": {
+          "argv": [
+            "xsed",
+            "s/GET/POST/",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.010134625000000001,
+          "mean": 0.010154836066666669,
+          "stddev": 0.00017576150623073097,
+          "min": 0.009835208,
+          "max": 0.01055025,
+          "n": 15,
+          "peak_rss_bytes": 7372800.0,
+          "rc": 0,
+          "out_bytes": 59501524,
+          "matches_ref": true
+        },
+        "gsed": {
+          "argv": [
+            "gsed",
+            "s/GET/POST/",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.124551667,
+          "mean": 0.12603686393333333,
+          "stddev": 0.004842502791220264,
+          "min": 0.120290959,
+          "max": 0.137905958,
+          "n": 15,
+          "peak_rss_bytes": 1703936.0,
+          "rc": 0,
+          "out_bytes": 59501524,
+          "matches_ref": true
+        },
+        "sed": {
+          "argv": [
+            "sed",
+            "s/GET/POST/",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.181067541,
+          "mean": 0.18153909986666666,
+          "stddev": 0.014926642240066767,
+          "min": 0.141833458,
+          "max": 0.207044584,
+          "n": 15,
+          "peak_rss_bytes": 1409024.0,
+          "rc": 0,
+          "out_bytes": 59501524,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "59 MB log \u2014 delete matching `/ERROR|WARN/d`",
+      "cwd": "bench/corpora/awk",
+      "parity_mode": "exact",
+      "cells": {
+        "sd": {
+          "skipped": true
+        },
+        "xsed": {
+          "argv": [
+            "xsed",
+            "-E",
+            "/ERROR|WARN/d",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.008911750000000001,
+          "mean": 0.008929533333333333,
+          "stddev": 0.00015506167622809534,
+          "min": 0.008616750000000001,
+          "max": 0.009375291000000001,
+          "n": 15,
+          "peak_rss_bytes": 9486336.0,
+          "rc": 0,
+          "out_bytes": 42342616,
+          "matches_ref": true
+        },
+        "gsed": {
+          "argv": [
+            "gsed",
+            "-E",
+            "/ERROR|WARN/d",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.11552775000000001,
+          "mean": 0.11551467766666669,
+          "stddev": 0.004633900877199232,
+          "min": 0.10903683400000001,
+          "max": 0.126360083,
+          "n": 15,
+          "peak_rss_bytes": 1736704.0,
+          "rc": 0,
+          "out_bytes": 42342616,
+          "matches_ref": true
+        },
+        "sed": {
+          "argv": [
+            "sed",
+            "-E",
+            "/ERROR|WARN/d",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.7275497080000001,
+          "mean": 0.734087387142857,
+          "stddev": 0.039410319404507496,
+          "min": 0.7043309590000001,
+          "max": 0.820046959,
+          "n": 7,
+          "peak_rss_bytes": 1343488.0,
+          "rc": 0,
+          "out_bytes": 42342616,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "59 MB log \u2014 print matching `-n /\\/api\\/v2\\//p`",
+      "cwd": "bench/corpora/awk",
+      "parity_mode": "exact",
+      "cells": {
+        "sd": {
+          "skipped": true
+        },
+        "xsed": {
+          "argv": [
+            "xsed",
+            "-n",
+            "-E",
+            "/\\/api\\/v2\\//p",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.0050215,
+          "mean": 0.005016563800000001,
+          "stddev": 0.00011720187024117225,
+          "min": 0.004791416000000001,
+          "max": 0.005212125000000001,
+          "n": 15,
+          "peak_rss_bytes": 8978432.0,
+          "rc": 0,
+          "out_bytes": 11971643,
+          "matches_ref": true
+        },
+        "gsed": {
+          "argv": [
+            "gsed",
+            "-n",
+            "-E",
+            "/\\/api\\/v2\\//p",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.09888425,
+          "mean": 0.0985852584,
+          "stddev": 0.0019116614338012658,
+          "min": 0.09592716700000001,
+          "max": 0.102424583,
+          "n": 15,
+          "peak_rss_bytes": 1736704.0,
+          "rc": 0,
+          "out_bytes": 11971643,
+          "matches_ref": true
+        },
+        "sed": {
+          "argv": [
+            "sed",
+            "-n",
+            "-E",
+            "/\\/api\\/v2\\//p",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.286454333,
+          "mean": 0.28997900285714284,
+          "stddev": 0.02742154521019554,
+          "min": 0.25921825000000004,
+          "max": 0.345437417,
+          "n": 14,
+          "peak_rss_bytes": 1343488.0,
+          "rc": 0,
+          "out_bytes": 11971643,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "59 MB log \u2014 line range `-n 100000,200000p`",
+      "cwd": "bench/corpora/awk",
+      "parity_mode": "exact",
+      "cells": {
+        "sd": {
+          "skipped": true
+        },
+        "xsed": {
+          "argv": [
+            "xsed",
+            "-n",
+            "100000,200000p",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.003143917,
+          "mean": 0.0031510556,
+          "stddev": 7.725226886709731e-05,
+          "min": 0.0030348750000000002,
+          "max": 0.0033424580000000004,
+          "n": 15,
+          "peak_rss_bytes": 2965504.0,
+          "rc": 0,
+          "out_bytes": 9146284,
+          "matches_ref": true
+        },
+        "gsed": {
+          "argv": [
+            "gsed",
+            "-n",
+            "100000,200000p",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.055944583000000006,
+          "mean": 0.057191516733333336,
+          "stddev": 0.0035855154196850632,
+          "min": 0.052620209,
+          "max": 0.063029125,
+          "n": 15,
+          "peak_rss_bytes": 1572864.0,
+          "rc": 0,
+          "out_bytes": 9146284,
+          "matches_ref": true
+        },
+        "sed": {
+          "argv": [
+            "sed",
+            "-n",
+            "100000,200000p",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.062459208,
+          "mean": 0.0655268918,
+          "stddev": 0.007497011988138278,
+          "min": 0.055914584,
+          "max": 0.07927141700000001,
+          "n": 15,
+          "peak_rss_bytes": 1294336.0,
+          "rc": 0,
+          "out_bytes": 9146284,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "59 MB log \u2014 transliterate `y/a..z/A..Z/`",
+      "cwd": "bench/corpora/awk",
+      "parity_mode": "exact",
+      "cells": {
+        "sd": {
+          "skipped": true
+        },
+        "xsed": {
+          "argv": [
+            "xsed",
+            "y/abcdefghijklmnopqrstuvwxyz/ABCDEFGHIJKLMNOPQRSTUVWXYZ/",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.010225417,
+          "mean": 0.010359266666666665,
+          "stddev": 0.0006350953521742862,
+          "min": 0.009835167,
+          "max": 0.012554417,
+          "n": 15,
+          "peak_rss_bytes": 7946240.0,
+          "rc": 0,
+          "out_bytes": 59339024,
+          "matches_ref": true
+        },
+        "gsed": {
+          "argv": [
+            "gsed",
+            "y/abcdefghijklmnopqrstuvwxyz/ABCDEFGHIJKLMNOPQRSTUVWXYZ/",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.10696504200000001,
+          "mean": 0.10838776400000001,
+          "stddev": 0.0047162612085783736,
+          "min": 0.102039959,
+          "max": 0.117962125,
+          "n": 15,
+          "peak_rss_bytes": 1572864.0,
+          "rc": 0,
+          "out_bytes": 59339024,
+          "matches_ref": true
+        },
+        "sed": {
+          "argv": [
+            "sed",
+            "y/abcdefghijklmnopqrstuvwxyz/ABCDEFGHIJKLMNOPQRSTUVWXYZ/",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.11917795900000001,
+          "mean": 0.12142375846666667,
+          "stddev": 0.019839264109069426,
+          "min": 0.09514887500000001,
+          "max": 0.161117917,
+          "n": 15,
+          "peak_rss_bytes": 1294336.0,
+          "rc": 0,
+          "out_bytes": 59339024,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "59 MB log \u2014 backref `s/(GET|POST) (\\/api\\/v[12])/\\2:\\1/g`",
+      "cwd": "bench/corpora/awk",
+      "parity_mode": "exact",
+      "cells": {
+        "sd": {
+          "skipped": true
+        },
+        "xsed": {
+          "argv": [
+            "xsed",
+            "-E",
+            "s/(GET|POST) (\\/api\\/v[12])/\\2:\\1/g",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.010505833000000001,
+          "mean": 0.0105016972,
+          "stddev": 0.0002155674293520639,
+          "min": 0.010108042000000001,
+          "max": 0.010850083,
+          "n": 15,
+          "peak_rss_bytes": 8519680.0,
+          "rc": 0,
+          "out_bytes": 59339024,
+          "matches_ref": true
+        },
+        "gsed": {
+          "argv": [
+            "gsed",
+            "-E",
+            "s/(GET|POST) (\\/api\\/v[12])/\\2:\\1/g",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.11752425000000001,
+          "mean": 0.11855336386666666,
+          "stddev": 0.004934247862487305,
+          "min": 0.11142408300000001,
+          "max": 0.129175875,
+          "n": 15,
+          "peak_rss_bytes": 1703936.0,
+          "rc": 0,
+          "out_bytes": 59339024,
+          "matches_ref": true
+        },
+        "sed": {
+          "argv": [
+            "sed",
+            "-E",
+            "s/(GET|POST) (\\/api\\/v[12])/\\2:\\1/g",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 1.037465041,
+          "mean": 1.0611450917999998,
+          "stddev": 0.07749910883025468,
+          "min": 0.962799167,
+          "max": 1.166645167,
+          "n": 5,
+          "peak_rss_bytes": 1425408.0,
+          "rc": 0,
+          "out_bytes": 59339024,
+          "matches_ref": true
+        }
+      }
+    }
+  ]
+}

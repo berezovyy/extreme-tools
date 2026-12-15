@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 256" width="1120" height="256" role="img" aria-labelledby="title desc" font-family="SFMono-Regular,Menlo,Consolas,monospace">
+<title id="title">xloc line counts in milliseconds</title>
+<desc id="desc">Brackets mark the fastest time for each task. Slower times progress from green to amber to red on a logarithmic scale per task.</desc>
+<rect x="0" y="0" width="1120" height="256" fill="#f7f8fa"/>
+<text x="27" y="40" fill="#626778" font-weight="700" text-anchor="start" font-size="21">&gt;</text>
+<text x="54" y="40" fill="#232839" font-weight="700" text-anchor="start" font-size="21">line counts</text>
+<text x="1096" y="40" fill="#626778" font-weight="400" text-anchor="end" font-size="19">milliseconds · lower is better</text>
+<rect x="20" y="60" width="1080" height="1" fill="#989dac"/>
+<text x="28" y="98" fill="#232839" font-weight="700" text-anchor="start" font-size="21">Task</text>
+<text x="465" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">xloc --no-cache</text>
+<rect x="375" y="104" width="180" height="2" fill="#232839"/>
+<text x="610" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">xloc</text>
+<rect x="586" y="104" width="48" height="2" fill="#232839"/>
+<text x="757" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">scc</text>
+<text x="903" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">tokei</text>
+<text x="1050" y="98" fill="#232839" font-weight="700" text-anchor="middle" font-size="20">cloc</text>
+<text x="28" y="147" fill="#232839" font-weight="400" text-anchor="start" font-size="19">Kernel · all languages</text>
+<text x="358" y="147" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="465" y="147" fill="#6f6b0a" font-weight="500" text-anchor="middle" font-size="21">204</text>
+<text x="610" y="147" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[14.33]</text>
+<text x="757" y="147" fill="#985604" font-weight="500" text-anchor="middle" font-size="21">1,220</text>
+<text x="903" y="147" fill="#9a5405" font-weight="500" text-anchor="middle" font-size="21">1,390</text>
+<text x="1050" y="147" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">21,200</text>
+<text x="28" y="184" fill="#232839" font-weight="400" text-anchor="start" font-size="19">Kernel · JSON output</text>
+<text x="358" y="184" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="465" y="184" fill="#706b09" font-weight="500" text-anchor="middle" font-size="21">204</text>
+<text x="610" y="184" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[13.65]</text>
+<text x="757" y="184" fill="#985504" font-weight="500" text-anchor="middle" font-size="21">1,250</text>
+<text x="903" y="184" fill="#9a5305" font-weight="500" text-anchor="middle" font-size="21">1,420</text>
+<text x="1050" y="184" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">21,190</text>
+<text x="28" y="221" fill="#232839" font-weight="400" text-anchor="start" font-size="19">Kernel · C and headers</text>
+<text x="358" y="221" fill="#989dac" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="465" y="221" fill="#6a6d0b" font-weight="500" text-anchor="middle" font-size="21">155</text>
+<text x="610" y="221" fill="#006637" font-weight="700" text-anchor="middle" font-size="21">[12.22]</text>
+<text x="757" y="221" fill="#935902" font-weight="500" text-anchor="middle" font-size="21">852</text>
+<text x="903" y="221" fill="#965704" font-weight="500" text-anchor="middle" font-size="21">1,060</text>
+<text x="1050" y="221" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="21">21,190</text>
+</svg>

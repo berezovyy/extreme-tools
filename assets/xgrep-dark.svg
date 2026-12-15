@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 484" width="1120" height="484" role="img" aria-labelledby="title desc" font-family="SFMono-Regular,Menlo,Consolas,monospace">
+<title id="title">xgrep search benchmarks in milliseconds</title>
+<desc id="desc">Brackets mark the fastest time for each search. Slower times progress from green to amber to red on a logarithmic scale per search.</desc>
+<rect x="0" y="0" width="1120" height="484" fill="#101318"/>
+<text x="27" y="40" fill="#939ab1" font-weight="700" text-anchor="start" font-size="21">&gt;</text>
+<text x="54" y="40" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="21">search benchmarks</text>
+<text x="1096" y="40" fill="#939ab1" font-weight="400" text-anchor="end" font-size="19">milliseconds · lower is better</text>
+<rect x="20" y="60" width="1080" height="1" fill="#586079"/>
+<text x="28" y="98" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="21">Search</text>
+<text x="377" y="98" fill="#e3e5ee" font-weight="700" text-anchor="middle" font-size="20">xgrep</text>
+<rect x="347" y="104" width="60" height="2" fill="#e3e5ee"/>
+<text x="530" y="98" fill="#e3e5ee" font-weight="700" text-anchor="middle" font-size="20">xgrep --fast</text>
+<rect x="458" y="104" width="144" height="2" fill="#e3e5ee"/>
+<text x="687" y="98" fill="#e3e5ee" font-weight="700" text-anchor="middle" font-size="20">bgrep</text>
+<text x="799" y="98" fill="#e3e5ee" font-weight="700" text-anchor="middle" font-size="20">rg</text>
+<text x="914" y="98" fill="#e3e5ee" font-weight="700" text-anchor="middle" font-size="20">ugrep</text>
+<text x="1034" y="98" fill="#e3e5ee" font-weight="700" text-anchor="middle" font-size="20">macOS grep</text>
+<text x="28" y="144" fill="#939ab1" font-weight="500" text-anchor="start" font-size="19"># Linux kernel · 97k files</text>
+<path d="M355 138H1096" stroke="#586079" stroke-dasharray="10 4"/>
+<text x="28" y="181" fill="#e3e5ee" font-weight="400" text-anchor="start" font-size="21">TODO</text>
+<text x="305" y="181" fill="#586079" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="377" y="181" fill="#c2d887" font-weight="500" text-anchor="middle" font-size="21">118</text>
+<text x="530" y="181" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="21">[30.8]</text>
+<text x="687" y="181" fill="#ffb06f" font-weight="500" text-anchor="middle" font-size="21">1,232</text>
+<text x="799" y="181" fill="#ffb270" font-weight="500" text-anchor="middle" font-size="21">1,174</text>
+<text x="914" y="181" fill="#ffb671" font-weight="500" text-anchor="middle" font-size="21">1,041</text>
+<text x="1034" y="181" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="21">8,605</text>
+<text x="28" y="218" fill="#e3e5ee" font-weight="400" text-anchor="start" font-size="21">[A-Z]+_SUSPEND</text>
+<text x="305" y="218" fill="#586079" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="377" y="218" fill="#bfd889" font-weight="500" text-anchor="middle" font-size="21">118</text>
+<text x="530" y="218" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="21">[25.5]</text>
+<text x="687" y="218" fill="#ffc274" font-weight="500" text-anchor="middle" font-size="21">1,235</text>
+<text x="799" y="218" fill="#ffc475" font-weight="500" text-anchor="middle" font-size="21">1,170</text>
+<text x="914" y="218" fill="#ffc876" font-weight="500" text-anchor="middle" font-size="21">1,050</text>
+<text x="1034" y="218" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="21">22,000</text>
+<text x="28" y="255" fill="#e3e5ee" font-weight="400" text-anchor="start" font-size="21">-i pm_resume</text>
+<text x="305" y="255" fill="#586079" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="377" y="255" fill="#d1d683" font-weight="500" text-anchor="middle" font-size="21">120</text>
+<text x="530" y="255" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="21">[11.9]</text>
+<text x="687" y="255" fill="#ffba72" font-weight="500" text-anchor="middle" font-size="21">1,236</text>
+<text x="799" y="255" fill="#ffbc72" font-weight="500" text-anchor="middle" font-size="21">1,179</text>
+<text x="914" y="255" fill="#ffbf73" font-weight="500" text-anchor="middle" font-size="21">1,040</text>
+<text x="1034" y="255" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="21">24,400</text>
+<text x="28" y="298" fill="#939ab1" font-weight="500" text-anchor="start" font-size="19"># Single file · 1.5 GB</text>
+<path d="M355 292H1096" stroke="#586079" stroke-dasharray="10 4"/>
+<text x="28" y="335" fill="#e3e5ee" font-weight="400" text-anchor="start" font-size="21">-c "Sherlock Holmes"</text>
+<text x="305" y="335" fill="#586079" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="377" y="335" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="21">[14.2]</text>
+<text x="530" y="335" fill="#85e5a1" font-weight="500" text-anchor="middle" font-size="21">14.4</text>
+<text x="687" y="335" fill="#afdc8f" font-weight="500" text-anchor="middle" font-size="21">38.2</text>
+<text x="799" y="335" fill="#dbd581" font-weight="500" text-anchor="middle" font-size="21">111</text>
+<text x="914" y="335" fill="#d7d682" font-weight="500" text-anchor="middle" font-size="21">99.4</text>
+<text x="1034" y="335" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="21">5,408</text>
+<text x="28" y="372" fill="#e3e5ee" font-weight="400" text-anchor="start" font-size="21">-c 5-way alternation</text>
+<text x="305" y="372" fill="#586079" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="377" y="372" fill="#84e5a1" font-weight="500" text-anchor="middle" font-size="21">18.7</text>
+<text x="530" y="372" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="21">[18.6]</text>
+<text x="687" y="372" fill="#a8dd92" font-weight="500" text-anchor="middle" font-size="21">55.3</text>
+<text x="799" y="372" fill="#d4d683" font-weight="500" text-anchor="middle" font-size="21">213</text>
+<text x="914" y="372" fill="#d1d683" font-weight="500" text-anchor="middle" font-size="21">192</text>
+<text x="1034" y="372" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="21">44,000</text>
+<text x="28" y="415" fill="#939ab1" font-weight="500" text-anchor="start" font-size="19"># Ukrainian text · 650 MB</text>
+<path d="M355 409H1096" stroke="#586079" stroke-dasharray="10 4"/>
+<text x="28" y="452" fill="#e3e5ee" font-weight="400" text-anchor="start" font-size="21">-ci "шерлок холмс"</text>
+<text x="305" y="452" fill="#586079" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="377" y="452" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="21">[11.2]</text>
+<text x="530" y="452" fill="#85e5a1" font-weight="500" text-anchor="middle" font-size="21">11.5</text>
+<text x="687" y="452" fill="#dad681" font-weight="500" text-anchor="middle" font-size="21">97.3</text>
+<text x="799" y="452" fill="#dad681" font-weight="500" text-anchor="middle" font-size="21">95.6</text>
+<text x="914" y="452" fill="#ffac6e" font-weight="500" text-anchor="middle" font-size="21">788</text>
+<text x="1034" y="452" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="21">6,234</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 367" width="1120" height="367" role="img" aria-labelledby="title desc" font-family="SFMono-Regular,Menlo,Consolas,monospace">
+<title id="title">xyq YAML queries in milliseconds</title>
+<desc id="desc">Brackets mark the fastest time for each task. Slower times progress from green to amber to red on a logarithmic scale per task.</desc>
+<rect x="0" y="0" width="1120" height="367" fill="#101318"/>
+<text x="27" y="40" fill="#939ab1" font-weight="700" text-anchor="start" font-size="21">&gt;</text>
+<text x="54" y="40" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="21">YAML queries</text>
+<text x="1096" y="40" fill="#939ab1" font-weight="400" text-anchor="end" font-size="19">milliseconds · lower is better</text>
+<rect x="20" y="60" width="1080" height="1" fill="#586079"/>
+<text x="28" y="98" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="21">Task</text>
+<text x="488" y="98" fill="#e3e5ee" font-weight="700" text-anchor="middle" font-size="20">xyq</text>
+<rect x="470" y="104" width="36" height="2" fill="#e3e5ee"/>
+<text x="735" y="98" fill="#e3e5ee" font-weight="700" text-anchor="middle" font-size="20">yq</text>
+<text x="982" y="98" fill="#e3e5ee" font-weight="700" text-anchor="middle" font-size="20">dasel</text>
+<text x="28" y="147" fill="#e3e5ee" font-weight="400" text-anchor="start" font-size="19">Deployment names · 8.4 MB</text>
+<text x="358" y="147" fill="#586079" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="488" y="147" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="21">[2.70]</text>
+<text x="735" y="147" fill="#ff787b" font-weight="500" text-anchor="middle" font-size="21">514</text>
+<text x="982" y="147" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="21">610</text>
+<text x="28" y="184" fill="#e3e5ee" font-weight="400" text-anchor="start" font-size="19">Resource kinds · 844 KB</text>
+<text x="358" y="184" fill="#586079" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="488" y="184" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="21">[1.69]</text>
+<text x="735" y="184" fill="#ff767c" font-weight="500" text-anchor="middle" font-size="21">58.97</text>
+<text x="982" y="184" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="21">62.98</text>
+<text x="28" y="221" fill="#e3e5ee" font-weight="400" text-anchor="start" font-size="19">YAML to JSON · 844 KB</text>
+<text x="358" y="221" fill="#586079" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="488" y="221" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="21">[1.98]</text>
+<text x="735" y="221" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="21">84.61</text>
+<text x="982" y="221" fill="#ff787b" font-weight="500" text-anchor="middle" font-size="21">75.02</text>
+<text x="28" y="258" fill="#e3e5ee" font-weight="400" text-anchor="start" font-size="19">Nested ports · 3.7 MB</text>
+<text x="358" y="258" fill="#586079" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="488" y="258" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="21">[2.04]</text>
+<text x="735" y="258" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="21">352</text>
+<text x="982" y="258" fill="#ff7e78" font-weight="500" text-anchor="middle" font-size="21">242</text>
+<text x="28" y="295" fill="#e3e5ee" font-weight="400" text-anchor="start" font-size="19">TOML to JSON · 57 KB</text>
+<text x="358" y="295" fill="#586079" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="488" y="295" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="21">[1.27]</text>
+<text x="735" y="295" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="21">502</text>
+<text x="982" y="295" fill="#c2d887" font-weight="500" text-anchor="middle" font-size="21">5.25</text>
+<text x="28" y="332" fill="#e3e5ee" font-weight="400" text-anchor="start" font-size="19">JSON to YAML · 176 KB</text>
+<text x="358" y="332" fill="#586079" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="488" y="332" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="21">[1.50]</text>
+<text x="735" y="332" fill="#ff787c" font-weight="500" text-anchor="middle" font-size="21">18.68</text>
+<text x="982" y="332" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="21">20.16</text>
+</svg>

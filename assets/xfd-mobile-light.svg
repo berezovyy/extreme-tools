@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 1132" width="510" height="1132" role="img" aria-labelledby="title desc" font-family="SFMono-Regular,Menlo,Consolas,monospace">
+<title id="title">xfd file search in milliseconds</title>
+<desc id="desc">Brackets mark the fastest time for each task. Slower times progress from green to amber to red on a logarithmic scale per task.</desc>
+<rect x="0" y="0" width="510" height="1132" fill="#f7f8fa"/>
+<text x="20" y="40" fill="#626778" font-weight="700" text-anchor="start" font-size="18">&gt;</text>
+<text x="43" y="40" fill="#232839" font-weight="700" text-anchor="start" font-size="18">file search</text>
+<text x="486" y="40" fill="#626778" font-weight="400" text-anchor="end" font-size="17">ms · lower is better</text>
+<rect x="20" y="60" width="470" height="1" fill="#989dac"/>
+<text x="20" y="92" fill="#232839" font-weight="700" text-anchor="start" font-size="18">Empty files †</text>
+<text x="20" y="122" fill="#232839" font-weight="700" text-anchor="start" font-size="16">xfd --no-cache</text>
+<rect x="20" y="128" width="134" height="2" fill="#232839"/>
+<text x="203" y="122" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[39.29]</text>
+<text x="20" y="152" fill="#232839" font-weight="700" text-anchor="start" font-size="18">xfd</text>
+<rect x="20" y="158" width="32" height="2" fill="#232839"/>
+<text x="203" y="152" fill="#626778" font-weight="400" text-anchor="middle" font-size="18">—</text>
+<text x="20" y="182" fill="#232839" font-weight="700" text-anchor="start" font-size="18">bfd</text>
+<text x="203" y="182" fill="#905c02" font-weight="500" text-anchor="middle" font-size="18">68.25</text>
+<text x="268" y="122" fill="#232839" font-weight="700" text-anchor="start" font-size="18">fd</text>
+<text x="451" y="122" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">107.88</text>
+<text x="268" y="152" fill="#232839" font-weight="700" text-anchor="start" font-size="18">bfs</text>
+<text x="451" y="152" fill="#626778" font-weight="400" text-anchor="middle" font-size="18">—</text>
+<text x="268" y="182" fill="#232839" font-weight="700" text-anchor="start" font-size="18">find</text>
+<text x="451" y="182" fill="#626778" font-weight="400" text-anchor="middle" font-size="18">—</text>
+<rect x="20" y="196" width="470" height="1" fill="#989dac"/>
+<text x="20" y="225" fill="#232839" font-weight="700" text-anchor="start" font-size="18">Empty files + dirs †</text>
+<text x="20" y="255" fill="#232839" font-weight="700" text-anchor="start" font-size="16">xfd --no-cache</text>
+<rect x="20" y="261" width="134" height="2" fill="#232839"/>
+<text x="203" y="255" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[39.27]</text>
+<text x="20" y="285" fill="#232839" font-weight="700" text-anchor="start" font-size="18">xfd</text>
+<rect x="20" y="291" width="32" height="2" fill="#232839"/>
+<text x="203" y="285" fill="#626778" font-weight="400" text-anchor="middle" font-size="18">—</text>
+<text x="20" y="315" fill="#232839" font-weight="700" text-anchor="start" font-size="18">bfd</text>
+<text x="203" y="315" fill="#b43e1f" font-weight="500" text-anchor="middle" font-size="18">125.06</text>
+<text x="268" y="255" fill="#232839" font-weight="700" text-anchor="start" font-size="18">fd</text>
+<text x="451" y="255" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">153.60</text>
+<text x="268" y="285" fill="#232839" font-weight="700" text-anchor="start" font-size="18">bfs</text>
+<text x="451" y="285" fill="#626778" font-weight="400" text-anchor="middle" font-size="18">—</text>
+<text x="268" y="315" fill="#232839" font-weight="700" text-anchor="start" font-size="18">find</text>
+<text x="451" y="315" fill="#626778" font-weight="400" text-anchor="middle" font-size="18">—</text>
+<rect x="20" y="329" width="470" height="1" fill="#989dac"/>
+<text x="20" y="358" fill="#232839" font-weight="700" text-anchor="start" font-size="18">-S +1m †</text>
+<text x="20" y="388" fill="#232839" font-weight="700" text-anchor="start" font-size="16">xfd --no-cache</text>
+<rect x="20" y="394" width="134" height="2" fill="#232839"/>
+<text x="203" y="388" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[39.39]</text>
+<text x="20" y="418" fill="#232839" font-weight="700" text-anchor="start" font-size="18">xfd</text>
+<rect x="20" y="424" width="32" height="2" fill="#232839"/>
+<text x="203" y="418" fill="#626778" font-weight="400" text-anchor="middle" font-size="18">—</text>
+<text x="20" y="448" fill="#232839" font-weight="700" text-anchor="start" font-size="18">bfd</text>
+<text x="203" y="448" fill="#776807" font-weight="500" text-anchor="middle" font-size="18">68.08</text>
+<text x="268" y="388" fill="#232839" font-weight="700" text-anchor="start" font-size="18">fd</text>
+<text x="451" y="388" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">153.98</text>
+<text x="268" y="418" fill="#232839" font-weight="700" text-anchor="start" font-size="18">bfs</text>
+<text x="451" y="418" fill="#626778" font-weight="400" text-anchor="middle" font-size="18">—</text>
+<text x="268" y="448" fill="#232839" font-weight="700" text-anchor="start" font-size="18">find</text>
+<text x="451" y="448" fill="#626778" font-weight="400" text-anchor="middle" font-size="18">—</text>
+<rect x="20" y="462" width="470" height="1" fill="#989dac"/>
+<text x="20" y="491" fill="#232839" font-weight="700" text-anchor="start" font-size="18">Default †</text>
+<text x="20" y="521" fill="#232839" font-weight="700" text-anchor="start" font-size="16">xfd --no-cache</text>
+<rect x="20" y="527" width="134" height="2" fill="#232839"/>
+<text x="203" y="521" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[40.21]</text>
+<text x="20" y="551" fill="#232839" font-weight="700" text-anchor="start" font-size="18">xfd</text>
+<rect x="20" y="557" width="32" height="2" fill="#232839"/>
+<text x="203" y="551" fill="#626778" font-weight="400" text-anchor="middle" font-size="18">—</text>
+<text x="20" y="581" fill="#232839" font-weight="700" text-anchor="start" font-size="18">bfd</text>
+<text x="203" y="581" fill="#bc372f" font-weight="500" text-anchor="middle" font-size="18">69.00</text>
+<text x="268" y="521" fill="#232839" font-weight="700" text-anchor="start" font-size="18">fd</text>
+<text x="451" y="521" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">72.42</text>
+<text x="268" y="551" fill="#232839" font-weight="700" text-anchor="start" font-size="18">bfs</text>
+<text x="451" y="551" fill="#626778" font-weight="400" text-anchor="middle" font-size="18">—</text>
+<text x="268" y="581" fill="#232839" font-weight="700" text-anchor="start" font-size="18">find</text>
+<text x="451" y="581" fill="#626778" font-weight="400" text-anchor="middle" font-size="18">—</text>
+<rect x="20" y="595" width="470" height="1" fill="#989dac"/>
+<text x="20" y="624" fill="#232839" font-weight="700" text-anchor="start" font-size="18">Symlinks</text>
+<text x="20" y="654" fill="#232839" font-weight="700" text-anchor="start" font-size="16">xfd --no-cache</text>
+<rect x="20" y="660" width="134" height="2" fill="#232839"/>
+<text x="203" y="654" fill="#8e5e01" font-weight="500" text-anchor="middle" font-size="18">39.31</text>
+<text x="20" y="684" fill="#232839" font-weight="700" text-anchor="start" font-size="18">xfd</text>
+<rect x="20" y="690" width="32" height="2" fill="#232839"/>
+<text x="203" y="684" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[4.05]</text>
+<text x="20" y="714" fill="#232839" font-weight="700" text-anchor="start" font-size="18">bfd</text>
+<text x="203" y="714" fill="#9b5205" font-weight="500" text-anchor="middle" font-size="18">65.42</text>
+<text x="268" y="654" fill="#232839" font-weight="700" text-anchor="start" font-size="18">fd</text>
+<text x="451" y="654" fill="#9b5205" font-weight="500" text-anchor="middle" font-size="18">65.39</text>
+<text x="268" y="684" fill="#232839" font-weight="700" text-anchor="start" font-size="18">bfs</text>
+<text x="451" y="684" fill="#9c5205" font-weight="500" text-anchor="middle" font-size="18">66.34</text>
+<text x="268" y="714" fill="#232839" font-weight="700" text-anchor="start" font-size="18">find</text>
+<text x="451" y="714" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">310</text>
+<rect x="20" y="728" width="470" height="1" fill="#989dac"/>
+<text x="20" y="757" fill="#232839" font-weight="700" text-anchor="start" font-size="18">C files</text>
+<text x="20" y="787" fill="#232839" font-weight="700" text-anchor="start" font-size="16">xfd --no-cache</text>
+<rect x="20" y="793" width="134" height="2" fill="#232839"/>
+<text x="203" y="787" fill="#8d5e01" font-weight="500" text-anchor="middle" font-size="18">39.43</text>
+<text x="20" y="817" fill="#232839" font-weight="700" text-anchor="start" font-size="18">xfd</text>
+<rect x="20" y="823" width="32" height="2" fill="#232839"/>
+<text x="203" y="817" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[4.32]</text>
+<text x="20" y="847" fill="#232839" font-weight="700" text-anchor="start" font-size="18">bfd</text>
+<text x="203" y="847" fill="#9b5305" font-weight="500" text-anchor="middle" font-size="18">65.36</text>
+<text x="268" y="787" fill="#232839" font-weight="700" text-anchor="start" font-size="18">fd</text>
+<text x="451" y="787" fill="#9b5305" font-weight="500" text-anchor="middle" font-size="18">65.41</text>
+<text x="268" y="817" fill="#232839" font-weight="700" text-anchor="start" font-size="18">bfs</text>
+<text x="451" y="817" fill="#9c5205" font-weight="500" text-anchor="middle" font-size="18">68.32</text>
+<text x="268" y="847" fill="#232839" font-weight="700" text-anchor="start" font-size="18">find</text>
+<text x="451" y="847" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">310</text>
+<rect x="20" y="861" width="470" height="1" fill="#989dac"/>
+<text x="20" y="890" fill="#232839" font-weight="700" text-anchor="start" font-size="18">Unrestricted · -u</text>
+<text x="20" y="920" fill="#232839" font-weight="700" text-anchor="start" font-size="16">xfd --no-cache</text>
+<rect x="20" y="926" width="134" height="2" fill="#232839"/>
+<text x="203" y="920" fill="#b33e1e" font-weight="500" text-anchor="middle" font-size="18">50.51</text>
+<text x="20" y="950" fill="#232839" font-weight="700" text-anchor="start" font-size="18">xfd</text>
+<rect x="20" y="956" width="32" height="2" fill="#232839"/>
+<text x="203" y="950" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[9.36]</text>
+<text x="20" y="980" fill="#232839" font-weight="700" text-anchor="start" font-size="18">bfd</text>
+<text x="203" y="980" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">68.79</text>
+<text x="268" y="920" fill="#232839" font-weight="700" text-anchor="start" font-size="18">fd</text>
+<text x="451" y="920" fill="#c52f3f" font-weight="500" text-anchor="middle" font-size="18">67.36</text>
+<text x="268" y="950" fill="#232839" font-weight="700" text-anchor="start" font-size="18">bfs</text>
+<text x="451" y="950" fill="#626778" font-weight="400" text-anchor="middle" font-size="18">—</text>
+<text x="268" y="980" fill="#232839" font-weight="700" text-anchor="start" font-size="18">find</text>
+<text x="451" y="980" fill="#626778" font-weight="400" text-anchor="middle" font-size="18">—</text>
+<rect x="20" y="994" width="470" height="1" fill="#989dac"/>
+<text x="20" y="1023" fill="#232839" font-weight="700" text-anchor="start" font-size="18">JPEG files · no hits</text>
+<text x="20" y="1053" fill="#232839" font-weight="700" text-anchor="start" font-size="16">xfd --no-cache</text>
+<rect x="20" y="1059" width="134" height="2" fill="#232839"/>
+<text x="203" y="1053" fill="#b53d22" font-weight="500" text-anchor="middle" font-size="18">50.11</text>
+<text x="20" y="1083" fill="#232839" font-weight="700" text-anchor="start" font-size="18">xfd</text>
+<rect x="20" y="1089" width="32" height="2" fill="#232839"/>
+<text x="203" y="1083" fill="#006637" font-weight="700" text-anchor="middle" font-size="18">[7.61]</text>
+<text x="20" y="1113" fill="#232839" font-weight="700" text-anchor="start" font-size="18">bfd</text>
+<text x="203" y="1113" fill="#c62e41" font-weight="500" text-anchor="middle" font-size="18">68.19</text>
+<text x="268" y="1053" fill="#232839" font-weight="700" text-anchor="start" font-size="18">fd</text>
+<text x="451" y="1053" fill="#c52f3f" font-weight="500" text-anchor="middle" font-size="18">66.75</text>
+<text x="268" y="1083" fill="#232839" font-weight="700" text-anchor="start" font-size="18">bfs</text>
+<text x="451" y="1083" fill="#626778" font-weight="400" text-anchor="middle" font-size="18">—</text>
+<text x="268" y="1113" fill="#232839" font-weight="700" text-anchor="start" font-size="18">find</text>
+<text x="451" y="1113" fill="#626778" font-weight="400" text-anchor="middle" font-size="18">—</text>
+</svg>

@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-15",
+  "machine": "Apple M5 Pro",
+  "os": "macOS 26.6.2",
+  "versions": {
+    "rg": "16.0.0",
+    "ugrep": "7.8.5",
+    "xgrep": "0.1.0",
+    "hyperfine": "2.0.0"
+  },
+  "rows": [
+    {
+      "scenario": "Linux kernel (97k files) — `TODO`",
+      "cwd": "bench/corpora/linux",
+      "cells": {
+        "rg": {
+          "argv": [
+            "rg",
+            "-n",
+            "TODO"
+          ],
+          "times": [
+            1.222090917,
+            1.143393583,
+            1.144747542,
+            1.130128542,
+            1.174093375,
+            1.174510916,
+            1.219424292,
+            1.1951089160000001
+          ],
+          "median": 1.1743021455
+        },
+        "ugrep": {
+          "argv": [
+            "ugrep",
+            "-rI",
+            "--ignore-files",
+            "-n",
+            "TODO"
+          ],
+          "times": [
+            1.0395903340000001,
+            1.035221291,
+            1.041498958,
+            1.041595959,
+            1.034423042,
+            1.0456145000000001,
+            1.0431775,
+            1.039776542
+          ],
+          "median": 1.0406377500000001
+        }
+      },
+      "result": 6406,
+      "sha256": "23c09f75e80246c1f1a1d714fae8ac22ec78274404008f256ec135c9c4da29ab"
+    },
+    {
+      "scenario": "Linux kernel (97k files) — regex `[A-Z]+_SUSPEND`",
+      "cwd": "bench/corpora/linux",
+      "cells": {
+        "rg": {
+          "argv": [
+            "rg",
+            "-n",
+            "[A-Z]+_SUSPEND"
+          ],
+          "times": [
+            1.15887475,
+            1.162910125,
+            1.169203208,
+            1.189374333,
+            1.169919084,
+            1.182979417,
+            1.185634708,
+            1.1639963340000001
+          ],
+          "median": 1.169561146
+        },
+        "ugrep": {
+          "argv": [
+            "ugrep",
+            "-rI",
+            "--ignore-files",
+            "-n",
+            "[A-Z]+_SUSPEND"
+          ],
+          "times": [
+            1.049814708,
+            1.050141792,
+            1.058556708,
+            1.055302375,
+            1.053061167,
+            1.046302834,
+            1.047663791,
+            1.044009667
+          ],
+          "median": 1.0499782500000001
+        }
+      },
+      "result": 5964,
+      "sha256": "1f2c74e436c95b32f146d52a78baf702d5906bd5230ecaa9720adf109e283a0f"
+    },
+    {
+      "scenario": "Linux kernel (97k files) — ignore case `-i pm_resume`",
+      "cwd": "bench/corpora/linux",
+      "cells": {
+        "rg": {
+          "argv": [
+            "rg",
+            "-ni",
+            "pm_resume"
+          ],
+          "times": [
+            1.181729958,
+            1.144850542,
+            1.172614708,
+            1.170027958,
+            1.177970792,
+            1.179902375,
+            1.206381542,
+            1.2570803750000001
+          ],
+          "median": 1.1789365835
+        },
+        "ugrep": {
+          "argv": [
+            "ugrep",
+            "-rI",
+            "--ignore-files",
+            "-ni",
+            "pm_resume"
+          ],
+          "times": [
+            1.040008292,
+            1.069625458,
+            1.054761708,
+            1.040592541,
+            1.047203166,
+            1.035145291,
+            1.032669834,
+            1.039717542
+          ],
+          "median": 1.0403004165
+        }
+      },
+      "result": 723,
+      "sha256": "8b47019bbc6009237b8b96c5b067b17938441e0e10d290f3157784534d0ceb94"
+    },
+    {
+      "scenario": "1.5 GB file — `-c \"Sherlock Holmes\"`",
+      "cwd": "bench/corpora/subtitles",
+      "cells": {
+        "rg": {
+          "argv": [
+            "rg",
+            "-c",
+            "Sherlock Holmes",
+            "en.sample.txt"
+          ],
+          "times": [
+            0.110694291,
+            0.110782084,
+            0.11081154100000001,
+            0.11135570800000001,
+            0.110567833,
+            0.110595625,
+            0.11106225,
+            0.110644
+          ],
+          "median": 0.1107381875
+        },
+        "ugrep": {
+          "argv": [
+            "ugrep",
+            "-c",
+            "Sherlock Holmes",
+            "en.sample.txt"
+          ],
+          "times": [
+            0.099644541,
+            0.099593292,
+            0.099309166,
+            0.099462458,
+            0.099674208,
+            0.099428709,
+            0.098831583,
+            0.09866595900000001
+          ],
+          "median": 0.0994455835
+        }
+      },
+      "result": 830,
+      "sha256": "10716564f7bea47036cae9a39adc7dcd395850714228939a2b508d4e57d61824"
+    },
+    {
+      "scenario": "1.5 GB file — 5-way alternation `-c`",
+      "cwd": "bench/corpora/subtitles",
+      "cells": {
+        "rg": {
+          "argv": [
+            "rg",
+            "-c",
+            "Sherlock Holmes|John Watson|Irene Adler|Inspector Lestrade|Professor Moriarty",
+            "en.sample.txt"
+          ],
+          "times": [
+            0.213592,
+            0.21314770800000002,
+            0.21327675000000001,
+            0.21294879200000003,
+            0.21299895800000002,
+            0.212924208,
+            0.213299375,
+            0.213370042
+          ],
+          "median": 0.21321222900000003
+        },
+        "ugrep": {
+          "argv": [
+            "ugrep",
+            "-c",
+            "Sherlock Holmes|John Watson|Irene Adler|Inspector Lestrade|Professor Moriarty",
+            "en.sample.txt"
+          ],
+          "times": [
+            0.1910245,
+            0.19097770800000002,
+            0.19128629100000002,
+            0.1920445,
+            0.19174516600000002,
+            0.19217183300000001,
+            0.19194566700000001,
+            0.191481125
+          ],
+          "median": 0.19161314550000003
+        }
+      },
+      "result": 1094,
+      "sha256": "f1250af9005fb93c6bc8ea65860a4079e4f90b38d8c258af498bf8cb5e9e84df"
+    },
+    {
+      "scenario": "650 MB Ukrainian — `-ci \"шерлок холмс\"`",
+      "cwd": "bench/corpora/subtitles",
+      "cells": {
+        "rg": {
+          "argv": [
+            "rg",
+            "-ci",
+            "шерлок холмс",
+            "uk.txt"
+          ],
+          "times": [
+            0.096450042,
+            0.095647667,
+            0.09557004200000001,
+            0.09562000000000001,
+            0.09499637500000001,
+            0.09519704200000001,
+            0.095865458,
+            0.095514916
+          ],
+          "median": 0.095595021
+        },
+        "ugrep": {
+          "argv": [
+            "ugrep",
+            "-ci",
+            "шерлок холмс",
+            "uk.txt"
+          ],
+          "times": [
+            0.789058417,
+            0.7873183340000001,
+            0.788318791,
+            0.788725875,
+            0.7900463750000001,
+            0.78603325,
+            0.7870401250000001,
+            0.7877717500000001
+          ],
+          "median": 0.7880452705000001
+        }
+      },
+      "result": 97,
+      "sha256": "d6d824abba4afde81129c71dea75b8100e96338da5f416d2f69088f1960cb091"
+    }
+  ],
+  "units": "seconds",
+  "method": "Hyperfine -N --output pipe, two blocks per tool in rg/ugrep/ugrep/rg order. One warm-up and four measurements per block. Median of eight. Locale en_US.UTF-8.",
+  "check": "Exit 0 and matching sorted output lines (leading ./ removed) or identical counts versus xgrep 0.1.0 before timing. SHA-256 over sorted lines joined with LF, without trailing LF."
+}

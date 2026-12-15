@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 515" width="1120" height="515" role="img" aria-labelledby="title desc" font-family="SFMono-Regular,Menlo,Consolas,monospace">
+<title id="title">xgrep repository searches in milliseconds</title>
+<desc id="desc">Brackets mark the fastest time for each search. Slower times progress from green to amber to red on a logarithmic scale per search.</desc>
+<rect x="0" y="0" width="1120" height="515" fill="#101318"/>
+<text x="27" y="40" fill="#939ab1" font-weight="700" text-anchor="start" font-size="21">&gt;</text>
+<text x="54" y="40" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="21">repository searches</text>
+<text x="1096" y="40" fill="#939ab1" font-weight="400" text-anchor="end" font-size="19">milliseconds · lower is better</text>
+<rect x="20" y="60" width="1080" height="1" fill="#586079"/>
+<text x="28" y="98" fill="#e3e5ee" font-weight="700" text-anchor="start" font-size="21">Search</text>
+<text x="413" y="98" fill="#e3e5ee" font-weight="700" text-anchor="middle" font-size="20">xgrep</text>
+<rect x="383" y="104" width="60" height="2" fill="#e3e5ee"/>
+<text x="607" y="98" fill="#e3e5ee" font-weight="700" text-anchor="middle" font-size="20">xgrep --fast</text>
+<rect x="535" y="104" width="144" height="2" fill="#e3e5ee"/>
+<text x="810" y="98" fill="#e3e5ee" font-weight="700" text-anchor="middle" font-size="20">bgrep</text>
+<text x="1005" y="98" fill="#e3e5ee" font-weight="700" text-anchor="middle" font-size="20">rg</text>
+<text x="28" y="147" fill="#e3e5ee" font-weight="400" text-anchor="start" font-size="19">--files · rust-analyzer †</text>
+<text x="358" y="147" fill="#586079" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="413" y="147" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="21">[2.80]</text>
+<text x="607" y="147" fill="#939ab1" font-weight="400" text-anchor="middle" font-size="21">—</text>
+<text x="810" y="147" fill="#f9d37a" font-weight="500" text-anchor="middle" font-size="21">4.72</text>
+<text x="1005" y="147" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="21">8.41</text>
+<text x="28" y="184" fill="#e3e5ee" font-weight="400" text-anchor="start" font-size="19">--files · Linux †</text>
+<text x="358" y="184" fill="#586079" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="413" y="184" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="21">[53.04]</text>
+<text x="607" y="184" fill="#939ab1" font-weight="400" text-anchor="middle" font-size="21">—</text>
+<text x="810" y="184" fill="#ff8c71" font-weight="500" text-anchor="middle" font-size="21">71.55</text>
+<text x="1005" y="184" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="21">75.77</text>
+<text x="28" y="221" fill="#e3e5ee" font-weight="400" text-anchor="start" font-size="19">Literal 'fn '</text>
+<text x="358" y="221" fill="#586079" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="413" y="221" fill="#a1df95" font-weight="500" text-anchor="middle" font-size="21">8.03</text>
+<text x="607" y="221" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="21">[6.88]</text>
+<text x="810" y="221" fill="#ff8376" font-weight="500" text-anchor="middle" font-size="21">24.33</text>
+<text x="1005" y="221" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="21">28.00</text>
+<text x="28" y="258" fill="#e3e5ee" font-weight="400" text-anchor="start" font-size="19">Files -l fn</text>
+<text x="358" y="258" fill="#586079" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="413" y="258" fill="#84e5a1" font-weight="500" text-anchor="middle" font-size="21">5.86</text>
+<text x="607" y="258" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="21">[5.84]</text>
+<text x="810" y="258" fill="#ff9f6a" font-weight="500" text-anchor="middle" font-size="21">23.77</text>
+<text x="1005" y="258" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="21">40.15</text>
+<text x="28" y="295" fill="#e3e5ee" font-weight="400" text-anchor="start" font-size="19">Count -c fn</text>
+<text x="358" y="295" fill="#586079" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="413" y="295" fill="#85e5a1" font-weight="500" text-anchor="middle" font-size="21">6.12</text>
+<text x="607" y="295" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="21">[6.08]</text>
+<text x="810" y="295" fill="#ffa06b" font-weight="500" text-anchor="middle" font-size="21">23.92</text>
+<text x="1005" y="295" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="21">40.18</text>
+<text x="28" y="332" fill="#e3e5ee" font-weight="400" text-anchor="start" font-size="19">Three alternatives</text>
+<text x="358" y="332" fill="#586079" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="413" y="332" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="21">[7.06]</text>
+<text x="607" y="332" fill="#89e49f" font-weight="500" text-anchor="middle" font-size="21">7.26</text>
+<text x="810" y="332" fill="#ff8475" font-weight="500" text-anchor="middle" font-size="21">24.21</text>
+<text x="1005" y="332" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="21">28.04</text>
+<text x="28" y="369" fill="#e3e5ee" font-weight="400" text-anchor="start" font-size="19">40 files .zst</text>
+<text x="358" y="369" fill="#586079" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="413" y="369" fill="#85e5a1" font-weight="500" text-anchor="middle" font-size="21">3.35</text>
+<text x="607" y="369" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="21">[3.33]</text>
+<text x="810" y="369" fill="#ffca76" font-weight="500" text-anchor="middle" font-size="21">8.97</text>
+<text x="1005" y="369" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="21">20.82</text>
+<text x="28" y="406" fill="#e3e5ee" font-weight="400" text-anchor="start" font-size="19">Lookbehind -P</text>
+<text x="358" y="406" fill="#586079" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="413" y="406" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="21">[7.42]</text>
+<text x="607" y="406" fill="#85e5a0" font-weight="500" text-anchor="middle" font-size="21">7.47</text>
+<text x="810" y="406" fill="#ff8a72" font-weight="500" text-anchor="middle" font-size="21">24.48</text>
+<text x="1005" y="406" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="21">30.00</text>
+<text x="28" y="443" fill="#e3e5ee" font-weight="400" text-anchor="start" font-size="19">Lookahead -P</text>
+<text x="358" y="443" fill="#586079" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="413" y="443" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="21">[12.12]</text>
+<text x="607" y="443" fill="#89e49f" font-weight="500" text-anchor="middle" font-size="21">12.35</text>
+<text x="810" y="443" fill="#ff747e" font-weight="500" text-anchor="middle" font-size="21">32.43</text>
+<text x="1005" y="443" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="21">32.57</text>
+<text x="28" y="480" fill="#e3e5ee" font-weight="400" text-anchor="start" font-size="19">Backreference -P</text>
+<text x="358" y="480" fill="#586079" font-weight="400" text-anchor="middle" font-size="21">|</text>
+<text x="413" y="480" fill="#85e5a1" font-weight="500" text-anchor="middle" font-size="21">17.84</text>
+<text x="607" y="480" fill="#84e5a1" font-weight="700" text-anchor="middle" font-size="21">[17.79]</text>
+<text x="810" y="480" fill="#ff926d" font-weight="500" text-anchor="middle" font-size="21">33.69</text>
+<text x="1005" y="480" fill="#ff737e" font-weight="500" text-anchor="middle" font-size="21">39.45</text>
+</svg>

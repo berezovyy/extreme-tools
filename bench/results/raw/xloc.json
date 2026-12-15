@@ -1,0 +1,515 @@
+{
+  "suite": "xloc",
+  "date": "2026-12-15T14:59:41",
+  "machine": "Apple M5 Pro",
+  "os": "macOS 26.6.2 (APFS)",
+  "versions": {
+    "xloc (zero-cache)": "xloc 0.1.0",
+    "xloc (snap)": "xloc 0.1.0",
+    "tokei": "tokei 15.0.0 compiled with serialization support",
+    "scc": "scc version 4.1.0",
+    "cloc": "2.12"
+  },
+  "rows": [
+    {
+      "scenario": "Linux (97k files) \u2014 default count",
+      "cwd": "bench/corpora/linux",
+      "parity_mode": "nonempty",
+      "cells": {
+        "xloc (zero-cache)": {
+          "argv": [
+            "xloc",
+            "--no-cache",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.20360804200000002,
+          "mean": 0.2030122252,
+          "stddev": 0.0016661552258697898,
+          "min": 0.200297458,
+          "max": 0.20453933400000002,
+          "n": 5,
+          "peak_rss_bytes": 41844736.0,
+          "rc": 0,
+          "out_bytes": 2927,
+          "matches_ref": true
+        },
+        "xloc (snap)": {
+          "argv": [
+            "xloc",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.014327125000000001,
+          "mean": 0.015479383400000001,
+          "stddev": 0.0027372509347869073,
+          "min": 0.01391525,
+          "max": 0.020359458,
+          "n": 5,
+          "peak_rss_bytes": 16105472.0,
+          "rc": 0,
+          "out_bytes": 2927,
+          "matches_ref": true
+        },
+        "tokei": {
+          "argv": [
+            "tokei",
+            "."
+          ],
+          "stdin": null,
+          "median": 1.393939584,
+          "mean": 1.3950738085999999,
+          "stddev": 0.0020488970124080117,
+          "min": 1.39347,
+          "max": 1.398220875,
+          "n": 5,
+          "peak_rss_bytes": 391135232.0,
+          "rc": 0,
+          "out_bytes": 6811,
+          "matches_ref": true
+        },
+        "scc": {
+          "argv": [
+            "scc",
+            "."
+          ],
+          "stdin": null,
+          "median": 1.220533875,
+          "mean": 1.225853633,
+          "stddev": 0.01356679543092961,
+          "min": 1.217212208,
+          "max": 1.249635291,
+          "n": 5,
+          "peak_rss_bytes": 339902464.0,
+          "rc": 0,
+          "out_bytes": 5958,
+          "matches_ref": true
+        },
+        "cloc": {
+          "argv": [
+            "cloc",
+            "--processes=8",
+            "--quiet",
+            "."
+          ],
+          "stdin": null,
+          "median": 21.195219333,
+          "mean": 21.195219333,
+          "stddev": null,
+          "min": 21.195219333,
+          "max": 21.195219333,
+          "n": 1,
+          "peak_rss_bytes": 376832000.0,
+          "rc": 0,
+          "out_bytes": 4885,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "Linux (97k files) \u2014 JSON output",
+      "cwd": "bench/corpora/linux",
+      "parity_mode": "nonempty",
+      "cells": {
+        "xloc (zero-cache)": {
+          "argv": [
+            "xloc",
+            "--no-cache",
+            "-o",
+            "json",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.203987584,
+          "mean": 0.2040363528666667,
+          "stddev": 0.0017651967601923434,
+          "min": 0.200081792,
+          "max": 0.20630758400000002,
+          "n": 15,
+          "peak_rss_bytes": 42123264.0,
+          "rc": 0,
+          "out_bytes": 3189,
+          "matches_ref": true
+        },
+        "xloc (snap)": {
+          "argv": [
+            "xloc",
+            "-o",
+            "json",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.013647709000000001,
+          "mean": 0.014553813933333335,
+          "stddev": 0.002320129291715549,
+          "min": 0.013062417000000002,
+          "max": 0.022183750000000002,
+          "n": 15,
+          "peak_rss_bytes": 16138240.0,
+          "rc": 0,
+          "out_bytes": 3189,
+          "matches_ref": true
+        },
+        "tokei": {
+          "argv": [
+            "tokei",
+            "-o",
+            "json",
+            "."
+          ],
+          "stdin": null,
+          "median": 1.415074416,
+          "mean": 1.4157822914,
+          "stddev": 0.0015882793422596288,
+          "min": 1.4143023750000001,
+          "max": 1.417501958,
+          "n": 5,
+          "peak_rss_bytes": 398196736.0,
+          "rc": 0,
+          "out_bytes": 20241153,
+          "matches_ref": true
+        },
+        "scc": {
+          "argv": [
+            "scc",
+            "-f",
+            "json",
+            "."
+          ],
+          "stdin": null,
+          "median": 1.251788625,
+          "mean": 1.2502572084,
+          "stddev": 0.007078078200426624,
+          "min": 1.241618833,
+          "max": 1.25871925,
+          "n": 5,
+          "peak_rss_bytes": 336871424.0,
+          "rc": 0,
+          "out_bytes": 9646,
+          "matches_ref": true
+        },
+        "cloc": {
+          "argv": [
+            "cloc",
+            "--processes=8",
+            "--quiet",
+            "--json",
+            "."
+          ],
+          "stdin": null,
+          "median": 21.191161208,
+          "mean": 21.191161208,
+          "stddev": null,
+          "min": 21.191161208,
+          "max": 21.191161208,
+          "n": 1,
+          "peak_rss_bytes": 404307968.0,
+          "rc": 0,
+          "out_bytes": 4184,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "Linux (97k files) \u2014 `--no-ignore` (all files)",
+      "cwd": "bench/corpora/linux",
+      "parity_mode": "nonempty",
+      "cells": {
+        "xloc (zero-cache)": {
+          "argv": [
+            "xloc",
+            "--no-cache",
+            "--hidden",
+            "--no-ignore",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.198859042,
+          "mean": 0.19869723893333335,
+          "stddev": 0.0016928921938962251,
+          "min": 0.195962291,
+          "max": 0.202417709,
+          "n": 15,
+          "peak_rss_bytes": 40566784.0,
+          "rc": 0,
+          "out_bytes": 2927,
+          "matches_ref": true
+        },
+        "xloc (snap)": {
+          "argv": [
+            "xloc",
+            "--hidden",
+            "--no-ignore",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.19878816700000002,
+          "mean": 0.19868709186666667,
+          "stddev": 0.0016262595556716228,
+          "min": 0.19529770800000001,
+          "max": 0.201137375,
+          "n": 15,
+          "peak_rss_bytes": 40304640.0,
+          "rc": 0,
+          "out_bytes": 2927,
+          "matches_ref": true
+        },
+        "tokei": {
+          "argv": [
+            "tokei",
+            "--hidden",
+            "--no-ignore",
+            "."
+          ],
+          "stdin": null,
+          "median": 1.34791375,
+          "mean": 1.3474021914,
+          "stddev": 0.004336796209884925,
+          "min": 1.342621458,
+          "max": 1.352541541,
+          "n": 5,
+          "peak_rss_bytes": 391200768.0,
+          "rc": 0,
+          "out_bytes": 6811,
+          "matches_ref": true
+        },
+        "scc": {
+          "argv": [
+            "scc",
+            "--no-gitignore",
+            "--no-ignore",
+            "."
+          ],
+          "stdin": null,
+          "median": 1.215700708,
+          "mean": 1.2156792918000001,
+          "stddev": 0.0028625093917725437,
+          "min": 1.211295792,
+          "max": 1.218986167,
+          "n": 5,
+          "peak_rss_bytes": 341164032.0,
+          "rc": 0,
+          "out_bytes": 5958,
+          "matches_ref": true
+        },
+        "cloc": {
+          "argv": [
+            "cloc",
+            "--processes=8",
+            "--quiet",
+            "."
+          ],
+          "stdin": null,
+          "median": 21.175719917,
+          "mean": 21.175719917,
+          "stddev": null,
+          "min": 21.175719917,
+          "max": 21.175719917,
+          "n": 1,
+          "peak_rss_bytes": 407633920.0,
+          "rc": 0,
+          "out_bytes": 4885,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "Linux (97k files) \u2014 C / C Header only",
+      "cwd": "bench/corpora/linux",
+      "parity_mode": "nonempty",
+      "cells": {
+        "xloc (zero-cache)": {
+          "argv": [
+            "xloc",
+            "--no-cache",
+            "-t",
+            "C,C Header",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.154534625,
+          "mean": 0.15433199979999998,
+          "stddev": 0.0016373455232176518,
+          "min": 0.15114191600000002,
+          "max": 0.156564958,
+          "n": 15,
+          "peak_rss_bytes": 41435136.0,
+          "rc": 0,
+          "out_bytes": 636,
+          "matches_ref": true
+        },
+        "xloc (snap)": {
+          "argv": [
+            "xloc",
+            "-t",
+            "C,C Header",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.012218667,
+          "mean": 0.012132783400000001,
+          "stddev": 0.0004865554526050301,
+          "min": 0.011048125,
+          "max": 0.012954458,
+          "n": 15,
+          "peak_rss_bytes": 15974400.0,
+          "rc": 0,
+          "out_bytes": 636,
+          "matches_ref": true
+        },
+        "tokei": {
+          "argv": [
+            "tokei",
+            "-t=C,C Header",
+            "."
+          ],
+          "stdin": null,
+          "median": 1.056941208,
+          "mean": 1.05753035,
+          "stddev": 0.003268494040048597,
+          "min": 1.053907458,
+          "max": 1.06118725,
+          "n": 5,
+          "peak_rss_bytes": 388595712.0,
+          "rc": 0,
+          "out_bytes": 1300,
+          "matches_ref": true
+        },
+        "scc": {
+          "argv": [
+            "scc",
+            "-i",
+            "c,h",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.852173291,
+          "mean": 0.8514337666000001,
+          "stddev": 0.004390936398020479,
+          "min": 0.8451095420000001,
+          "max": 0.856275208,
+          "n": 5,
+          "peak_rss_bytes": 322797568.0,
+          "rc": 0,
+          "out_bytes": 2028,
+          "matches_ref": true
+        },
+        "cloc": {
+          "argv": [
+            "cloc",
+            "--processes=8",
+            "--quiet",
+            "--include-lang=C,C/C++ Header",
+            "."
+          ],
+          "stdin": null,
+          "median": 21.192009208,
+          "mean": 21.192009208,
+          "stddev": null,
+          "min": 21.192009208,
+          "max": 21.192009208,
+          "n": 1,
+          "peak_rss_bytes": 401047552.0,
+          "rc": 0,
+          "out_bytes": 719,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "Repo (3k files) \u2014 default count",
+      "cwd": "bench/corpora/repo",
+      "parity_mode": "nonempty",
+      "cells": {
+        "xloc (zero-cache)": {
+          "argv": [
+            "xloc",
+            "--no-cache",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.005085834,
+          "mean": 0.005209355666666667,
+          "stddev": 0.0002970076763434783,
+          "min": 0.004911834,
+          "max": 0.006028917,
+          "n": 15,
+          "peak_rss_bytes": 16777216.0,
+          "rc": 0,
+          "out_bytes": 1347,
+          "matches_ref": true
+        },
+        "xloc (snap)": {
+          "argv": [
+            "xloc",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.007945958000000001,
+          "mean": 0.0079514444,
+          "stddev": 6.313698762079623e-05,
+          "min": 0.007847542,
+          "max": 0.008033875000000001,
+          "n": 15,
+          "peak_rss_bytes": 16809984.0,
+          "rc": 0,
+          "out_bytes": 1347,
+          "matches_ref": true
+        },
+        "tokei": {
+          "argv": [
+            "tokei",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.0291655,
+          "mean": 0.0291414528,
+          "stddev": 0.00041618902772026876,
+          "min": 0.028608417,
+          "max": 0.029984916,
+          "n": 15,
+          "peak_rss_bytes": 13811712.0,
+          "rc": 0,
+          "out_bytes": 3733,
+          "matches_ref": true
+        },
+        "scc": {
+          "argv": [
+            "scc",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.024412417000000002,
+          "mean": 0.02437935013333333,
+          "stddev": 0.00017717591992861902,
+          "min": 0.024057167,
+          "max": 0.024680875,
+          "n": 15,
+          "peak_rss_bytes": 38895616.0,
+          "rc": 0,
+          "out_bytes": 2977,
+          "matches_ref": true
+        },
+        "cloc": {
+          "argv": [
+            "cloc",
+            "--processes=8",
+            "--quiet",
+            "."
+          ],
+          "stdin": null,
+          "median": 1.213720709,
+          "mean": 1.2131393251999998,
+          "stddev": 0.004032180959640695,
+          "min": 1.206888916,
+          "max": 1.217233917,
+          "n": 5,
+          "peak_rss_bytes": 34258944.0,
+          "rc": 0,
+          "out_bytes": 1757,
+          "matches_ref": true
+        }
+      }
+    }
+  ]
+}
