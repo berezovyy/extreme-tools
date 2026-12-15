@@ -1,0 +1,477 @@
+{
+  "suite": "xyq",
+  "date": "2026-12-15T15:09:03",
+  "machine": "Apple M5 Pro",
+  "os": "macOS 26.6.2 (APFS)",
+  "versions": {
+    "xyq": "xyq 0.1.0",
+    "yq": "yq (https://github.com/mikefarah/yq/) version v4",
+    "dasel": "3.12.0"
+  },
+  "rows": [
+    {
+      "scenario": "844 KB K8s YAML \u2014 extract `.kind` (all docs)",
+      "cwd": "bench/corpora/yq",
+      "parity_mode": "yq_docs",
+      "cells": {
+        "xyq": {
+          "argv": [
+            "xyq",
+            "-r",
+            ".kind",
+            "bench/corpora/yq/k8s_2mb.yaml"
+          ],
+          "stdin": null,
+          "median": 0.0016934580000000001,
+          "mean": 0.0017142666,
+          "stddev": 7.628979607185823e-05,
+          "min": 0.001632084,
+          "max": 0.0018602080000000001,
+          "n": 15,
+          "peak_rss_bytes": 2768896.0,
+          "rc": 0,
+          "out_bytes": 54396,
+          "matches_ref": true
+        },
+        "yq": {
+          "argv": [
+            "yq",
+            "-r",
+            ".kind",
+            "bench/corpora/yq/k8s_2mb.yaml"
+          ],
+          "stdin": null,
+          "median": 0.058974666,
+          "mean": 0.059404691533333345,
+          "stddev": 0.001267963593650401,
+          "min": 0.05822675,
+          "max": 0.062673666,
+          "n": 15,
+          "peak_rss_bytes": 22921216.0,
+          "rc": 0,
+          "out_bytes": 54396,
+          "matches_ref": true
+        },
+        "dasel": {
+          "argv": [
+            "dasel",
+            "-i",
+            "yaml",
+            "kind"
+          ],
+          "stdin": "bench/corpora/yq/k8s_2mb.yaml",
+          "median": 0.062976292,
+          "mean": 0.06293192206666666,
+          "stddev": 0.0008483016255141348,
+          "min": 0.061836042,
+          "max": 0.065145958,
+          "n": 15,
+          "peak_rss_bytes": 72761344.0,
+          "rc": 0,
+          "out_bytes": 54396,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "844 KB K8s YAML \u2014 filter `Deployment` names",
+      "cwd": "bench/corpora/yq",
+      "parity_mode": "yq_docs",
+      "cells": {
+        "xyq": {
+          "argv": [
+            "xyq",
+            "-r",
+            "select(.kind == \"Deployment\") | .metadata.name",
+            "bench/corpora/yq/k8s_2mb.yaml"
+          ],
+          "stdin": null,
+          "median": 0.001816583,
+          "mean": 0.0018480693333333333,
+          "stddev": 6.987313405396822e-05,
+          "min": 0.0017690420000000002,
+          "max": 0.001992333,
+          "n": 15,
+          "peak_rss_bytes": 2736128.0,
+          "rc": 0,
+          "out_bytes": 22396,
+          "matches_ref": true
+        },
+        "yq": {
+          "argv": [
+            "yq",
+            "-r",
+            "select(.kind == \"Deployment\") | .metadata.name",
+            "bench/corpora/yq/k8s_2mb.yaml"
+          ],
+          "stdin": null,
+          "median": 0.056158042000000005,
+          "mean": 0.05607365560000001,
+          "stddev": 0.000439218698257128,
+          "min": 0.05485525,
+          "max": 0.056710625,
+          "n": 15,
+          "peak_rss_bytes": 22872064.0,
+          "rc": 0,
+          "out_bytes": 22396,
+          "matches_ref": true
+        },
+        "dasel": {
+          "argv": [
+            "dasel",
+            "-i",
+            "yaml",
+            "if (kind == \"Deployment\") { metadata.name }"
+          ],
+          "stdin": "bench/corpora/yq/k8s_2mb.yaml",
+          "median": 0.068544375,
+          "mean": 0.0684949252,
+          "stddev": 0.000880396744843988,
+          "min": 0.066793542,
+          "max": 0.069884292,
+          "n": 15,
+          "peak_rss_bytes": 75595776.0,
+          "rc": 0,
+          "out_bytes": 43996,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "844 KB K8s YAML \u2014 convert YAML \u2192 JSON",
+      "cwd": "bench/corpora/yq",
+      "parity_mode": "json_stream",
+      "cells": {
+        "xyq": {
+          "argv": [
+            "xyq",
+            "-o",
+            "json",
+            ".",
+            "bench/corpora/yq/k8s_2mb.yaml"
+          ],
+          "stdin": null,
+          "median": 0.0019760000000000003,
+          "mean": 0.0019897553333333333,
+          "stddev": 6.513715382907349e-05,
+          "min": 0.001908708,
+          "max": 0.002126708,
+          "n": 15,
+          "peak_rss_bytes": 4096000.0,
+          "rc": 0,
+          "out_bytes": 1267740,
+          "matches_ref": true
+        },
+        "yq": {
+          "argv": [
+            "yq",
+            "-o",
+            "json",
+            ".",
+            "bench/corpora/yq/k8s_2mb.yaml"
+          ],
+          "stdin": null,
+          "median": 0.084613958,
+          "mean": 0.08453112493333334,
+          "stddev": 0.0009346916489757076,
+          "min": 0.082908542,
+          "max": 0.08706029200000001,
+          "n": 15,
+          "peak_rss_bytes": 23445504.0,
+          "rc": 0,
+          "out_bytes": 1267740,
+          "matches_ref": true
+        },
+        "dasel": {
+          "argv": [
+            "dasel",
+            "-i",
+            "yaml",
+            "-o",
+            "json"
+          ],
+          "stdin": "bench/corpora/yq/k8s_2mb.yaml",
+          "median": 0.075017584,
+          "mean": 0.0753983748,
+          "stddev": 0.0011185443377116262,
+          "min": 0.07390129100000001,
+          "max": 0.077500333,
+          "n": 15,
+          "peak_rss_bytes": 80560128.0,
+          "rc": 0,
+          "out_bytes": 1559739,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "8.4 MB K8s YAML \u2014 filter `Deployment` names",
+      "cwd": "bench/corpora/yq",
+      "parity_mode": "yq_docs",
+      "cells": {
+        "xyq": {
+          "argv": [
+            "xyq",
+            "-r",
+            "select(.kind == \"Deployment\") | .metadata.name",
+            "bench/corpora/yq/k8s_20mb.yaml"
+          ],
+          "stdin": null,
+          "median": 0.002696875,
+          "mean": 0.0027065803333333333,
+          "stddev": 8.229288401423874e-05,
+          "min": 0.002547708,
+          "max": 0.002900333,
+          "n": 15,
+          "peak_rss_bytes": 3899392.0,
+          "rc": 0,
+          "out_bytes": 223996,
+          "matches_ref": true
+        },
+        "yq": {
+          "argv": [
+            "yq",
+            "-r",
+            "select(.kind == \"Deployment\") | .metadata.name",
+            "bench/corpora/yq/k8s_20mb.yaml"
+          ],
+          "stdin": null,
+          "median": 0.5137445,
+          "mean": 0.5135999524285715,
+          "stddev": 0.0012345085866613426,
+          "min": 0.5112684590000001,
+          "max": 0.515279209,
+          "n": 7,
+          "peak_rss_bytes": 23740416.0,
+          "rc": 0,
+          "out_bytes": 223996,
+          "matches_ref": true
+        },
+        "dasel": {
+          "argv": [
+            "dasel",
+            "-i",
+            "yaml",
+            "if (kind == \"Deployment\") { metadata.name }"
+          ],
+          "stdin": "bench/corpora/yq/k8s_20mb.yaml",
+          "median": 0.6103842290000001,
+          "mean": 0.6093446250000001,
+          "stddev": 0.006936462264787606,
+          "min": 0.601154833,
+          "max": 0.6180008330000001,
+          "n": 6,
+          "peak_rss_bytes": 654761984.0,
+          "rc": 0,
+          "out_bytes": 439996,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "3.7 MB config YAML \u2014 `.services[].ports[]`",
+      "cwd": "bench/corpora/yq",
+      "parity_mode": "yq_ports",
+      "cells": {
+        "xyq": {
+          "argv": [
+            "xyq",
+            ".services[].ports[]",
+            "bench/corpora/yq/config_10mb.yaml"
+          ],
+          "stdin": null,
+          "median": 0.002038125,
+          "mean": 0.002030744533333334,
+          "stddev": 8.21616309181105e-05,
+          "min": 0.001823083,
+          "max": 0.0021845000000000002,
+          "n": 15,
+          "peak_rss_bytes": 6029312.0,
+          "rc": 0,
+          "out_bytes": 320000,
+          "matches_ref": true
+        },
+        "yq": {
+          "argv": [
+            "yq",
+            ".services[].ports[]",
+            "bench/corpora/yq/config_10mb.yaml"
+          ],
+          "stdin": null,
+          "median": 0.35171275,
+          "mean": 0.35258562881818184,
+          "stddev": 0.00271826736698305,
+          "min": 0.34833920900000004,
+          "max": 0.356273459,
+          "n": 11,
+          "peak_rss_bytes": 456835072.0,
+          "rc": 0,
+          "out_bytes": 320000,
+          "matches_ref": true
+        },
+        "dasel": {
+          "argv": [
+            "dasel",
+            "-i",
+            "yaml",
+            "services.map($this.ports)"
+          ],
+          "stdin": "bench/corpora/yq/config_10mb.yaml",
+          "median": 0.24203041600000003,
+          "mean": 0.24172495546666667,
+          "stddev": 0.001820058585897047,
+          "min": 0.238201666,
+          "max": 0.2454415,
+          "n": 15,
+          "peak_rss_bytes": 278249472.0,
+          "rc": 0,
+          "out_bytes": 576000,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "57 KB TOML \u2014 `.packages[].name` \u2192 JSON",
+      "cwd": "bench/corpora/yq",
+      "parity_mode": "json_names_list",
+      "cells": {
+        "xyq": {
+          "argv": [
+            "xyq",
+            "-p",
+            "toml",
+            "-o",
+            "json",
+            ".packages[].name",
+            "bench/corpora/yq/cargo_200kb.toml"
+          ],
+          "stdin": null,
+          "median": 0.0012652920000000001,
+          "mean": 0.0012767000666666667,
+          "stddev": 5.1185925154516945e-05,
+          "min": 0.0012188750000000001,
+          "max": 0.0013748340000000001,
+          "n": 15,
+          "peak_rss_bytes": 1851392.0,
+          "rc": 0,
+          "out_bytes": 7000,
+          "matches_ref": true
+        },
+        "yq": {
+          "argv": [
+            "yq",
+            "-p",
+            "toml",
+            "-o",
+            "json",
+            ".packages[].name",
+            "bench/corpora/yq/cargo_200kb.toml"
+          ],
+          "stdin": null,
+          "median": 0.501816791,
+          "mean": 0.5013801011428571,
+          "stddev": 0.002063381877800883,
+          "min": 0.49861029100000004,
+          "max": 0.503899542,
+          "n": 7,
+          "peak_rss_bytes": 34570240.0,
+          "rc": 0,
+          "out_bytes": 7000,
+          "matches_ref": true
+        },
+        "dasel": {
+          "argv": [
+            "dasel",
+            "-i",
+            "toml",
+            "-o",
+            "json",
+            "packages.map($this.name)"
+          ],
+          "stdin": "bench/corpora/yq/cargo_200kb.toml",
+          "median": 0.0052450000000000005,
+          "mean": 0.0053037916,
+          "stddev": 0.00015823709598519742,
+          "min": 0.005135458000000001,
+          "max": 0.005633750000000001,
+          "n": 15,
+          "peak_rss_bytes": 14286848.0,
+          "rc": 0,
+          "out_bytes": 9503,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "176 KB JSON \u2014 convert JSON \u2192 YAML",
+      "cwd": "bench/corpora/jq",
+      "parity_mode": "yq_docs",
+      "cells": {
+        "xyq": {
+          "argv": [
+            "xyq",
+            "-p",
+            "json",
+            "-o",
+            "yaml",
+            ".",
+            "bench/corpora/jq/entries_5k.json"
+          ],
+          "stdin": null,
+          "median": 0.0014985,
+          "mean": 0.0015288111333333332,
+          "stddev": 6.326382808735706e-05,
+          "min": 0.001469292,
+          "max": 0.001654167,
+          "n": 15,
+          "peak_rss_bytes": 2113536.0,
+          "rc": 0,
+          "out_bytes": 146298,
+          "matches_ref": true
+        },
+        "yq": {
+          "argv": [
+            "yq",
+            "-p",
+            "json",
+            "-o",
+            "yaml",
+            ".",
+            "bench/corpora/jq/entries_5k.json"
+          ],
+          "stdin": null,
+          "median": 0.018684458,
+          "mean": 0.018655019399999997,
+          "stddev": 0.0002543969382348325,
+          "min": 0.018340042,
+          "max": 0.019208708,
+          "n": 15,
+          "peak_rss_bytes": 60178432.0,
+          "rc": 0,
+          "out_bytes": 146298,
+          "matches_ref": true
+        },
+        "dasel": {
+          "argv": [
+            "dasel",
+            "-i",
+            "json",
+            "-o",
+            "yaml"
+          ],
+          "stdin": "bench/corpora/jq/entries_5k.json",
+          "median": 0.020161542,
+          "mean": 0.020391552866666666,
+          "stddev": 0.0010665069212722885,
+          "min": 0.019309125,
+          "max": 0.024117208,
+          "n": 15,
+          "peak_rss_bytes": 51183616.0,
+          "rc": 0,
+          "out_bytes": 146298,
+          "matches_ref": true
+        }
+      }
+    }
+  ]
+}

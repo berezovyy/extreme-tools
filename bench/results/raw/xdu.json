@@ -1,0 +1,798 @@
+{
+  "suite": "xdu",
+  "date": "2026-12-15T14:53:41",
+  "machine": "Apple M5 Pro",
+  "os": "macOS 26.6.2 (APFS)",
+  "versions": {
+    "xdu (zero-cache)": "xdu 0.1.0",
+    "xdu (snap)": "xdu 0.1.0",
+    "dua": "dua 3.1.1",
+    "dust": "Dust 1.2.8",
+    "gdu-go": "Version: v6.0.0",
+    "bdu": "bdu 0.1.1",
+    "du": "macOS BSD"
+  },
+  "rows": [
+    {
+      "scenario": "Linux (97k files) \u2014 allocated summary",
+      "cwd": "bench/corpora/linux",
+      "parity_mode": "du_alloc_kib",
+      "cells": {
+        "xdu (zero-cache)": {
+          "argv": [
+            "xdu",
+            "--no-cache",
+            "--no-tui",
+            "--json",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.040357459000000005,
+          "mean": 0.0405748668,
+          "stddev": 0.0008818830975029029,
+          "min": 0.039698292,
+          "max": 0.043564875,
+          "n": 15,
+          "peak_rss_bytes": 7864320.0,
+          "rc": 0,
+          "out_bytes": 3221,
+          "matches_ref": true
+        },
+        "xdu (snap)": {
+          "argv": [
+            "xdu",
+            "--no-tui",
+            "--json",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.009972083000000001,
+          "mean": 0.009548266400000002,
+          "stddev": 0.0007467572497631349,
+          "min": 0.008547292,
+          "max": 0.010253875,
+          "n": 5,
+          "peak_rss_bytes": 16809984.0,
+          "rc": 0,
+          "out_bytes": 3222,
+          "matches_ref": true
+        },
+        "dua": {
+          "argv": [
+            "dua",
+            "aggregate",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.069787125,
+          "mean": 0.06999356686666666,
+          "stddev": 0.0009803264774756616,
+          "min": 0.069073667,
+          "max": 0.07320441700000001,
+          "n": 15,
+          "peak_rss_bytes": 10190848.0,
+          "rc": 0,
+          "out_bytes": 832,
+          "matches_ref": true
+        },
+        "dust": {
+          "argv": [
+            "dust",
+            "-d",
+            "0",
+            "-p",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.10822675000000001,
+          "mean": 0.10840346099999999,
+          "stddev": 0.0005096819540119386,
+          "min": 0.107627833,
+          "max": 0.10975925,
+          "n": 15,
+          "peak_rss_bytes": 34177024.0,
+          "rc": 0,
+          "out_bytes": 213,
+          "matches_ref": true
+        },
+        "gdu-go": {
+          "argv": [
+            "gdu-go",
+            "-np",
+            "-s",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.076855083,
+          "mean": 0.07698809980000001,
+          "stddev": 0.0009029127202626106,
+          "min": 0.076201167,
+          "max": 0.079846208,
+          "n": 15,
+          "peak_rss_bytes": 36798464.0,
+          "rc": 0,
+          "out_bytes": 16,
+          "matches_ref": true
+        },
+        "bdu": {
+          "argv": [
+            "bdu",
+            "--no-tui",
+            "--json",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.06610787500000001,
+          "mean": 0.06606537486666667,
+          "stddev": 0.00016910332000705778,
+          "min": 0.065842917,
+          "max": 0.06628150000000001,
+          "n": 15,
+          "peak_rss_bytes": 7569408.0,
+          "rc": 0,
+          "out_bytes": 11401,
+          "matches_ref": true
+        },
+        "du": {
+          "argv": [
+            "du",
+            "-sk",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.178416709,
+          "mean": 0.17866961939999998,
+          "stddev": 0.0008982261965015769,
+          "min": 0.177470167,
+          "max": 0.18067687500000001,
+          "n": 15,
+          "peak_rss_bytes": 1900544.0,
+          "rc": 0,
+          "out_bytes": 10,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "Linux (97k files) \u2014 apparent size summary",
+      "cwd": "bench/corpora/linux",
+      "parity_mode": "du_apparent",
+      "cells": {
+        "du": {
+          "skipped": true
+        },
+        "xdu (zero-cache)": {
+          "argv": [
+            "xdu",
+            "--no-cache",
+            "--no-tui",
+            "-a",
+            "--json",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.040409958,
+          "mean": 0.0406702556,
+          "stddev": 0.000939605760977353,
+          "min": 0.039833,
+          "max": 0.043349291000000005,
+          "n": 15,
+          "peak_rss_bytes": 7864320.0,
+          "rc": 0,
+          "out_bytes": 3219,
+          "matches_ref": true
+        },
+        "xdu (snap)": {
+          "argv": [
+            "xdu",
+            "--no-tui",
+            "-a",
+            "--json",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.010068125,
+          "mean": 0.009941135933333334,
+          "stddev": 0.000548541530512955,
+          "min": 0.008635875000000001,
+          "max": 0.010684583000000001,
+          "n": 15,
+          "peak_rss_bytes": 16809984.0,
+          "rc": 0,
+          "out_bytes": 3218,
+          "matches_ref": true
+        },
+        "dua": {
+          "argv": [
+            "dua",
+            "-A",
+            "aggregate",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.06950508300000001,
+          "mean": 0.06951571933333335,
+          "stddev": 0.0003447783240801608,
+          "min": 0.068771791,
+          "max": 0.07002116600000001,
+          "n": 15,
+          "peak_rss_bytes": 10207232.0,
+          "rc": 0,
+          "out_bytes": 832,
+          "matches_ref": true
+        },
+        "dust": {
+          "argv": [
+            "dust",
+            "-d",
+            "0",
+            "-s",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.10714512500000001,
+          "mean": 0.10707162779999999,
+          "stddev": 0.0004236143396212462,
+          "min": 0.106497042,
+          "max": 0.10806820800000001,
+          "n": 15,
+          "peak_rss_bytes": 29917184.0,
+          "rc": 0,
+          "out_bytes": 213,
+          "matches_ref": true
+        },
+        "gdu-go": {
+          "argv": [
+            "gdu-go",
+            "-np",
+            "-s",
+            "-a",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.076522166,
+          "mean": 0.07658687233333333,
+          "stddev": 0.0009122310606950461,
+          "min": 0.075387334,
+          "max": 0.079113083,
+          "n": 15,
+          "peak_rss_bytes": 36225024.0,
+          "rc": 0,
+          "out_bytes": 16,
+          "matches_ref": true
+        },
+        "bdu": {
+          "argv": [
+            "bdu",
+            "--no-tui",
+            "-a",
+            "--json",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.066133541,
+          "mean": 0.0660784084,
+          "stddev": 0.00024597057271604064,
+          "min": 0.065683583,
+          "max": 0.066484,
+          "n": 15,
+          "peak_rss_bytes": 7618560.0,
+          "rc": 0,
+          "out_bytes": 11385,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "Linux (97k files) \u2014 directory tree depth 2",
+      "cwd": "bench/corpora/linux",
+      "parity_mode": "nonempty",
+      "cells": {
+        "dua": {
+          "skipped": true
+        },
+        "xdu (zero-cache)": {
+          "argv": [
+            "xdu",
+            "--no-cache",
+            "--no-tui",
+            "--tree",
+            "-d",
+            "2",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.041161666,
+          "mean": 0.04135677766666667,
+          "stddev": 0.0008007021274260014,
+          "min": 0.040714083000000005,
+          "max": 0.044091000000000005,
+          "n": 15,
+          "peak_rss_bytes": 8732672.0,
+          "rc": 0,
+          "out_bytes": 95645,
+          "matches_ref": true
+        },
+        "xdu (snap)": {
+          "argv": [
+            "xdu",
+            "--no-tui",
+            "--tree",
+            "-d",
+            "2",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.011019167,
+          "mean": 0.010814761066666668,
+          "stddev": 0.00042032814476268185,
+          "min": 0.010004333,
+          "max": 0.011401541000000001,
+          "n": 15,
+          "peak_rss_bytes": 17678336.0,
+          "rc": 0,
+          "out_bytes": 95644,
+          "matches_ref": true
+        },
+        "dust": {
+          "argv": [
+            "dust",
+            "-d",
+            "2",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.115013375,
+          "mean": 0.11493157213333333,
+          "stddev": 0.0005295083466005945,
+          "min": 0.11383108300000001,
+          "max": 0.11595820800000001,
+          "n": 15,
+          "peak_rss_bytes": 34766848.0,
+          "rc": 0,
+          "out_bytes": 181297,
+          "matches_ref": true
+        },
+        "gdu-go": {
+          "argv": [
+            "gdu-go",
+            "-np",
+            "--depth",
+            "2",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.077428833,
+          "mean": 0.07730853060000001,
+          "stddev": 0.00042440973884961695,
+          "min": 0.07649858300000001,
+          "max": 0.07794075,
+          "n": 15,
+          "peak_rss_bytes": 52936704.0,
+          "rc": 0,
+          "out_bytes": 151369,
+          "matches_ref": true
+        },
+        "bdu": {
+          "argv": [
+            "bdu",
+            "--no-tui",
+            "--tree",
+            "-d",
+            "2",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.068238792,
+          "mean": 0.0682869,
+          "stddev": 0.0002455282348110461,
+          "min": 0.067901583,
+          "max": 0.068903083,
+          "n": 15,
+          "peak_rss_bytes": 29376512.0,
+          "rc": 0,
+          "out_bytes": 95641,
+          "matches_ref": true
+        },
+        "du": {
+          "argv": [
+            "du",
+            "-d",
+            "2",
+            "-k",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.180123042,
+          "mean": 0.18035249180000001,
+          "stddev": 0.0008407348227208526,
+          "min": 0.179576292,
+          "max": 0.18276508400000002,
+          "n": 15,
+          "peak_rss_bytes": 1900544.0,
+          "rc": 0,
+          "out_bytes": 12938,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "Linux (97k files) \u2014 single-threaded `-j 1`",
+      "cwd": "bench/corpora/linux",
+      "parity_mode": "du_alloc_kib",
+      "cells": {
+        "dua": {
+          "skipped": true
+        },
+        "dust": {
+          "skipped": true
+        },
+        "gdu-go": {
+          "skipped": true
+        },
+        "xdu (zero-cache)": {
+          "argv": [
+            "xdu",
+            "--no-cache",
+            "--no-tui",
+            "-j",
+            "1",
+            "--json",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.152680334,
+          "mean": 0.15271340286666665,
+          "stddev": 0.00032577850596661326,
+          "min": 0.152310167,
+          "max": 0.153447292,
+          "n": 15,
+          "peak_rss_bytes": 4014080.0,
+          "rc": 0,
+          "out_bytes": 3221,
+          "matches_ref": true
+        },
+        "xdu (snap)": {
+          "argv": [
+            "xdu",
+            "--no-tui",
+            "-j",
+            "1",
+            "--json",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.010247541,
+          "mean": 0.010178577733333334,
+          "stddev": 0.000301254466268603,
+          "min": 0.009179208000000001,
+          "max": 0.010461667000000001,
+          "n": 15,
+          "peak_rss_bytes": 16826368.0,
+          "rc": 0,
+          "out_bytes": 3219,
+          "matches_ref": true
+        },
+        "bdu": {
+          "argv": [
+            "bdu",
+            "--no-tui",
+            "-j",
+            "1",
+            "--json",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.153233958,
+          "mean": 0.15348012486666668,
+          "stddev": 0.001545017148267473,
+          "min": 0.15119158300000002,
+          "max": 0.158341417,
+          "n": 15,
+          "peak_rss_bytes": 3997696.0,
+          "rc": 0,
+          "out_bytes": 11402,
+          "matches_ref": true
+        },
+        "du": {
+          "argv": [
+            "du",
+            "-sk",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.177743708,
+          "mean": 0.17772722233333335,
+          "stddev": 0.0004753781259382075,
+          "min": 0.17657408300000002,
+          "max": 0.178588459,
+          "n": 15,
+          "peak_rss_bytes": 1900544.0,
+          "rc": 0,
+          "out_bytes": 10,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "Repo (3k files) \u2014 allocated summary",
+      "cwd": "bench/corpora/repo",
+      "parity_mode": "du_alloc_kib",
+      "cells": {
+        "xdu (zero-cache)": {
+          "argv": [
+            "xdu",
+            "--no-cache",
+            "--no-tui",
+            "--json",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.002468375,
+          "mean": 0.0024688612,
+          "stddev": 6.830310782952291e-05,
+          "min": 0.002369083,
+          "max": 0.0026403330000000003,
+          "n": 15,
+          "peak_rss_bytes": 2736128.0,
+          "rc": 0,
+          "out_bytes": 1917,
+          "matches_ref": true
+        },
+        "xdu (snap)": {
+          "argv": [
+            "xdu",
+            "--no-tui",
+            "--json",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.0024703750000000003,
+          "mean": 0.0024734304666666675,
+          "stddev": 5.463214743284226e-05,
+          "min": 0.0023945000000000004,
+          "max": 0.0026133330000000002,
+          "n": 15,
+          "peak_rss_bytes": 2801664.0,
+          "rc": 0,
+          "out_bytes": 1917,
+          "matches_ref": true
+        },
+        "dua": {
+          "argv": [
+            "dua",
+            "aggregate",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.005692666000000001,
+          "mean": 0.005693544333333333,
+          "stddev": 0.00011385974831887736,
+          "min": 0.005501167,
+          "max": 0.005958916000000001,
+          "n": 15,
+          "peak_rss_bytes": 8880128.0,
+          "rc": 0,
+          "out_bytes": 718,
+          "matches_ref": true
+        },
+        "dust": {
+          "argv": [
+            "dust",
+            "-d",
+            "0",
+            "-p",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.006471,
+          "mean": 0.006567183200000002,
+          "stddev": 0.00023436280479790912,
+          "min": 0.00634025,
+          "max": 0.006990208,
+          "n": 15,
+          "peak_rss_bytes": 10354688.0,
+          "rc": 0,
+          "out_bytes": 215,
+          "matches_ref": true
+        },
+        "gdu-go": {
+          "argv": [
+            "gdu-go",
+            "-np",
+            "-s",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.009280625,
+          "mean": 0.009280374933333335,
+          "stddev": 0.00022684785640268942,
+          "min": 0.008862875000000001,
+          "max": 0.009579708000000001,
+          "n": 15,
+          "peak_rss_bytes": 27033600.0,
+          "rc": 0,
+          "out_bytes": 15,
+          "matches_ref": true
+        },
+        "bdu": {
+          "argv": [
+            "bdu",
+            "--no-tui",
+            "--json",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.004908583,
+          "mean": 0.0048889834000000005,
+          "stddev": 0.0001678069059990424,
+          "min": 0.004541583,
+          "max": 0.005234208000000001,
+          "n": 15,
+          "peak_rss_bytes": 5193728.0,
+          "rc": 0,
+          "out_bytes": 10472,
+          "matches_ref": true
+        },
+        "du": {
+          "argv": [
+            "du",
+            "-sk",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.005612041000000001,
+          "mean": 0.005646222199999999,
+          "stddev": 0.00011885938477353342,
+          "min": 0.00552975,
+          "max": 0.0060202910000000005,
+          "n": 15,
+          "peak_rss_bytes": 1490944.0,
+          "rc": 0,
+          "out_bytes": 8,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "Monorepo (500k files, 8.9 GB) \u2014 allocated summary",
+      "cwd": "bench/corpora/chromium-500k",
+      "parity_mode": "du_alloc_kib",
+      "cells": {
+        "xdu (zero-cache)": {
+          "argv": [
+            "xdu",
+            "--no-cache",
+            "--no-tui",
+            "--json",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.5616347500000001,
+          "mean": 0.5618365416000001,
+          "stddev": 0.0019061213942173998,
+          "min": 0.559218334,
+          "max": 0.5640465,
+          "n": 5,
+          "peak_rss_bytes": 9273344.0,
+          "rc": 0,
+          "out_bytes": 1015,
+          "matches_ref": true
+        },
+        "xdu (snap)": {
+          "argv": [
+            "xdu",
+            "--no-tui",
+            "--json",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.013318375,
+          "mean": 0.0133741834,
+          "stddev": 0.00017348455590138263,
+          "min": 0.013228958,
+          "max": 0.013659917,
+          "n": 5,
+          "peak_rss_bytes": 46202880.0,
+          "rc": 0,
+          "out_bytes": 1014,
+          "matches_ref": true
+        },
+        "dua": {
+          "argv": [
+            "dua",
+            "aggregate",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.6382032910000001,
+          "mean": 0.635624333,
+          "stddev": 0.004141956385350556,
+          "min": 0.630506542,
+          "max": 0.6390489580000001,
+          "n": 5,
+          "peak_rss_bytes": 14123008.0,
+          "rc": 0,
+          "out_bytes": 112,
+          "matches_ref": true
+        },
+        "dust": {
+          "argv": [
+            "dust",
+            "-d",
+            "0",
+            "-p",
+            "."
+          ],
+          "stdin": null,
+          "median": 1.435054959,
+          "mean": 1.4490159332,
+          "stddev": 0.04928251419432752,
+          "min": 1.392377833,
+          "max": 1.520689167,
+          "n": 5,
+          "peak_rss_bytes": 142524416.0,
+          "rc": 0,
+          "out_bytes": 213,
+          "matches_ref": true
+        },
+        "gdu-go": {
+          "argv": [
+            "gdu-go",
+            "-np",
+            "-s",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.6057338750000001,
+          "mean": 0.607273508,
+          "stddev": 0.003133258788177939,
+          "min": 0.604295208,
+          "max": 0.611977208,
+          "n": 5,
+          "peak_rss_bytes": 39469056.0,
+          "rc": 0,
+          "out_bytes": 24,
+          "matches_ref": true
+        },
+        "bdu": {
+          "argv": [
+            "bdu",
+            "--no-tui",
+            "--json",
+            "."
+          ],
+          "stdin": null,
+          "median": 0.589201292,
+          "mean": 0.5898393958333333,
+          "stddev": 0.003416016138908311,
+          "min": 0.586016041,
+          "max": 0.595941917,
+          "n": 6,
+          "peak_rss_bytes": 13680640.0,
+          "rc": 0,
+          "out_bytes": 11575,
+          "matches_ref": true
+        },
+        "du": {
+          "argv": [
+            "du",
+            "-sk",
+            "."
+          ],
+          "stdin": null,
+          "median": 1.1807845000000001,
+          "mean": 1.1817258583999999,
+          "stddev": 0.0019272360469443626,
+          "min": 1.180088375,
+          "max": 1.183949583,
+          "n": 5,
+          "peak_rss_bytes": 1900544.0,
+          "rc": 0,
+          "out_bytes": 10,
+          "matches_ref": true
+        }
+      }
+    }
+  ]
+}

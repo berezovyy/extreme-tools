@@ -1,0 +1,638 @@
+{
+ "date": "2026-12-15T14:09:22",
+ "env": "Apple M5 Pro, Linux x86_64 container under Rosetta",
+ "disk": "disk",
+ "arch": "x86_64",
+ "ncpu": 15,
+ "xgrep_version": "0.1.0",
+ "rawgrep_version": "0.3.1",
+ "rg_version": "14.1.1",
+ "rows": [
+  {
+   "scenario": "Linux (97k files) — `TODO`",
+   "cells": {
+    "xgrep": {
+     "argv": [
+      "xgrep",
+      "--no-ignore",
+      "-n",
+      "TODO"
+     ],
+     "result": 6406,
+     "median": 0.131466299,
+     "mean": 0.13021715633333333,
+     "stddev": 0.004050391456728557,
+     "min": 0.12189781200000001,
+     "max": 0.13695163100000002,
+     "n": 15,
+     "matches_rg": true
+    },
+    "rawgrep --no-cache": {
+     "argv": [
+      "rawgrep",
+      "--no-cache",
+      "--no-binary-cache",
+      "--color",
+      "never",
+      "--no-ignore",
+      "--reserved-tool-dirs",
+      "-n",
+      "TODO"
+     ],
+     "result": 6406,
+     "median": 0.341312757,
+     "mean": 0.34024639060000006,
+     "stddev": 0.003788048931892275,
+     "min": 0.33394512000000004,
+     "max": 0.343786816,
+     "n": 5,
+     "matches_rg": true
+    },
+    "xgrep --fast": {
+     "argv": [
+      "xgrep",
+      "--fast",
+      "--no-ignore",
+      "-n",
+      "TODO"
+     ],
+     "result": 6406,
+     "median": 0.054076481,
+     "mean": 0.0540137884,
+     "stddev": 0.005213367717439151,
+     "min": 0.043006649,
+     "max": 0.065756983,
+     "n": 15,
+     "matches_rg": true
+    },
+    "rawgrep": {
+     "argv": [
+      "rawgrep",
+      "--color",
+      "never",
+      "--no-ignore",
+      "--reserved-tool-dirs",
+      "-n",
+      "TODO"
+     ],
+     "result": 6406,
+     "median": 0.104693769,
+     "mean": 0.10333373133333335,
+     "stddev": 0.005917906027639863,
+     "min": 0.088856236,
+     "max": 0.112200533,
+     "n": 15,
+     "matches_rg": true
+    }
+   }
+  },
+  {
+   "scenario": "Linux (97k files) — regex `[A-Z]+_SUSPEND`",
+   "cells": {
+    "xgrep": {
+     "argv": [
+      "xgrep",
+      "--no-ignore",
+      "-n",
+      "[A-Z]+_SUSPEND"
+     ],
+     "result": 5964,
+     "median": 0.13614562500000002,
+     "mean": 0.13590739253333337,
+     "stddev": 0.0071842762727961085,
+     "min": 0.124255079,
+     "max": 0.150532522,
+     "n": 15,
+     "matches_rg": true
+    },
+    "rawgrep --no-cache": {
+     "argv": [
+      "rawgrep",
+      "--no-cache",
+      "--no-binary-cache",
+      "--color",
+      "never",
+      "--no-ignore",
+      "--reserved-tool-dirs",
+      "-n",
+      "[A-Z]+_SUSPEND"
+     ],
+     "result": 5964,
+     "median": 0.23291404400000001,
+     "mean": 0.23348511493333335,
+     "stddev": 0.003708110425679646,
+     "min": 0.22751658800000002,
+     "max": 0.24097314400000003,
+     "n": 15,
+     "matches_rg": true
+    },
+    "xgrep --fast": {
+     "argv": [
+      "xgrep",
+      "--fast",
+      "--no-ignore",
+      "-n",
+      "[A-Z]+_SUSPEND"
+     ],
+     "result": 5964,
+     "median": 0.059245435000000006,
+     "mean": 0.0585244438,
+     "stddev": 0.004038620305417401,
+     "min": 0.048983151,
+     "max": 0.064486849,
+     "n": 15,
+     "matches_rg": true
+    },
+    "rawgrep": {
+     "argv": [
+      "rawgrep",
+      "--color",
+      "never",
+      "--no-ignore",
+      "--reserved-tool-dirs",
+      "-n",
+      "[A-Z]+_SUSPEND"
+     ],
+     "result": 5964,
+     "median": 0.18612561700000002,
+     "mean": 0.1875716246666667,
+     "stddev": 0.006399589971401611,
+     "min": 0.17802830700000002,
+     "max": 0.20061347300000001,
+     "n": 15,
+     "matches_rg": true
+    }
+   }
+  },
+  {
+   "scenario": "Linux (97k files) — ignore case `-i pm_resume`",
+   "cells": {
+    "xgrep": {
+     "argv": [
+      "xgrep",
+      "--no-ignore",
+      "-ni",
+      "pm_resume"
+     ],
+     "result": 723,
+     "median": 0.134628989,
+     "mean": 0.1358049528666667,
+     "stddev": 0.0044956444724494,
+     "min": 0.129816078,
+     "max": 0.144545645,
+     "n": 15,
+     "matches_rg": true
+    },
+    "rawgrep --no-cache": {
+     "argv": [
+      "rawgrep",
+      "--no-cache",
+      "--no-binary-cache",
+      "--color",
+      "never",
+      "--no-ignore",
+      "--reserved-tool-dirs",
+      "-ni",
+      "pm_resume"
+     ],
+     "result": 723,
+     "median": 0.180497618,
+     "mean": 0.18135969593333334,
+     "stddev": 0.003268149344682414,
+     "min": 0.17730905200000002,
+     "max": 0.18972206000000003,
+     "n": 15,
+     "matches_rg": true
+    },
+    "xgrep --fast": {
+     "argv": [
+      "xgrep",
+      "--fast",
+      "--no-ignore",
+      "-ni",
+      "pm_resume"
+     ],
+     "result": 723,
+     "median": 0.045817836,
+     "mean": 0.0454223836,
+     "stddev": 0.0031623744179787223,
+     "min": 0.038777827,
+     "max": 0.052300634000000006,
+     "n": 15,
+     "matches_rg": true
+    },
+    "rawgrep": {
+     "argv": [
+      "rawgrep",
+      "--color",
+      "never",
+      "--no-ignore",
+      "--reserved-tool-dirs",
+      "-ni",
+      "pm_resume"
+     ],
+     "result": 723,
+     "median": 0.235116435,
+     "mean": 0.24229134913333333,
+     "stddev": 0.024408986473377327,
+     "min": 0.228538387,
+     "max": 0.32685919300000005,
+     "n": 15,
+     "matches_rg": true
+    }
+   }
+  },
+  {
+   "scenario": "Linux (97k files) — no match",
+   "cells": {
+    "xgrep": {
+     "argv": [
+      "xgrep",
+      "--no-ignore",
+      "-n",
+      "zqxjvkwpqz"
+     ],
+     "result": 0,
+     "median": 0.12210235500000001,
+     "mean": 0.12244416873333336,
+     "stddev": 0.004632403986500892,
+     "min": 0.110131767,
+     "max": 0.12816560800000001,
+     "n": 15,
+     "matches_rg": true
+    },
+    "rawgrep --no-cache": {
+     "argv": [
+      "rawgrep",
+      "--no-cache",
+      "--no-binary-cache",
+      "--color",
+      "never",
+      "--no-ignore",
+      "--reserved-tool-dirs",
+      "-n",
+      "zqxjvkwpqz"
+     ],
+     "result": 0,
+     "median": 0.3294888575,
+     "mean": 0.3309702999285715,
+     "stddev": 0.009822294509278441,
+     "min": 0.31267200500000003,
+     "max": 0.354240769,
+     "n": 14,
+     "matches_rg": true
+    },
+    "xgrep --fast": {
+     "argv": [
+      "xgrep",
+      "--fast",
+      "--no-ignore",
+      "-n",
+      "zqxjvkwpqz"
+     ],
+     "result": 0,
+     "median": 0.034686588000000004,
+     "mean": 0.03455075646666667,
+     "stddev": 0.002281801492071838,
+     "min": 0.030233222,
+     "max": 0.038738659,
+     "n": 15,
+     "matches_rg": true
+    },
+    "rawgrep": {
+     "argv": [
+      "rawgrep",
+      "--color",
+      "never",
+      "--no-ignore",
+      "--reserved-tool-dirs",
+      "-n",
+      "zqxjvkwpqz"
+     ],
+     "result": 0,
+     "median": 0.062717669,
+     "mean": 0.06168537186666668,
+     "stddev": 0.003486360134718379,
+     "min": 0.05666812500000001,
+     "max": 0.06768208,
+     "n": 15,
+     "matches_rg": true
+    }
+   }
+  },
+  {
+   "scenario": "Chromium (486k files, 8.9 GB) — `TODO(crbug...)`",
+   "cells": {
+    "xgrep": {
+     "argv": [
+      "xgrep",
+      "--no-ignore",
+      "-n",
+      "TODO\\(crbug\\.com/[0-9]+"
+     ],
+     "result": 1669,
+     "median": 2.5813371,
+     "mean": 2.9473931130000004,
+     "stddev": 0.6394671534482669,
+     "min": 2.414758881,
+     "max": 3.822850354,
+     "n": 5,
+     "matches_rg": true
+    },
+    "rawgrep --no-cache": {
+     "argv": [
+      "rawgrep",
+      "--no-cache",
+      "--no-binary-cache",
+      "--color",
+      "never",
+      "--no-ignore",
+      "--reserved-tool-dirs",
+      "-n",
+      "TODO\\(crbug\\.com/[0-9]+"
+     ],
+     "result": 1669,
+     "median": 2.268748813,
+     "mean": 2.285282017333333,
+     "stddev": 0.0979354386358409,
+     "min": 2.196665494,
+     "max": 2.390431745,
+     "n": 3,
+     "matches_rg": true
+    },
+    "xgrep --fast": {
+     "argv": [
+      "xgrep",
+      "--fast",
+      "--no-ignore",
+      "-n",
+      "TODO\\(crbug\\.com/[0-9]+"
+     ],
+     "result": 1669,
+     "median": 0.079793125,
+     "mean": 0.08020140920000002,
+     "stddev": 0.003574009758477909,
+     "min": 0.07511430000000001,
+     "max": 0.08664730100000001,
+     "n": 15,
+     "matches_rg": true
+    },
+    "rawgrep": {
+     "argv": [
+      "rawgrep",
+      "--color",
+      "never",
+      "--no-ignore",
+      "--reserved-tool-dirs",
+      "-n",
+      "TODO\\(crbug\\.com/[0-9]+"
+     ],
+     "result": 1669,
+     "median": 0.20532137800000003,
+     "mean": 0.2059157514,
+     "stddev": 0.005435288184496118,
+     "min": 0.19904649900000002,
+     "max": 0.219171729,
+     "n": 15,
+     "matches_rg": true
+    }
+   }
+  },
+  {
+   "scenario": "Chromium (486k files) — unseen query (0 cache)",
+   "cells": {
+    "xgrep": {
+     "argv": [
+      "xgrep",
+      "--no-ignore",
+      "-n",
+      "drm_atomic_helper_commit"
+     ],
+     "result": 1405,
+     "median": 3.965896734,
+     "mean": 3.8970753833333336,
+     "stddev": 0.2116598679934073,
+     "min": 3.659569617,
+     "max": 4.065759799,
+     "n": 3,
+     "matches_rg": true
+    },
+    "rawgrep --no-cache": {
+     "argv": [
+      "rawgrep",
+      "--no-cache",
+      "--no-binary-cache",
+      "--color",
+      "never",
+      "--no-ignore",
+      "--reserved-tool-dirs",
+      "--no-cache-write",
+      "-n",
+      "drm_atomic_helper_commit"
+     ],
+     "result": 1405,
+     "median": 2.252472652,
+     "mean": 2.1977283268,
+     "stddev": 0.13780744705691067,
+     "min": 1.95178516,
+     "max": 2.269626778,
+     "n": 5,
+     "matches_rg": true
+    },
+    "xgrep --fast": {
+     "argv": [
+      "xgrep",
+      "--fast",
+      "--no-ignore",
+      "-n",
+      "drm_atomic_helper_commit"
+     ],
+     "result": 1405,
+     "median": 0.075387177,
+     "mean": 0.07670798366666666,
+     "stddev": 0.005720255009317527,
+     "min": 0.068886295,
+     "max": 0.09455431700000001,
+     "n": 15,
+     "matches_rg": true
+    },
+    "rawgrep": {
+     "argv": [
+      "rawgrep",
+      "--color",
+      "never",
+      "--no-ignore",
+      "--reserved-tool-dirs",
+      "--no-cache-write",
+      "-n",
+      "drm_atomic_helper_commit"
+     ],
+     "result": 1405,
+     "median": 2.267306427,
+     "mean": 2.2532549661999997,
+     "stddev": 0.18686317231030106,
+     "min": 2.005699054,
+     "max": 2.496854233,
+     "n": 5,
+     "matches_rg": true
+    }
+   }
+  },
+  {
+   "scenario": "1.5 GB file — `-c \"Sherlock Holmes\"`",
+   "cells": {
+    "xgrep": {
+     "argv": [
+      "xgrep",
+      "-c",
+      "Sherlock Holmes",
+      "en.sample.txt"
+     ],
+     "result": 830,
+     "median": 0.064367751,
+     "mean": 0.06599704873333334,
+     "stddev": 0.004850376359617048,
+     "min": 0.059711598000000005,
+     "max": 0.07823447800000001,
+     "n": 15,
+     "matches_rg": true
+    },
+    "rawgrep --no-cache": {
+     "argv": [
+      "rawgrep",
+      "--no-cache",
+      "--no-binary-cache",
+      "--color",
+      "never",
+      "--large",
+      "-c",
+      "Sherlock Holmes",
+      "en.sample.txt"
+     ],
+     "result": 830,
+     "median": 1.407501162,
+     "mean": 1.409931985,
+     "stddev": 0.010979119328845805,
+     "min": 1.398618573,
+     "max": 1.426305976,
+     "n": 5,
+     "matches_rg": true
+    },
+    "xgrep --fast": {
+     "argv": [
+      "xgrep",
+      "--fast",
+      "-c",
+      "Sherlock Holmes",
+      "en.sample.txt"
+     ],
+     "result": 830,
+     "median": 0.06303417700000001,
+     "mean": 0.06394820386666668,
+     "stddev": 0.0073541853841997155,
+     "min": 0.052457854000000005,
+     "max": 0.079495328,
+     "n": 15,
+     "matches_rg": true
+    },
+    "rawgrep": {
+     "argv": [
+      "rawgrep",
+      "--color",
+      "never",
+      "--large",
+      "-c",
+      "Sherlock Holmes",
+      "en.sample.txt"
+     ],
+     "result": 830,
+     "median": 1.5320954119999999,
+     "mean": 1.5294529116,
+     "stddev": 0.007913772779093732,
+     "min": 1.516519116,
+     "max": 1.537640878,
+     "n": 5,
+     "matches_rg": true
+    }
+   }
+  },
+  {
+   "scenario": "1.5 GB file — 5-way alternation `-c`",
+   "cells": {
+    "xgrep": {
+     "argv": [
+      "xgrep",
+      "-c",
+      "Sherlock Holmes|John Watson|Irene Adler|Inspector Lestrade|Professor Moriarty",
+      "en.sample.txt"
+     ],
+     "result": 1094,
+     "median": 0.10546470100000001,
+     "mean": 0.10841078286666668,
+     "stddev": 0.011489363342906986,
+     "min": 0.09488758700000001,
+     "max": 0.12818376,
+     "n": 15,
+     "matches_rg": true
+    },
+    "rawgrep --no-cache": {
+     "argv": [
+      "rawgrep",
+      "--no-cache",
+      "--no-binary-cache",
+      "--color",
+      "never",
+      "--large",
+      "-c",
+      "Sherlock Holmes|John Watson|Irene Adler|Inspector Lestrade|Professor Moriarty",
+      "en.sample.txt"
+     ],
+     "result": 1094,
+     "median": 0.5512331905000001,
+     "mean": 0.5569568811000001,
+     "stddev": 0.03733305803019066,
+     "min": 0.519724437,
+     "max": 0.6478035080000001,
+     "n": 10,
+     "matches_rg": true
+    },
+    "xgrep --fast": {
+     "argv": [
+      "xgrep",
+      "--fast",
+      "-c",
+      "Sherlock Holmes|John Watson|Irene Adler|Inspector Lestrade|Professor Moriarty",
+      "en.sample.txt"
+     ],
+     "result": 1094,
+     "median": 0.101811552,
+     "mean": 0.10384225453333334,
+     "stddev": 0.014427504362309742,
+     "min": 0.082364186,
+     "max": 0.12735041700000002,
+     "n": 15,
+     "matches_rg": true
+    },
+    "rawgrep": {
+     "argv": [
+      "rawgrep",
+      "--color",
+      "never",
+      "--large",
+      "-c",
+      "Sherlock Holmes|John Watson|Irene Adler|Inspector Lestrade|Professor Moriarty",
+      "en.sample.txt"
+     ],
+     "result": 1094,
+     "median": 0.33612878,
+     "mean": 0.41490910090909094,
+     "stddev": 0.11041842122493083,
+     "min": 0.335146447,
+     "max": 0.5869676300000001,
+     "n": 11,
+     "matches_rg": true
+    }
+   }
+  }
+ ]
+}

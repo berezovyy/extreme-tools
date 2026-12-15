@@ -1,0 +1,743 @@
+{
+ "date": "2026-12-15T14:41:08",
+ "machine": "Apple M5 Pro",
+ "os": "macOS 26.6.2 (APFS)",
+ "xgrep_version": "0.1.0",
+ "rows": [
+  {
+   "scenario": "Git repo (97k files) — `TODO`",
+   "cwd": "bench/corpora/linux",
+   "cells": {
+    "xgrep": {
+     "argv": [
+      "xgrep",
+      "-n",
+      "TODO"
+     ],
+     "result": 6406,
+     "median": 0.18185920900000002,
+     "mean": 0.1847523056666667,
+     "stddev": 0.0073930946859457084,
+     "min": 0.17979329100000002,
+     "max": 0.20312950000000002,
+     "n": 15,
+     "peak_rss_bytes": 15613952.0,
+     "matches_rg": true
+    },
+    "xgrep --fast": {
+     "argv": [
+      "xgrep",
+      "--fast",
+      "-n",
+      "TODO"
+     ],
+     "result": 6406,
+     "median": 0.023963625000000002,
+     "mean": 0.0239911056,
+     "stddev": 0.0003373088575322111,
+     "min": 0.023646542000000003,
+     "max": 0.025076667,
+     "n": 15,
+     "peak_rss_bytes": 17154048.0,
+     "matches_rg": true
+    },
+    "rg": {
+     "argv": [
+      "rg",
+      "-n",
+      "TODO"
+     ],
+     "result": 6406,
+     "median": 1.217098208,
+     "mean": 1.2087523498,
+     "stddev": 0.01809814183874357,
+     "min": 1.177344083,
+     "max": 1.220444958,
+     "n": 5,
+     "peak_rss_bytes": 12533760.0,
+     "matches_rg": true
+    },
+    "bgrep": {
+     "argv": [
+      "bgrep",
+      "-n",
+      "TODO"
+     ],
+     "result": 6406,
+     "median": 1.2160785415,
+     "mean": 1.2154717011666667,
+     "stddev": 0.001762588999438421,
+     "min": 1.212256166,
+     "max": 1.217263083,
+     "n": 6,
+     "peak_rss_bytes": 12132352.0,
+     "matches_rg": true
+    },
+    "grep (macOS)": {
+     "argv": [
+      "grep",
+      "-rnI",
+      "--exclude-dir=.git",
+      "TODO",
+      "."
+     ],
+     "result": 6406,
+     "median": 8.335752583,
+     "mean": 8.917235569666667,
+     "stddev": 1.2052416746716534,
+     "min": 8.112981334,
+     "max": 10.302972792,
+     "n": 3,
+     "peak_rss_bytes": 3096576.0,
+     "matches_rg": true
+    }
+   }
+  },
+  {
+   "scenario": "Git repo (97k files) — regex `[A-Z]+_SUSPEND`",
+   "cwd": "bench/corpora/linux",
+   "cells": {
+    "xgrep": {
+     "argv": [
+      "xgrep",
+      "-n",
+      "[A-Z]+_SUSPEND"
+     ],
+     "result": 5964,
+     "median": 0.11911025,
+     "mean": 0.11922198606666666,
+     "stddev": 0.001174805797785043,
+     "min": 0.11710495800000001,
+     "max": 0.12184995900000001,
+     "n": 15,
+     "peak_rss_bytes": 15695872.0,
+     "matches_rg": true
+    },
+    "xgrep --fast": {
+     "argv": [
+      "xgrep",
+      "--fast",
+      "-n",
+      "[A-Z]+_SUSPEND"
+     ],
+     "result": 5964,
+     "median": 0.018949708000000003,
+     "mean": 0.018957783200000005,
+     "stddev": 0.0001352915800802104,
+     "min": 0.018724750000000002,
+     "max": 0.019246708,
+     "n": 15,
+     "peak_rss_bytes": 17186816.0,
+     "matches_rg": true
+    },
+    "rg": {
+     "argv": [
+      "rg",
+      "-n",
+      "[A-Z]+_SUSPEND"
+     ],
+     "result": 5964,
+     "median": 1.20097925,
+     "mean": 1.210998851142857,
+     "stddev": 0.018301954497437087,
+     "min": 1.1937585,
+     "max": 1.236756208,
+     "n": 7,
+     "peak_rss_bytes": 12484608.0,
+     "matches_rg": true
+    },
+    "bgrep": {
+     "argv": [
+      "bgrep",
+      "-n",
+      "[A-Z]+_SUSPEND"
+     ],
+     "result": 5964,
+     "median": 1.216510417,
+     "mean": 1.2209870068333333,
+     "stddev": 0.012500786627986527,
+     "min": 1.212470833,
+     "max": 1.246155291,
+     "n": 6,
+     "peak_rss_bytes": 12558336.0,
+     "matches_rg": true
+    },
+    "grep (macOS)": {
+     "argv": [
+      "grep",
+      "-rnIE",
+      "--exclude-dir=.git",
+      "[A-Z]+_SUSPEND",
+      "."
+     ],
+     "result": 5964,
+     "median": 21.884412917,
+     "mean": 21.884412917,
+     "stddev": null,
+     "min": 21.884412917,
+     "max": 21.884412917,
+     "n": 1,
+     "peak_rss_bytes": 3112960.0,
+     "matches_rg": true
+    }
+   }
+  },
+  {
+   "scenario": "Git repo (97k files) — ignore case `-i pm_resume`",
+   "cwd": "bench/corpora/linux",
+   "cells": {
+    "xgrep": {
+     "argv": [
+      "xgrep",
+      "-ni",
+      "pm_resume"
+     ],
+     "result": 723,
+     "median": 0.119566083,
+     "mean": 0.1198259388,
+     "stddev": 0.0007516558881942112,
+     "min": 0.119180167,
+     "max": 0.12198825,
+     "n": 15,
+     "peak_rss_bytes": 14860288.0,
+     "matches_rg": true
+    },
+    "xgrep --fast": {
+     "argv": [
+      "xgrep",
+      "--fast",
+      "-ni",
+      "pm_resume"
+     ],
+     "result": 723,
+     "median": 0.010946625000000001,
+     "mean": 0.010831419266666668,
+     "stddev": 0.000493666812887638,
+     "min": 0.009469916,
+     "max": 0.011478583,
+     "n": 15,
+     "peak_rss_bytes": 15368192.0,
+     "matches_rg": true
+    },
+    "rg": {
+     "argv": [
+      "rg",
+      "-ni",
+      "pm_resume"
+     ],
+     "result": 723,
+     "median": 1.206886209,
+     "mean": 1.2081130657142858,
+     "stddev": 0.008829008207057508,
+     "min": 1.196870542,
+     "max": 1.220986375,
+     "n": 7,
+     "peak_rss_bytes": 12435456.0,
+     "matches_rg": true
+    },
+    "bgrep": {
+     "argv": [
+      "bgrep",
+      "-ni",
+      "pm_resume"
+     ],
+     "result": 723,
+     "median": 1.216632375,
+     "mean": 1.215753881833333,
+     "stddev": 0.0027391356532910282,
+     "min": 1.211817708,
+     "max": 1.21849175,
+     "n": 6,
+     "peak_rss_bytes": 11845632.0,
+     "matches_rg": true
+    },
+    "grep (macOS)": {
+     "argv": [
+      "grep",
+      "-rnIi",
+      "--exclude-dir=.git",
+      "pm_resume",
+      "."
+     ],
+     "result": 723,
+     "median": 23.821503166,
+     "mean": 23.821503166,
+     "stddev": null,
+     "min": 23.821503166,
+     "max": 23.821503166,
+     "n": 1,
+     "peak_rss_bytes": 3178496.0,
+     "matches_rg": true
+    }
+   }
+  },
+  {
+   "scenario": "Non-git tree (97k files) — no match",
+   "cwd": "bench/corpora/linux-nogit",
+   "cells": {
+    "xgrep": {
+     "argv": [
+      "xgrep",
+      "--hidden",
+      "--no-ignore",
+      "-n",
+      "zqxjvkwpqz"
+     ],
+     "result": 0,
+     "median": 1.130751583,
+     "mean": 1.1264965584,
+     "stddev": 0.006340045093293655,
+     "min": 1.118767125,
+     "max": 1.13161325,
+     "n": 5,
+     "peak_rss_bytes": 12075008.0,
+     "matches_rg": true
+    },
+    "xgrep --fast": {
+     "argv": [
+      "xgrep",
+      "--fast",
+      "--hidden",
+      "--no-ignore",
+      "-n",
+      "zqxjvkwpqz"
+     ],
+     "result": 0,
+     "median": 0.011223542000000001,
+     "mean": 0.011729266800000002,
+     "stddev": 0.0017019151509295638,
+     "min": 0.010445209,
+     "max": 0.017105208,
+     "n": 15,
+     "peak_rss_bytes": 12599296.0,
+     "matches_rg": true
+    },
+    "rg": {
+     "argv": [
+      "rg",
+      "--hidden",
+      "--no-ignore",
+      "-n",
+      "zqxjvkwpqz"
+     ],
+     "result": 0,
+     "median": 1.188258,
+     "mean": 1.1872420069999998,
+     "stddev": 0.010856334768035424,
+     "min": 1.169221542,
+     "max": 1.201932625,
+     "n": 6,
+     "peak_rss_bytes": 9306112.0,
+     "matches_rg": true
+    },
+    "bgrep": {
+     "argv": [
+      "bgrep",
+      "--hidden",
+      "--no-ignore",
+      "-n",
+      "zqxjvkwpqz"
+     ],
+     "result": 0,
+     "median": 1.2110937295,
+     "mean": 1.2117454098333333,
+     "stddev": 0.0022124077099527047,
+     "min": 1.209411292,
+     "max": 1.215033083,
+     "n": 6,
+     "peak_rss_bytes": 10616832.0,
+     "matches_rg": true
+    },
+    "grep (macOS)": {
+     "argv": [
+      "grep",
+      "-rnI",
+      "zqxjvkwpqz",
+      "."
+     ],
+     "result": 0,
+     "median": 6.45058675,
+     "mean": 6.4540266666666675,
+     "stddev": 0.01968987746490283,
+     "min": 6.436283416,
+     "max": 6.475209834,
+     "n": 3,
+     "peak_rss_bytes": 3129344.0,
+     "matches_rg": true
+    }
+   }
+  },
+  {
+   "scenario": "Monorepo (500k files, 8.9 GB) — `TODO(crbug...)`",
+   "cwd": "bench/corpora/chromium-500k",
+   "cells": {
+    "xgrep": {
+     "argv": [
+      "xgrep",
+      "--hidden",
+      "--no-ignore",
+      "-n",
+      "TODO\\(crbug\\.com/[0-9]+"
+     ],
+     "result": 1669,
+     "median": 7.386873042,
+     "mean": 7.384637347333334,
+     "stddev": 0.050944180996189796,
+     "min": 7.332612125,
+     "max": 7.434426875,
+     "n": 3,
+     "peak_rss_bytes": 17252352.0,
+     "matches_rg": true
+    },
+    "xgrep --fast": {
+     "argv": [
+      "xgrep",
+      "--fast",
+      "--hidden",
+      "--no-ignore",
+      "-n",
+      "TODO\\(crbug\\.com/[0-9]+"
+     ],
+     "result": 1669,
+     "median": 0.015452041000000001,
+     "mean": 0.01556385566666667,
+     "stddev": 0.00037675557190545864,
+     "min": 0.015196000000000001,
+     "max": 0.016739417,
+     "n": 15,
+     "peak_rss_bytes": 30621696.0,
+     "matches_rg": true
+    },
+    "rg": {
+     "argv": [
+      "rg",
+      "--hidden",
+      "--no-ignore",
+      "-n",
+      "TODO\\(crbug\\.com/[0-9]+"
+     ],
+     "result": 1669,
+     "median": 7.798190959,
+     "mean": 7.803181778333333,
+     "stddev": 0.047372439858369184,
+     "min": 7.758502334,
+     "max": 7.852852042,
+     "n": 3,
+     "peak_rss_bytes": 13205504.0,
+     "matches_rg": true
+    },
+    "bgrep": {
+     "argv": [
+      "bgrep",
+      "--hidden",
+      "--no-ignore",
+      "-n",
+      "TODO\\(crbug\\.com/[0-9]+"
+     ],
+     "result": 1669,
+     "median": 7.541310125,
+     "mean": 7.528223528000001,
+     "stddev": 0.032301346220141636,
+     "min": 7.4914323750000005,
+     "max": 7.551928084,
+     "n": 3,
+     "peak_rss_bytes": 17661952.0,
+     "matches_rg": true
+    },
+    "grep (macOS)": {
+     "argv": [
+      "grep",
+      "-rnIE",
+      "TODO\\(crbug\\.com/[0-9]+",
+      "."
+     ],
+     "result": 1669,
+     "median": 100.364053417,
+     "mean": 100.364053417,
+     "stddev": null,
+     "min": 100.364053417,
+     "max": 100.364053417,
+     "n": 1,
+     "peak_rss_bytes": 3670016.0,
+     "matches_rg": true
+    }
+   }
+  },
+  {
+   "scenario": "1.5 GB file — `-c \"Sherlock Holmes\"`",
+   "cwd": "bench/corpora/subtitles",
+   "cells": {
+    "xgrep": {
+     "argv": [
+      "xgrep",
+      "-c",
+      "Sherlock Holmes",
+      "en.sample.txt"
+     ],
+     "result": 830,
+     "median": 0.019985208,
+     "mean": 0.02002637506666667,
+     "stddev": 0.00016607077898012803,
+     "min": 0.019753709,
+     "max": 0.020369667,
+     "n": 15,
+     "peak_rss_bytes": 4898816.0,
+     "matches_rg": true
+    },
+    "xgrep --fast": {
+     "argv": [
+      "xgrep",
+      "--fast",
+      "-c",
+      "Sherlock Holmes",
+      "en.sample.txt"
+     ],
+     "result": 830,
+     "median": 0.01997225,
+     "mean": 0.020058663933333335,
+     "stddev": 0.00035508908151687116,
+     "min": 0.019640917,
+     "max": 0.0212255,
+     "n": 15,
+     "peak_rss_bytes": 4898816.0,
+     "matches_rg": true
+    },
+    "rg": {
+     "argv": [
+      "rg",
+      "-c",
+      "Sherlock Holmes",
+      "en.sample.txt"
+     ],
+     "result": 830,
+     "median": 0.121755,
+     "mean": 0.1218225028,
+     "stddev": 0.000277095719942766,
+     "min": 0.121341,
+     "max": 0.12229029200000001,
+     "n": 15,
+     "peak_rss_bytes": 5324800.0,
+     "matches_rg": true
+    },
+    "bgrep": {
+     "argv": [
+      "bgrep",
+      "-c",
+      "Sherlock Holmes",
+      "en.sample.txt"
+     ],
+     "result": 830,
+     "median": 0.049626416000000007,
+     "mean": 0.04973748353333333,
+     "stddev": 0.00035805054924526754,
+     "min": 0.04936575,
+     "max": 0.050905667,
+     "n": 15,
+     "peak_rss_bytes": 4866048.0,
+     "matches_rg": true
+    },
+    "grep (macOS)": {
+     "argv": [
+      "grep",
+      "-c",
+      "Sherlock Holmes",
+      "en.sample.txt"
+     ],
+     "result": 830,
+     "median": 5.564662875,
+     "mean": 5.752908458333334,
+     "stddev": 0.43807070464988024,
+     "min": 5.440425,
+     "max": 6.2536375,
+     "n": 3,
+     "peak_rss_bytes": 1540096.0,
+     "matches_rg": true
+    }
+   }
+  },
+  {
+   "scenario": "1.5 GB file — 5-way alternation `-c`",
+   "cwd": "bench/corpora/subtitles",
+   "cells": {
+    "xgrep": {
+     "argv": [
+      "xgrep",
+      "-c",
+      "Sherlock Holmes|John Watson|Irene Adler|Inspector Lestrade|Professor Moriarty",
+      "en.sample.txt"
+     ],
+     "result": 1094,
+     "median": 0.02354225,
+     "mean": 0.023619239000000004,
+     "stddev": 0.00042973526525741065,
+     "min": 0.022943542,
+     "max": 0.024609958,
+     "n": 15,
+     "peak_rss_bytes": 4964352.0,
+     "matches_rg": true
+    },
+    "xgrep --fast": {
+     "argv": [
+      "xgrep",
+      "--fast",
+      "-c",
+      "Sherlock Holmes|John Watson|Irene Adler|Inspector Lestrade|Professor Moriarty",
+      "en.sample.txt"
+     ],
+     "result": 1094,
+     "median": 0.023554750000000003,
+     "mean": 0.02381715826666667,
+     "stddev": 0.0005058112412362183,
+     "min": 0.023154416,
+     "max": 0.024856209,
+     "n": 15,
+     "peak_rss_bytes": 4964352.0,
+     "matches_rg": true
+    },
+    "rg": {
+     "argv": [
+      "rg",
+      "-c",
+      "Sherlock Holmes|John Watson|Irene Adler|Inspector Lestrade|Professor Moriarty",
+      "en.sample.txt"
+     ],
+     "result": 1094,
+     "median": 0.223534959,
+     "mean": 0.22365768900000005,
+     "stddev": 0.000538613176025509,
+     "min": 0.2229335,
+     "max": 0.2246335,
+     "n": 15,
+     "peak_rss_bytes": 5472256.0,
+     "matches_rg": true
+    },
+    "bgrep": {
+     "argv": [
+      "bgrep",
+      "-c",
+      "Sherlock Holmes|John Watson|Irene Adler|Inspector Lestrade|Professor Moriarty",
+      "en.sample.txt"
+     ],
+     "result": 1094,
+     "median": 0.068553584,
+     "mean": 0.0685537528,
+     "stddev": 0.0001233110978218435,
+     "min": 0.068336958,
+     "max": 0.068765458,
+     "n": 15,
+     "peak_rss_bytes": 5144576.0,
+     "matches_rg": true
+    },
+    "grep (macOS)": {
+     "argv": [
+      "grep",
+      "-cE",
+      "Sherlock Holmes|John Watson|Irene Adler|Inspector Lestrade|Professor Moriarty",
+      "en.sample.txt"
+     ],
+     "result": 1094,
+     "median": 35.183619375,
+     "mean": 35.183619375,
+     "stddev": null,
+     "min": 35.183619375,
+     "max": 35.183619375,
+     "n": 1,
+     "peak_rss_bytes": 1572864.0,
+     "matches_rg": true
+    }
+   }
+  },
+  {
+   "scenario": "650 MB Ukrainian — `-ci \"шерлок холмс\"`",
+   "cwd": "bench/corpora/subtitles",
+   "cells": {
+    "xgrep": {
+     "argv": [
+      "xgrep",
+      "-ci",
+      "шерлок холмс",
+      "uk.txt"
+     ],
+     "result": 97,
+     "median": 0.013232958000000001,
+     "mean": 0.0132139416,
+     "stddev": 0.0002939809977218642,
+     "min": 0.012470875000000001,
+     "max": 0.013744291,
+     "n": 15,
+     "peak_rss_bytes": 5472256.0,
+     "matches_rg": true
+    },
+    "xgrep --fast": {
+     "argv": [
+      "xgrep",
+      "--fast",
+      "-ci",
+      "шерлок холмс",
+      "uk.txt"
+     ],
+     "result": 97,
+     "median": 0.013258417000000002,
+     "mean": 0.013297411000000002,
+     "stddev": 0.0003998441020819421,
+     "min": 0.012668291,
+     "max": 0.014184833,
+     "n": 15,
+     "peak_rss_bytes": 5472256.0,
+     "matches_rg": true
+    },
+    "rg": {
+     "argv": [
+      "rg",
+      "-ci",
+      "шерлок холмс",
+      "uk.txt"
+     ],
+     "result": 97,
+     "median": 0.10434045900000001,
+     "mean": 0.10427789440000002,
+     "stddev": 0.0003252224121181873,
+     "min": 0.103638041,
+     "max": 0.10489545800000001,
+     "n": 15,
+     "peak_rss_bytes": 5963776.0,
+     "matches_rg": true
+    },
+    "bgrep": {
+     "argv": [
+      "bgrep",
+      "-ci",
+      "шерлок холмс",
+      "uk.txt"
+     ],
+     "result": 97,
+     "median": 0.100348,
+     "mean": 0.10031497486666668,
+     "stddev": 0.00012929107398582988,
+     "min": 0.100120291,
+     "max": 0.100514458,
+     "n": 15,
+     "peak_rss_bytes": 5586944.0,
+     "matches_rg": true
+    },
+    "grep (macOS)": {
+     "argv": [
+      "grep",
+      "-ci",
+      "шерлок холмс",
+      "uk.txt"
+     ],
+     "result": 97,
+     "median": 7.469285917,
+     "mean": 7.033689833333334,
+     "stddev": 1.1632581025942446,
+     "min": 5.715500292,
+     "max": 7.916283291,
+     "n": 3,
+     "peak_rss_bytes": 1556480.0,
+     "matches_rg": true
+    }
+   }
+  }
+ ]
+}

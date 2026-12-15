@@ -1,0 +1,646 @@
+{
+  "suite": "xsort",
+  "date": "2026-12-15T15:07:43",
+  "machine": "Apple M5 Pro",
+  "os": "macOS 26.6.2 (APFS)",
+  "versions": {
+    "xsort": "xsort 0.1.0",
+    "gsort": "sort (GNU coreutils) 9.12",
+    "uu-sort": "sort (uutils coreutils) 0.13.0",
+    "sort": "macOS BSD"
+  },
+  "rows": [
+    {
+      "scenario": "16 MB words \u2014 lexicographic sort",
+      "cwd": "bench/corpora/sort",
+      "parity_mode": "exact",
+      "cells": {
+        "xsort": {
+          "argv": [
+            "xsort",
+            "bench/corpora/sort/sort_words_20mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.007519666,
+          "mean": 0.007462030466666668,
+          "stddev": 0.00030179251840860706,
+          "min": 0.006840791000000001,
+          "max": 0.008038208,
+          "n": 15,
+          "peak_rss_bytes": 46088192.0,
+          "rc": 0,
+          "out_bytes": 15713767,
+          "matches_ref": true
+        },
+        "gsort": {
+          "argv": [
+            "gsort",
+            "bench/corpora/sort/sort_words_20mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.057338291000000007,
+          "mean": 0.05667706386666667,
+          "stddev": 0.001874267043490177,
+          "min": 0.052542875,
+          "max": 0.058830791,
+          "n": 15,
+          "peak_rss_bytes": 94486528.0,
+          "rc": 0,
+          "out_bytes": 15713767,
+          "matches_ref": true
+        },
+        "uu-sort": {
+          "argv": [
+            "uu-sort",
+            "bench/corpora/sort/sort_words_20mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.024655833000000002,
+          "mean": 0.024676188933333332,
+          "stddev": 0.00019928280178697474,
+          "min": 0.024326583000000002,
+          "max": 0.025030291000000003,
+          "n": 15,
+          "peak_rss_bytes": 40648704.0,
+          "rc": 0,
+          "out_bytes": 15713767,
+          "matches_ref": true
+        },
+        "sort": {
+          "argv": [
+            "sort",
+            "bench/corpora/sort/sort_words_20mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.15205279200000002,
+          "mean": 0.15261280306666666,
+          "stddev": 0.001909370480888789,
+          "min": 0.14971175,
+          "max": 0.156003209,
+          "n": 15,
+          "peak_rss_bytes": 53886976.0,
+          "rc": 0,
+          "out_bytes": 15713767,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "16 MB words \u2014 reverse sort (`-r`)",
+      "cwd": "bench/corpora/sort",
+      "parity_mode": "exact",
+      "cells": {
+        "xsort": {
+          "argv": [
+            "xsort",
+            "-r",
+            "bench/corpora/sort/sort_words_20mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.007449583,
+          "mean": 0.007464594466666668,
+          "stddev": 0.0002710617070705136,
+          "min": 0.006988708000000001,
+          "max": 0.00805225,
+          "n": 15,
+          "peak_rss_bytes": 45481984.0,
+          "rc": 0,
+          "out_bytes": 15713767,
+          "matches_ref": true
+        },
+        "gsort": {
+          "argv": [
+            "gsort",
+            "-r",
+            "bench/corpora/sort/sort_words_20mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.05609125,
+          "mean": 0.056082511200000004,
+          "stddev": 0.0017079295752810602,
+          "min": 0.052717042000000006,
+          "max": 0.058892875000000004,
+          "n": 15,
+          "peak_rss_bytes": 94486528.0,
+          "rc": 0,
+          "out_bytes": 15713767,
+          "matches_ref": true
+        },
+        "uu-sort": {
+          "argv": [
+            "uu-sort",
+            "-r",
+            "bench/corpora/sort/sort_words_20mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.02515625,
+          "mean": 0.0251361972,
+          "stddev": 0.0003605198450775534,
+          "min": 0.024528292,
+          "max": 0.025882917000000002,
+          "n": 15,
+          "peak_rss_bytes": 40615936.0,
+          "rc": 0,
+          "out_bytes": 15713767,
+          "matches_ref": true
+        },
+        "sort": {
+          "argv": [
+            "sort",
+            "-r",
+            "bench/corpora/sort/sort_words_20mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.152765125,
+          "mean": 0.1531500416666667,
+          "stddev": 0.002405691709304079,
+          "min": 0.150568584,
+          "max": 0.15974575000000002,
+          "n": 15,
+          "peak_rss_bytes": 53903360.0,
+          "rc": 0,
+          "out_bytes": 15713767,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "16 MB words \u2014 unique sort (`-u`)",
+      "cwd": "bench/corpora/sort",
+      "parity_mode": "exact",
+      "cells": {
+        "xsort": {
+          "argv": [
+            "xsort",
+            "-u",
+            "bench/corpora/sort/sort_words_20mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.008917083000000001,
+          "mean": 0.008892505600000001,
+          "stddev": 0.000122774667244393,
+          "min": 0.008691417,
+          "max": 0.009089916,
+          "n": 15,
+          "peak_rss_bytes": 46317568.0,
+          "rc": 0,
+          "out_bytes": 15713425,
+          "matches_ref": true
+        },
+        "gsort": {
+          "argv": [
+            "gsort",
+            "-u",
+            "bench/corpora/sort/sort_words_20mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.057722166000000005,
+          "mean": 0.058353,
+          "stddev": 0.001412923077722108,
+          "min": 0.056523792,
+          "max": 0.060660084,
+          "n": 15,
+          "peak_rss_bytes": 94470144.0,
+          "rc": 0,
+          "out_bytes": 15713425,
+          "matches_ref": true
+        },
+        "uu-sort": {
+          "argv": [
+            "uu-sort",
+            "-u",
+            "bench/corpora/sort/sort_words_20mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.032712125,
+          "mean": 0.0326572082,
+          "stddev": 0.00039264415514254095,
+          "min": 0.031817417,
+          "max": 0.033468208,
+          "n": 15,
+          "peak_rss_bytes": 55066624.0,
+          "rc": 0,
+          "out_bytes": 15713425,
+          "matches_ref": true
+        },
+        "sort": {
+          "argv": [
+            "sort",
+            "-u",
+            "bench/corpora/sort/sort_words_20mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.161385208,
+          "mean": 0.16202649713333334,
+          "stddev": 0.0018540354572971329,
+          "min": 0.160036375,
+          "max": 0.165616333,
+          "n": 15,
+          "peak_rss_bytes": 53886976.0,
+          "rc": 0,
+          "out_bytes": 15713425,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "16 MB words \u2014 case-fold (`-f`)",
+      "cwd": "bench/corpora/sort",
+      "parity_mode": "exact",
+      "cells": {
+        "xsort": {
+          "argv": [
+            "xsort",
+            "-f",
+            "bench/corpora/sort/sort_words_20mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.00802275,
+          "mean": 0.0081877832,
+          "stddev": 0.0005317170935778589,
+          "min": 0.007534208000000001,
+          "max": 0.009208417,
+          "n": 15,
+          "peak_rss_bytes": 46153728.0,
+          "rc": 0,
+          "out_bytes": 15713767,
+          "matches_ref": true
+        },
+        "gsort": {
+          "argv": [
+            "gsort",
+            "-f",
+            "bench/corpora/sort/sort_words_20mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.065390167,
+          "mean": 0.06555205826666667,
+          "stddev": 0.0016447732701400538,
+          "min": 0.062191708000000005,
+          "max": 0.06802175,
+          "n": 15,
+          "peak_rss_bytes": 94470144.0,
+          "rc": 0,
+          "out_bytes": 15713767,
+          "matches_ref": true
+        },
+        "uu-sort": {
+          "argv": [
+            "uu-sort",
+            "-f",
+            "bench/corpora/sort/sort_words_20mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.035887417000000005,
+          "mean": 0.03633861106666667,
+          "stddev": 0.0014194176533670164,
+          "min": 0.035503,
+          "max": 0.040109041000000005,
+          "n": 15,
+          "peak_rss_bytes": 40615936.0,
+          "rc": 0,
+          "out_bytes": 15713767,
+          "matches_ref": true
+        },
+        "sort": {
+          "argv": [
+            "sort",
+            "-f",
+            "bench/corpora/sort/sort_words_20mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.197404416,
+          "mean": 0.1973242,
+          "stddev": 0.002713948432057486,
+          "min": 0.192503583,
+          "max": 0.203225333,
+          "n": 15,
+          "peak_rss_bytes": 80265216.0,
+          "rc": 0,
+          "out_bytes": 15713767,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "29 MB CSV \u2014 numeric key (`-t, -k3,3n`)",
+      "cwd": "bench/corpora/awk",
+      "parity_mode": "exact",
+      "cells": {
+        "xsort": {
+          "argv": [
+            "xsort",
+            "-t,",
+            "-k3,3n",
+            "bench/corpora/awk/data_30mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.010096166,
+          "mean": 0.010202372266666669,
+          "stddev": 0.0002984128622832243,
+          "min": 0.009959959,
+          "max": 0.010950625,
+          "n": 15,
+          "peak_rss_bytes": 67911680.0,
+          "rc": 0,
+          "out_bytes": 28820960,
+          "matches_ref": true
+        },
+        "gsort": {
+          "argv": [
+            "gsort",
+            "-t,",
+            "-k3,3n",
+            "bench/corpora/awk/data_30mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.06893525,
+          "mean": 0.06902728326666668,
+          "stddev": 0.001271355791638059,
+          "min": 0.06740420800000001,
+          "max": 0.071415792,
+          "n": 15,
+          "peak_rss_bytes": 120373248.0,
+          "rc": 0,
+          "out_bytes": 28820960,
+          "matches_ref": true
+        },
+        "uu-sort": {
+          "argv": [
+            "uu-sort",
+            "-t,",
+            "-k3,3n",
+            "bench/corpora/awk/data_30mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.07223529100000001,
+          "mean": 0.07236035013333332,
+          "stddev": 0.00042328212678372266,
+          "min": 0.07183133400000001,
+          "max": 0.073168125,
+          "n": 15,
+          "peak_rss_bytes": 78643200.0,
+          "rc": 0,
+          "out_bytes": 28820960,
+          "matches_ref": true
+        },
+        "sort": {
+          "argv": [
+            "sort",
+            "-t,",
+            "-k3,3n",
+            "bench/corpora/awk/data_30mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.18514195900000002,
+          "mean": 0.18454878900000002,
+          "stddev": 0.004836182621595274,
+          "min": 0.177315666,
+          "max": 0.191707875,
+          "n": 15,
+          "peak_rss_bytes": 100679680.0,
+          "rc": 0,
+          "out_bytes": 28820960,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "29 MB CSV \u2014 text key (`-t, -k2,2`)",
+      "cwd": "bench/corpora/awk",
+      "parity_mode": "exact",
+      "cells": {
+        "xsort": {
+          "argv": [
+            "xsort",
+            "-t,",
+            "-k2,2",
+            "bench/corpora/awk/data_30mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.010462125000000001,
+          "mean": 0.011235044533333334,
+          "stddev": 0.0015079833587332962,
+          "min": 0.010175042,
+          "max": 0.014688292,
+          "n": 15,
+          "peak_rss_bytes": 79216640.0,
+          "rc": 0,
+          "out_bytes": 28820960,
+          "matches_ref": true
+        },
+        "gsort": {
+          "argv": [
+            "gsort",
+            "-t,",
+            "-k2,2",
+            "bench/corpora/awk/data_30mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.064519167,
+          "mean": 0.06432180566666666,
+          "stddev": 0.0019240779783618323,
+          "min": 0.060938083000000004,
+          "max": 0.067929792,
+          "n": 15,
+          "peak_rss_bytes": 120389632.0,
+          "rc": 0,
+          "out_bytes": 28820960,
+          "matches_ref": true
+        },
+        "uu-sort": {
+          "argv": [
+            "uu-sort",
+            "-t,",
+            "-k2,2",
+            "bench/corpora/awk/data_30mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.07943104200000001,
+          "mean": 0.07961201113333333,
+          "stddev": 0.0011773866006723082,
+          "min": 0.077951875,
+          "max": 0.08209583300000001,
+          "n": 15,
+          "peak_rss_bytes": 67452928.0,
+          "rc": 0,
+          "out_bytes": 28820960,
+          "matches_ref": true
+        },
+        "sort": {
+          "argv": [
+            "sort",
+            "-t,",
+            "-k2,2",
+            "bench/corpora/awk/data_30mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.132278,
+          "mean": 0.13245089706666668,
+          "stddev": 0.003918580256650072,
+          "min": 0.12505216600000002,
+          "max": 0.139175625,
+          "n": 15,
+          "peak_rss_bytes": 81543168.0,
+          "rc": 0,
+          "out_bytes": 28820960,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "28 MB presorted \u2014 check sorted (`-c`)",
+      "cwd": "bench/corpora/sort",
+      "parity_mode": "exact",
+      "cells": {
+        "xsort": {
+          "argv": [
+            "xsort",
+            "-c",
+            "bench/corpora/sort/sort_presorted_30mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.002553417,
+          "mean": 0.0025583113333333338,
+          "stddev": 5.479318146926501e-05,
+          "min": 0.002453292,
+          "max": 0.002639292,
+          "n": 15,
+          "peak_rss_bytes": 2719744.0,
+          "rc": 0,
+          "out_bytes": 0,
+          "matches_ref": true
+        },
+        "gsort": {
+          "argv": [
+            "gsort",
+            "-c",
+            "bench/corpora/sort/sort_presorted_30mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.011471,
+          "mean": 0.011470108333333333,
+          "stddev": 5.7914046636455495e-05,
+          "min": 0.011347291,
+          "max": 0.011540125,
+          "n": 15,
+          "peak_rss_bytes": 2015232.0,
+          "rc": 0,
+          "out_bytes": 0,
+          "matches_ref": true
+        },
+        "uu-sort": {
+          "argv": [
+            "uu-sort",
+            "-c",
+            "bench/corpora/sort/sort_presorted_30mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.011211042000000001,
+          "mean": 0.011243880600000002,
+          "stddev": 0.00012067322032414649,
+          "min": 0.011084958,
+          "max": 0.011504625000000001,
+          "n": 15,
+          "peak_rss_bytes": 9568256.0,
+          "rc": 0,
+          "out_bytes": 0,
+          "matches_ref": true
+        },
+        "sort": {
+          "argv": [
+            "sort",
+            "-c",
+            "bench/corpora/sort/sort_presorted_30mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.034538,
+          "mean": 0.0342576028,
+          "stddev": 0.0017871780375926332,
+          "min": 0.030830833000000002,
+          "max": 0.03727925,
+          "n": 15,
+          "peak_rss_bytes": 1376256.0,
+          "rc": 0,
+          "out_bytes": 0,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "59 MB log \u2014 full lexicographic sort",
+      "cwd": "bench/corpora/awk",
+      "parity_mode": "exact",
+      "cells": {
+        "xsort": {
+          "argv": [
+            "xsort",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.015132208000000001,
+          "mean": 0.015261769466666667,
+          "stddev": 0.0005047129826711794,
+          "min": 0.014544334,
+          "max": 0.0161295,
+          "n": 15,
+          "peak_rss_bytes": 113115136.0,
+          "rc": 0,
+          "out_bytes": 59339024,
+          "matches_ref": true
+        },
+        "gsort": {
+          "argv": [
+            "gsort",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.074522083,
+          "mean": 0.07415591946666668,
+          "stddev": 0.0029576420846189255,
+          "min": 0.068207,
+          "max": 0.07859675,
+          "n": 15,
+          "peak_rss_bytes": 144523264.0,
+          "rc": 0,
+          "out_bytes": 59339024,
+          "matches_ref": true
+        },
+        "uu-sort": {
+          "argv": [
+            "uu-sort",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.051885834000000006,
+          "mean": 0.05199615833333334,
+          "stddev": 0.00038761885150984327,
+          "min": 0.051521041000000004,
+          "max": 0.052771250000000006,
+          "n": 15,
+          "peak_rss_bytes": 85442560.0,
+          "rc": 0,
+          "out_bytes": 59339024,
+          "matches_ref": true
+        },
+        "sort": {
+          "argv": [
+            "sort",
+            "bench/corpora/awk/log_55mb.txt"
+          ],
+          "stdin": null,
+          "median": 0.298474375,
+          "mean": 0.2988876771666667,
+          "stddev": 0.0023309976111748573,
+          "min": 0.294179083,
+          "max": 0.302808583,
+          "n": 12,
+          "peak_rss_bytes": 159170560.0,
+          "rc": 0,
+          "out_bytes": 59339024,
+          "matches_ref": true
+        }
+      }
+    }
+  ]
+}

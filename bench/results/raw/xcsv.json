@@ -1,0 +1,724 @@
+{
+  "suite": "xcsv",
+  "date": "2026-12-15T15:08:23",
+  "machine": "Apple M5 Pro",
+  "os": "macOS 26.6.2 (APFS)",
+  "versions": {
+    "xcsv": "xcsv 0.1.0",
+    "qsv": "qsv 30.0.0-jemalloc-apply;fetch;foreach;geocode;",
+    "xan": "0.61.0",
+    "mlr": "mlr 6.24.0",
+    "csvtk": "csvtk v0.39.0"
+  },
+  "rows": [
+    {
+      "scenario": "29 MB plain CSV (700k) \u2014 row count",
+      "cwd": "bench/corpora/awk",
+      "parity_mode": "int_count",
+      "cells": {
+        "xcsv": {
+          "argv": [
+            "xcsv",
+            "count",
+            "-n",
+            "bench/corpora/awk/data_30mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.001981292,
+          "mean": 0.0019850416000000005,
+          "stddev": 6.796651555182995e-05,
+          "min": 0.0018919170000000001,
+          "max": 0.002134416,
+          "n": 15,
+          "peak_rss_bytes": 3571712.0,
+          "rc": 0,
+          "out_bytes": 7,
+          "matches_ref": true
+        },
+        "qsv": {
+          "argv": [
+            "qsv",
+            "count",
+            "-n",
+            "bench/corpora/awk/data_30mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.023550083000000003,
+          "mean": 0.023561558466666667,
+          "stddev": 0.0003734941729684805,
+          "min": 0.023025333000000002,
+          "max": 0.024327500000000002,
+          "n": 15,
+          "peak_rss_bytes": 75317248.0,
+          "rc": 0,
+          "out_bytes": 7,
+          "matches_ref": true
+        },
+        "xan": {
+          "argv": [
+            "xan",
+            "count",
+            "-n",
+            "bench/corpora/awk/data_30mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.013107291,
+          "mean": 0.013104180466666669,
+          "stddev": 9.02659684320784e-05,
+          "min": 0.012988417,
+          "max": 0.013258375000000001,
+          "n": 15,
+          "peak_rss_bytes": 12206080.0,
+          "rc": 0,
+          "out_bytes": 7,
+          "matches_ref": true
+        },
+        "mlr": {
+          "argv": [
+            "mlr",
+            "--csv",
+            "-N",
+            "count",
+            "bench/corpora/awk/data_30mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.093505166,
+          "mean": 0.09367724453333334,
+          "stddev": 0.0009149398470762099,
+          "min": 0.092821292,
+          "max": 0.095999792,
+          "n": 15,
+          "peak_rss_bytes": 116981760.0,
+          "rc": 0,
+          "out_bytes": 7,
+          "matches_ref": true
+        },
+        "csvtk": {
+          "argv": [
+            "csvtk",
+            "nrow",
+            "-H",
+            "bench/corpora/awk/data_30mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.18144037500000001,
+          "mean": 0.1814314472,
+          "stddev": 0.00101054207210304,
+          "min": 0.17989616600000002,
+          "max": 0.183040375,
+          "n": 15,
+          "peak_rss_bytes": 26738688.0,
+          "rc": 0,
+          "out_bytes": 7,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "28 MB quoted CSV (380k) \u2014 row count",
+      "cwd": "bench/corpora/csv",
+      "parity_mode": "int_count",
+      "cells": {
+        "xcsv": {
+          "argv": [
+            "xcsv",
+            "count",
+            "bench/corpora/csv/quoted_35mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.0019867080000000002,
+          "mean": 0.0019909834000000006,
+          "stddev": 8.757913353957589e-05,
+          "min": 0.0018657090000000001,
+          "max": 0.0021836670000000002,
+          "n": 15,
+          "peak_rss_bytes": 3571712.0,
+          "rc": 0,
+          "out_bytes": 7,
+          "matches_ref": true
+        },
+        "qsv": {
+          "argv": [
+            "qsv",
+            "count",
+            "bench/corpora/csv/quoted_35mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.023253000000000003,
+          "mean": 0.023235139066666674,
+          "stddev": 0.00037113488725153495,
+          "min": 0.022785084,
+          "max": 0.024325708,
+          "n": 15,
+          "peak_rss_bytes": 74072064.0,
+          "rc": 0,
+          "out_bytes": 7,
+          "matches_ref": true
+        },
+        "xan": {
+          "argv": [
+            "xan",
+            "count",
+            "bench/corpora/csv/quoted_35mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.019672833,
+          "mean": 0.019798747266666663,
+          "stddev": 0.0003046944182243363,
+          "min": 0.0195415,
+          "max": 0.020476959000000003,
+          "n": 15,
+          "peak_rss_bytes": 12255232.0,
+          "rc": 0,
+          "out_bytes": 7,
+          "matches_ref": true
+        },
+        "mlr": {
+          "argv": [
+            "mlr",
+            "--csv",
+            "count",
+            "bench/corpora/csv/quoted_35mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.065917083,
+          "mean": 0.0660154444,
+          "stddev": 0.0008832951644299884,
+          "min": 0.064994417,
+          "max": 0.068875375,
+          "n": 15,
+          "peak_rss_bytes": 114737152.0,
+          "rc": 0,
+          "out_bytes": 13,
+          "matches_ref": true
+        },
+        "csvtk": {
+          "argv": [
+            "csvtk",
+            "nrow",
+            "bench/corpora/csv/quoted_35mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.121440875,
+          "mean": 0.12147953620000002,
+          "stddev": 0.0007847007406791821,
+          "min": 0.12016112500000001,
+          "max": 0.12347804200000001,
+          "n": 15,
+          "peak_rss_bytes": 26755072.0,
+          "rc": 0,
+          "out_bytes": 7,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "29 MB plain CSV \u2014 select 3 columns",
+      "cwd": "bench/corpora/awk",
+      "parity_mode": "csv_rows_count",
+      "cells": {
+        "xcsv": {
+          "argv": [
+            "xcsv",
+            "select",
+            "-n",
+            "1,3,4",
+            "bench/corpora/awk/data_30mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.0044865420000000005,
+          "mean": 0.004480436066666666,
+          "stddev": 0.00010243299536035856,
+          "min": 0.004325958,
+          "max": 0.00471725,
+          "n": 15,
+          "peak_rss_bytes": 20856832.0,
+          "rc": 0,
+          "out_bytes": 12413290,
+          "matches_ref": true
+        },
+        "qsv": {
+          "argv": [
+            "qsv",
+            "select",
+            "-n",
+            "1,3,4",
+            "bench/corpora/awk/data_30mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.045479166,
+          "mean": 0.04548422766666667,
+          "stddev": 0.00024642318658434087,
+          "min": 0.044967125000000004,
+          "max": 0.045874333,
+          "n": 15,
+          "peak_rss_bytes": 22642688.0,
+          "rc": 0,
+          "out_bytes": 12413290,
+          "matches_ref": true
+        },
+        "xan": {
+          "argv": [
+            "xan",
+            "select",
+            "-n",
+            "0,2,3",
+            "bench/corpora/awk/data_30mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.025401041000000003,
+          "mean": 0.02542774433333334,
+          "stddev": 0.0002182272494087849,
+          "min": 0.025073708,
+          "max": 0.025854417,
+          "n": 15,
+          "peak_rss_bytes": 12517376.0,
+          "rc": 0,
+          "out_bytes": 12413290,
+          "matches_ref": true
+        },
+        "mlr": {
+          "argv": [
+            "mlr",
+            "--csv",
+            "-N",
+            "cut",
+            "-f",
+            "1,3,4",
+            "bench/corpora/awk/data_30mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.137427291,
+          "mean": 0.1378983332,
+          "stddev": 0.0018545946501136864,
+          "min": 0.13503245900000002,
+          "max": 0.14223925,
+          "n": 15,
+          "peak_rss_bytes": 138412032.0,
+          "rc": 0,
+          "out_bytes": 12413290,
+          "matches_ref": true
+        },
+        "csvtk": {
+          "argv": [
+            "csvtk",
+            "cut",
+            "-H",
+            "-f",
+            "1,3,4",
+            "bench/corpora/awk/data_30mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.18441825,
+          "mean": 0.1841852166,
+          "stddev": 0.0020451940542605446,
+          "min": 0.180395833,
+          "max": 0.188165292,
+          "n": 15,
+          "peak_rss_bytes": 26624000.0,
+          "rc": 0,
+          "out_bytes": 12413290,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "28 MB quoted CSV \u2014 select 4 named cols",
+      "cwd": "bench/corpora/csv",
+      "parity_mode": "csv_rows_count",
+      "cells": {
+        "xcsv": {
+          "argv": [
+            "xcsv",
+            "select",
+            "id,city,amount,notes",
+            "bench/corpora/csv/quoted_35mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.005961875,
+          "mean": 0.005959877533333334,
+          "stddev": 0.00012148263301915488,
+          "min": 0.005729125000000001,
+          "max": 0.006158875,
+          "n": 15,
+          "peak_rss_bytes": 23478272.0,
+          "rc": 0,
+          "out_bytes": 23678795,
+          "matches_ref": true
+        },
+        "qsv": {
+          "argv": [
+            "qsv",
+            "select",
+            "id,city,amount,notes",
+            "bench/corpora/csv/quoted_35mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.048963625000000004,
+          "mean": 0.0489980306,
+          "stddev": 0.00025416389097217225,
+          "min": 0.048570709000000004,
+          "max": 0.049396708000000004,
+          "n": 15,
+          "peak_rss_bytes": 22642688.0,
+          "rc": 0,
+          "out_bytes": 23678795,
+          "matches_ref": true
+        },
+        "xan": {
+          "argv": [
+            "xan",
+            "select",
+            "id,city,amount,notes",
+            "bench/corpora/csv/quoted_35mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.034459667,
+          "mean": 0.034479197266666664,
+          "stddev": 0.0002856462426400057,
+          "min": 0.03394775,
+          "max": 0.034929917000000005,
+          "n": 15,
+          "peak_rss_bytes": 12500992.0,
+          "rc": 0,
+          "out_bytes": 23805419,
+          "matches_ref": true
+        },
+        "mlr": {
+          "argv": [
+            "mlr",
+            "--csv",
+            "cut",
+            "-f",
+            "id,city,amount,notes",
+            "bench/corpora/csv/quoted_35mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.09016737500000001,
+          "mean": 0.09027788340000001,
+          "stddev": 0.0006889407791973955,
+          "min": 0.089338209,
+          "max": 0.091688292,
+          "n": 15,
+          "peak_rss_bytes": 134725632.0,
+          "rc": 0,
+          "out_bytes": 23678795,
+          "matches_ref": true
+        },
+        "csvtk": {
+          "argv": [
+            "csvtk",
+            "cut",
+            "-f",
+            "id,city,amount,notes",
+            "bench/corpora/csv/quoted_35mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.11553866700000001,
+          "mean": 0.11410548886666667,
+          "stddev": 0.002789809665356578,
+          "min": 0.11005658300000001,
+          "max": 0.11674645800000001,
+          "n": 15,
+          "peak_rss_bytes": 26476544.0,
+          "rc": 0,
+          "out_bytes": 23678795,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "28 MB quoted CSV \u2014 regex search `urgent|refund`",
+      "cwd": "bench/corpora/csv",
+      "parity_mode": "csv_rows_count",
+      "cells": {
+        "xcsv": {
+          "argv": [
+            "xcsv",
+            "search",
+            "-s",
+            "notes",
+            "urgent|refund",
+            "bench/corpora/csv/quoted_35mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.003968583,
+          "mean": 0.003978086066666667,
+          "stddev": 0.00015119248479786404,
+          "min": 0.0037690420000000002,
+          "max": 0.004365875,
+          "n": 15,
+          "peak_rss_bytes": 11649024.0,
+          "rc": 0,
+          "out_bytes": 5117090,
+          "matches_ref": true
+        },
+        "qsv": {
+          "argv": [
+            "qsv",
+            "search",
+            "-s",
+            "notes",
+            "urgent|refund",
+            "bench/corpora/csv/quoted_35mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.039683833,
+          "mean": 0.03967860833333334,
+          "stddev": 0.00021271216971991203,
+          "min": 0.03940525,
+          "max": 0.040104875000000005,
+          "n": 15,
+          "peak_rss_bytes": 22757376.0,
+          "rc": 0,
+          "out_bytes": 5117090,
+          "matches_ref": true
+        },
+        "xan": {
+          "argv": [
+            "xan",
+            "search",
+            "-s",
+            "notes",
+            "-r",
+            "urgent|refund",
+            "bench/corpora/csv/quoted_35mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.036167500000000005,
+          "mean": 0.03702528886666667,
+          "stddev": 0.0021141676505414234,
+          "min": 0.036071708,
+          "max": 0.042868958000000006,
+          "n": 15,
+          "peak_rss_bytes": 12845056.0,
+          "rc": 0,
+          "out_bytes": 5117090,
+          "matches_ref": true
+        },
+        "mlr": {
+          "argv": [
+            "mlr",
+            "--csv",
+            "filter",
+            "$notes =~ \"urgent|refund\"",
+            "bench/corpora/csv/quoted_35mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.20125504100000002,
+          "mean": 0.2014782082666667,
+          "stddev": 0.0016314987598052917,
+          "min": 0.199329375,
+          "max": 0.205587875,
+          "n": 15,
+          "peak_rss_bytes": 124026880.0,
+          "rc": 0,
+          "out_bytes": 5117090,
+          "matches_ref": true
+        },
+        "csvtk": {
+          "argv": [
+            "csvtk",
+            "grep",
+            "-f",
+            "notes",
+            "-r",
+            "-p",
+            "urgent|refund",
+            "bench/corpora/csv/quoted_35mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.23185904200000002,
+          "mean": 0.23205765000000003,
+          "stddev": 0.0010705564015700323,
+          "min": 0.230331792,
+          "max": 0.23453941700000003,
+          "n": 15,
+          "peak_rss_bytes": 26345472.0,
+          "rc": 0,
+          "out_bytes": 5117090,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "28 MB quoted CSV \u2014 full column `stats`",
+      "cwd": "bench/corpora/csv",
+      "parity_mode": "csv_stats_core",
+      "cells": {
+        "mlr": {
+          "skipped": true
+        },
+        "csvtk": {
+          "skipped": true
+        },
+        "xcsv": {
+          "argv": [
+            "xcsv",
+            "stats",
+            "bench/corpora/csv/quoted_35mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.0047150840000000005,
+          "mean": 0.004734655600000001,
+          "stddev": 0.00011066538329306052,
+          "min": 0.004565625,
+          "max": 0.004916542,
+          "n": 15,
+          "peak_rss_bytes": 8732672.0,
+          "rc": 0,
+          "out_bytes": 415,
+          "matches_ref": true
+        },
+        "qsv": {
+          "argv": [
+            "qsv",
+            "stats",
+            "--force",
+            "--cache-threshold",
+            "0",
+            "bench/corpora/csv/quoted_35mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.067805292,
+          "mean": 0.0679810252,
+          "stddev": 0.0006419035289152766,
+          "min": 0.067176833,
+          "max": 0.06949158400000001,
+          "n": 15,
+          "peak_rss_bytes": 30441472.0,
+          "rc": 0,
+          "out_bytes": 1048,
+          "matches_ref": true
+        },
+        "xan": {
+          "argv": [
+            "xan",
+            "stats",
+            "bench/corpora/csv/quoted_35mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.125217209,
+          "mean": 0.1247977694,
+          "stddev": 0.0024673139565445238,
+          "min": 0.118088917,
+          "max": 0.12915425,
+          "n": 15,
+          "peak_rss_bytes": 12779520.0,
+          "rc": 0,
+          "out_bytes": 675,
+          "matches_ref": true
+        }
+      }
+    },
+    {
+      "scenario": "28 MB quoted CSV \u2014 `frequency` on `city`",
+      "cwd": "bench/corpora/csv",
+      "parity_mode": "csv_freq_city",
+      "cells": {
+        "xcsv": {
+          "argv": [
+            "xcsv",
+            "frequency",
+            "-s",
+            "city",
+            "bench/corpora/csv/quoted_35mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.003154791,
+          "mean": 0.0031597167999999993,
+          "stddev": 0.00010901474676273324,
+          "min": 0.002991792,
+          "max": 0.003353459,
+          "n": 15,
+          "peak_rss_bytes": 8765440.0,
+          "rc": 0,
+          "out_bytes": 321,
+          "matches_ref": true
+        },
+        "qsv": {
+          "argv": [
+            "qsv",
+            "frequency",
+            "--force",
+            "-s",
+            "city",
+            "bench/corpora/csv/quoted_35mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.035046584000000006,
+          "mean": 0.03543196106666667,
+          "stddev": 0.0010875046028917014,
+          "min": 0.034770375,
+          "max": 0.039117208,
+          "n": 15,
+          "peak_rss_bytes": 27115520.0,
+          "rc": 0,
+          "out_bytes": 321,
+          "matches_ref": true
+        },
+        "xan": {
+          "argv": [
+            "xan",
+            "frequency",
+            "-s",
+            "city",
+            "bench/corpora/csv/quoted_35mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.032691875,
+          "mean": 0.0327362028,
+          "stddev": 0.0004997450609099467,
+          "min": 0.031744584,
+          "max": 0.033879625000000003,
+          "n": 15,
+          "peak_rss_bytes": 12779520.0,
+          "rc": 0,
+          "out_bytes": 217,
+          "matches_ref": true
+        },
+        "mlr": {
+          "argv": [
+            "mlr",
+            "--csv",
+            "count-distinct",
+            "-f",
+            "city",
+            "bench/corpora/csv/quoted_35mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.06651662500000001,
+          "mean": 0.0667761444,
+          "stddev": 0.0008859482330158852,
+          "min": 0.065807167,
+          "max": 0.06894325,
+          "n": 15,
+          "peak_rss_bytes": 120487936.0,
+          "rc": 0,
+          "out_bytes": 170,
+          "matches_ref": true
+        },
+        "csvtk": {
+          "argv": [
+            "csvtk",
+            "freq",
+            "-f",
+            "city",
+            "bench/corpora/csv/quoted_35mb.csv"
+          ],
+          "stdin": null,
+          "median": 0.115286917,
+          "mean": 0.11511816940000001,
+          "stddev": 0.000681539632176483,
+          "min": 0.114020333,
+          "max": 0.11609683300000001,
+          "n": 15,
+          "peak_rss_bytes": 28344320.0,
+          "rc": 0,
+          "out_bytes": 174,
+          "matches_ref": true
+        }
+      }
+    }
+  ]
+}
